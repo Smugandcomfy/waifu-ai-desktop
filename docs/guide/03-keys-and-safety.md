@@ -24,6 +24,28 @@ passphrase to encrypt them instead.
 
 On a Mac or on Linux there is no such key yet: set a passphrase to encrypt your keys.
 
+### On Linux
+
+Linux has no key kept for your account the way Windows has. Waifu AI uses your desktop's keyring instead (GNOME
+Keyring, or KDE's wallet as a Secret Service) through the `secret-tool` program, and only when a quick test of
+storing and reading back works at start. Then one key is kept in the keyring, and your keys and private files are
+encrypted with it, the same as on Windows:
+
+- A copy of the data folder taken to another PC or another account can't be read.
+- Programs running as you can ask the unlocked keyring for that key. A passphrase stops that.
+
+Without a keyring or without `secret-tool`, your keys are stored in plain text, readable by your user account,
+and Today says so with the reason. Set a passphrase to encrypt them: that works on every system. To start once
+without the keyring, set `WAIFU_NO_KEYRING=1` before `./waifu-ai` (a hub whose keys are already in the keyring
+then can't open them until you start it normally).
+
+If the keyring is still locked when Waifu AI starts (usual with automatic login), the app shows "Waiting for
+your desktop keyring". Unlock the keyring and press **Try again**; the app also asks again by itself a few times.
+Each hub's key has its own entry in the keyring, and Waifu AI never makes a new one while your files depend on an
+existing one.
+
+Unlock automatically when this PC starts is for Windows only.
+
 ## You'll need
 
 - A long [passphrase](glossary.md#passphrase) you won't forget (four or more words works well).
@@ -78,7 +100,8 @@ passphrase when it has one, says which identities it holds and when it was made,
 
 - **Back up keys** (a [backup](glossary.md#backup)): only the identities' keys. Small; brings your identities back.
 - **Export hub** (a [hub export](glossary.md#hub-export)): everything: identities, settings, contacts, brains, the API keys you
-  added, approvals and queues, reminders and timers, notes, friend links and the list of coding tasks. Use it to
+  added, approvals and queues, reminders and timers, notes, friend links, the list of coding tasks and which
+  messages you have read. Use it to
   move the hub to a new PC. Like **Back up keys**, it asks for the hub's passphrase first when there is one.
 
 Anyone with either file **and** its passphrase can use your identities. Keep both private.
@@ -146,7 +169,10 @@ try again in a moment", and each wrong passphrase makes the next try wait a litt
 
 A hub with a passphrase starts locked: after a reboot or a restart it waits for the passphrase, and until then
 nothing answers. Your bridges keep asking and say "The hub is locked right now" once; messages wait. When the hub
-restarts locked and no Waifu AI window opens on this PC, Windows shows a notice: "Waifu AI is locked".
+starts locked, Windows shows a notice on this PC: "Waifu AI is waiting for your passphrase", with one line on why
+(your identities are offline until you unlock). It comes at once when no Waifu AI window opened, two minutes later
+if a window did open and the hub is still locked, and once a day for as long as it stays locked. The notice only
+tells you; it never unlocks anything and holds nothing secret.
 
 To unlock it when you are not at the PC, open the hub's page on your phone over Tailscale (see "Reaching the hub
 from elsewhere" in [Your phone](10-your-phone.md)): its lock screen takes the passphrase, like the one on this PC. This works after
@@ -276,12 +302,17 @@ No code is needed. It works like this:
 - **What it never covers:** money and the shop. For those a plain yes is not enough: approve them in the app, from
   your phone, or (with **Approve from my Discord DM** on) with the code and your authenticator code. Keys, pairing,
   permission levels, plans, votes, follows, contacts and your home also stay as they were.
-- **The words:** "yes", "yes please", "do it", "go ahead", "approve", "ok" or "send it", and nothing else in the
-  message. Anything longer is read as talk.
+- **The words:** "yes", "yes please", "do it", "go ahead", "go for it", "approve", "ok", "okay" or "send it", alone
+  or with "yes" or "ok" in front ("ok go for it", "yes do it"), and nothing else in the message. Anything longer is
+  read as talk.
 - **Only your own new message counts:** typed by you in your own DM. A server channel, a reply to a message, a
   forward, a quote or an edited message approves nothing.
 - **Only what was just asked:** the request must have been made in that same DM in the last 10 minutes. If two
-  things are waiting, the identity asks "Which one?" and you answer "yes 1" or "yes 2".
+  things are waiting, the identity asks "Which one?" and shows each request in full with its number; you answer
+  "yes 1" or "yes 2". A request too long to show in full says so for itself and waits for the app; the others can
+  still be approved by their number.
+- **Asking twice does not make two:** if you ask again for the very same thing while it waits, you get the same
+  request shown again ("That is the same request that is already waiting"), not a second one.
 - **Not after other people's words came in:** if you forwarded or quoted someone, sent a picture, or the identity
   read other people's words after it asked, a plain yes is not taken. Ask again, then say yes. What the identity
   read *before* it asked does not block your yes: you see the exact text in its request.
@@ -343,11 +374,20 @@ Claude key ([Brains and cost](04-brains-and-cost.md) says which messages); it is
 ## Details
 
 **Scheduled backups.** **Settings → Security & backups → Scheduled backups** writes a
-whole-hub backup every day or every Sunday, keeping the newest few. **Back up now** writes one at once. They are
+whole-hub backup every day or every Sunday. **Back up now** writes one at once. They are
 **on by default**: every Sunday at 03:00, once your keys are sealed (a passphrase, or on Windows the key Windows
 keeps for this PC). The first one is written soon after you start, not on the first Sunday. If you choose **Off**,
 they stay off, also after an update. With no passphrase and no Windows key, a backup would hold your keys in plain
 text, so none is made: Health and Today ask you to set a passphrase, and backups start once you have.
+
+**Which backups are kept.** After each scheduled backup the hub keeps the newest good one and deletes the older
+ones it made. A backup is "good" once the hub has opened it again and checked it whole. If an update was installed
+since, the last backup the earlier version made is kept as well, as a way back; there is only ever one of those.
+The **keep** number beside the schedule raises it if you want more than the newest. A backup that failed its
+check, a file that was changed after it was checked, and any file the hub cannot prove it made are never counted
+and never deleted: they stay for you to look at. On a hub with a passphrase, backups written before the hub began
+keeping a record of the ones it checked are among those, because it cannot open them without your passphrase: once
+Health says the last backup was checked, you can delete the older files in the backup folder yourself.
 
 Point the folder at a drive that isn't this PC's disk; a USB stick, a network share or a synced folder all work.
 The default folder is the `backups` folder inside the data folder, which is on the same disk: a backup there does

@@ -29,6 +29,16 @@ Waifu AI checks once a day (it sends nothing about you; untick **Check for updat
 
 Keep the old folder until the new one has run once.
 
+**On Linux:**
+
+Waifu AI on Linux never downloads or installs a new version itself. **Settings → Updates** says
+when one is out and links to the official release page.
+
+1. Press **Open the official release page** and download the Linux file (its name ends in `linux-x64.tar.gz`).
+2. Unpack it into a new folder next to the old one.
+3. Quit Waifu AI (☰ → **Quit**, or `./waifu-ai --quit` in the old folder).
+4. Start `waifu-ai` from the new folder. Your data stays where it is.
+
 ## Details
 
 - **Also offer test releases** (**Settings → Developer → Release channel**)
@@ -52,6 +62,10 @@ Keep the old folder until the new one has run once.
   newer one. Quit the newer one first.
 - **Stop:** ☰ → **Quit**. Closing the window alone leaves Waifu AI running.
 - **Start with Windows:** tick **Start Waifu AI when I sign in to Windows** when you install it.
+- **Start at login on Linux:** tick **Start at login** on **Settings → Updates**. Waifu AI then
+  writes one file, `waifu-ai.desktop`, in your desktop's `autostart` folder (inside `.config` in your home folder),
+  and removes it when you untick the box. Nothing else is installed. The switch is offered only in the downloaded
+  Linux folder. After you move to a new version's folder, the first start from there points the entry at it.
 - **Uninstall:** the installed app is removed from Windows's list of installed apps. Only the files the installer
   put there are deleted: anything else in the app's folder is kept. It asks whether to delete
   your data too (**Also delete my data**). Even then the `backups` folder in the data folder is kept, unless you
@@ -75,6 +89,7 @@ fold, and Developer is a closed fold at its foot; a link from here opens the fol
   reports** there to stop them: nothing is counted or sent from then on, and the counts gathered so far are
   dropped. It is on unless you turn it off, and it stays off after a restart, an update or a restore. Checking for
   updates is not a usage report: it keeps working either way.
+  Nothing is counted or sent before you have accepted the Terms of Use: counting starts when you accept.
 - **Settings → Developer** holds what only a developer needs: the Sneed SMS
   network, the registry and memory bank ids, the host names this page answers, coding sessions, the release
   channel, and **Owner canisters**: on the hub of whoever runs the Waifu AI canisters, type `waifu-ai` and this

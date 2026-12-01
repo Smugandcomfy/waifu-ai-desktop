@@ -36,6 +36,22 @@ on Discord, on Telegram, by text from your phone, or out loud through a **Hologr
 </tr>
 </table>
 
+## What's new in 0.99.23
+
+- 🚀 **One press to start.** "Start with a ready-made identity" gets you chatting right away; the wizard is still
+  there if you want to choose everything yourself.
+- ✨ **Your Hologram Companion comes first.** The app leads with connecting it, shows one new thing to try right
+  after pairing, and tells you at once which of its own switches to turn on.
+- 😴 **Wakes up properly.** After your PC wakes from sleep, background work waits for the internet first, the nightly
+  review is more patient with the memory bank, and notices to you wait until they can be delivered.
+- 🤝 **Identities can hand each other jobs.** Ask your orchestrator to have another of your identities send, post or
+  reply for you. Everything passed on still waits for your OK.
+- 💬 **Easier on Discord.** Saying yes in your DM is simpler, your identity no longer pings people you did not name,
+  and mentions it missed while offline are answered late, with an apology.
+- 🧠 **Bring your own brain more easily.** The app says why an AI provider refused, tests a local model for you, and
+  can use an agent running on your own machine as an identity's brain.
+- 🐧 **New: Linux (early).** Waifu AI now runs on Linux desktops (x64). See [Linux (early)](#linux-early) below.
+
 ## What's new in 0.99.22
 
 - 💬 **Messages is now a main page.** One inbox for all your identities, and **New chat** is a people picker: search
@@ -99,7 +115,7 @@ Full details are on the [Releases](../../releases) page.
 | **1. Download** | The newest `waifu-ai-vX.Y.Z-win-x64.zip` from [**Latest**](../../releases/latest). |
 | **2. Unzip** | Into a folder you'll keep, such as Documents (not Downloads). There is nothing to install. |
 | **3. Start** | Double-click **`Waifu AI.exe`**, then read and accept the Terms of Use. |
-| **4. Make an identity** | On **Today**, press **Create your first identity**. Pick a type and a name. The free brain is fine to start. |
+| **4. Make an identity** | Press **Start with a ready-made identity** to be chatting in one press, or **Create your first identity** to pick a type and a name yourself. The free brain is fine to start. |
 | **5. Protect it** | Set a passphrase when the wizard asks (or later in **Settings → Security & backups**). Weekly backups then start on their own. |
 | **6. Say hello** | Click your identity in the left column, open **Conversations → Chat**, and type: *"Hi! What can you do?"* |
 
@@ -107,6 +123,28 @@ Full details are on the [Releases](../../releases) page.
 > Some antivirus programs (for example Bitdefender) may quarantine the unsigned `Waifu AI.exe`. If it disappears,
 > restore it from your antivirus quarantine and add an exception for the folder you keep it in.
 > Full walkthrough: [Getting started](docs/guides/01-getting-started.md).
+
+### Linux (early)
+
+1. Download `waifu-ai-vX.Y.Z-linux-x64.tar.gz` from [**Latest**](../../releases/latest).
+2. Unpack it into a folder in your home folder: `tar -xzf waifu-ai-vX.Y.Z-linux-x64.tar.gz`
+3. Start it: `./waifu-ai` (it opens in your browser; nothing to install).
+
+What "early" means:
+
+- **For a PC only you have an account on.** Another account on the same PC cannot read your data, and the sign-in
+  link is never shown where it could read it, but it can keep Waifu AI from starting.
+- The confirmation window, the desktop keyring, notifications and the way the browser is opened have been tested
+  against stand-ins only: no real desktop has run this build yet. If the browser does not sign you in (an error, the
+  page opens in an editor, nothing opens), run `./waifu-ai --no-open` and open the printed address; Waifu AI says so
+  itself after 20 seconds.
+- Under Windows Subsystem for Linux, start it with `./waifu-ai --no-open` and open the printed address in your
+  Windows browser.
+- If your keyring is locked when Waifu AI starts (automatic login), unlock it and press **Try again**; the app also
+  asks again by itself a few times. With no keyring, set a passphrase in **Settings → Security & backups**.
+- Keys kept by the desktop keyring are lost if that keyring is deleted or reset. Make a backup with a passphrase.
+- Waifu AI on Linux never updates itself: download new versions only from this page.
+- x64 with glibc only: no arm64 (Raspberry Pi), no Alpine.
 
 <table>
 <tr>
@@ -221,7 +259,8 @@ When an identity's budget runs out, it uses the free brain until the 1st. More i
 
 ## What you need
 
-- A **Windows PC, 64-bit (x64)**, with an internet connection. The unzipped app is about 100 MB.
+- A **Windows PC, 64-bit (x64)**, or a **Linux desktop (x64, early)**, with an internet connection. The unpacked app
+  is about 100 MB on Windows and about 130 MB on Linux.
 - That's all to start. Optional: an **Anthropic** or **OpenAI** API key, a **Discord** server you own, **Telegram**,
   **Home Assistant**, an **Internet Identity** (free) for the shared memory bank, a **Hologram Companion**, and for a
   identity in another place, a second PC for **Waifu AI Bridge** (plus **Tailscale** across networks).

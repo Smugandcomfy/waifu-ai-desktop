@@ -104,11 +104,40 @@ Two of your AIs talking in a channel stop by themselves when only goodbyes and t
 "you're welcome" is not sent, and [Activity](glossary.md#activity) says the thread was stopped. A person is never cut off by that
 rule.
 
+## After the PC was asleep or offline
+
+Discord only delivers messages while the bot is connected. When the [hub](glossary.md#hub) connects again after the PC slept or
+was off, each bot reads what it missed in the channels it is set up in, and in its DM with you, and catches up:
+
+- A message that mentions the bot (or that you sent it in your DM) and is no more than a day old is answered, oldest
+  first. The first late answer to each person starts with "Sorry, I was offline:".
+- At most 3 late answers per channel and 10 per reconnect. Anything beyond that, and anything older than a day, is
+  not answered: you get one line instead, for example "I missed 4 mentions in #general while I was offline."
+- In your quiet hours nothing is answered late. The messages that would have been answered wait, and are answered
+  when quiet hours end, under the same limits (a day old at most by then, 3 per channel, 10 in all, oldest first).
+  One that is older than a day by then is not answered: it is in your one line.
+- While "stop all writes" is on, nothing is answered late and nothing waits: you get the one line.
+- A "yes", a code or a command you sent while it was offline ("pending", "/model …", "turn on the hall light") is
+  never carried out late, in your DM or in a server channel. You are told what you typed and that it was not acted
+  on. Send it again.
+- A request in ordinary words that you sent while it was offline is answered, but nothing is done by itself: what it
+  would have done waits for your OK, the request says how long ago you asked, and it is approved in the app only.
+  Ask again in a new message and you get a fresh request you can answer with yes. A change to your home is not made
+  late at all: ask again.
+- A channel you had switched off is not caught up when you switch it back on.
+- Guests keep their usual limits; a late message counts like any other.
+- Nothing is answered twice, also not after a restart. A channel that is switched off, or a server that is not on
+  the list, is not read. The bot needs the "Read Message History" permission in a channel (the invite link asks
+  for it); without it that channel is skipped.
+
 ## Names and pings
 
 - An identity you renamed still answers to its [former name](glossary.md#former-name), its [public name](glossary.md#public-name) and its bot's name:
   "ask <old name> …" still reaches it.
 - A name that two of your identities could both answer to reaches nobody and pings nobody. Use the current name.
+- A reply in a server channel pings only the person it answers and anyone that person named in the same message
+  (you can name someone the bots have met by name: "say good morning to Robin"; a guest has to @mention them). Any
+  other @name in a reply is plain text and pings nobody. @everyone, @here and roles never ping.
 - When a post pings someone, the answer says who was really pinged ("Pinged: …") and who was not ("No one was
   pinged: …"). An @name the bot can't find is said in the approval, before you approve.
 - In a server channel the bot answers to its current name and its bot name at the start of a message, not to a

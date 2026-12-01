@@ -34,13 +34,22 @@ and sets a budget, checking each step.
 
 1. On the provider's website, create an API key and copy it.
 2. Open **Settings → Brains & keys → AI providers**.
-3. Paste it under **Anthropic** (for Claude) or **ChatGPT** (for OpenAI) and press **Save key**.
+3. Paste it under **Anthropic** (for Claude) or **ChatGPT** (for OpenAI). Press **Test** to check it before you
+   save it (one short question, a fraction of a cent), then **Save key**.
 4. Open **Identity → Personality** → **Brain & budget**.
 5. Under **Brain that answers messages**, pick **Claude** or **ChatGPT**.
 6. Check the **Monthly budget**. A new identity gets a $10 budget the first time you pick Claude or ChatGPT, and
    the app tells you. Change it there, or in **Monthly budgets**, and press **Set**.
 
 The key stays on this PC. Your messages and the tools' results go to that provider to be answered.
+
+**When a key is turned down**, Test and the chat say which it is:
+
+- "refused the key": it is wrong or was deleted. Copy all of it again, or make a new one.
+- "the account has no credit left": the key is right. Add credit or a payment method on the provider's website.
+- "looks like an OpenAI key, not an Anthropic one" (or the other way round): it was pasted in the wrong box. It
+  is not saved and not sent anywhere.
+- "accepted the key but not the model": check the model name, or clear it to use the default.
 
 ## Budgets and typical cost
 
@@ -73,8 +82,32 @@ sources. A turn that read a web page never acts on its own: anything it wants to
 off in **Settings → Brains & keys → Web search**.
 
 **Local model.** **Settings → Brains & keys → Local model** connects a model server you
-run (such as Ollama or LM Studio): give its address and model name, then press **Test**. Then pick **Local
-model** as an identity's brain. The built-in engine can also download a small model from Hugging Face for you;
+run (such as Ollama or LM Studio): give its address and model name, then press **Test**. Test asks the server
+one short question, as a chat would, and names the problem: nothing is answering at that address, the model is
+not there, the server wants an access token or refused it, its chat endpoint is off, or it is too slow. Then
+pick **Local model** as an identity's brain. Any http or https address is accepted: this PC, another machine on
+your network, or a server elsewhere. The messages that brain answers go to that address.
+
+**An agent as the brain (OpenClaw and others).** Anything that speaks the OpenAI chat format can be the Local
+model: put its address in the same box (it usually ends in /v1), its model name (for OpenClaw,
+`openclaw:` and the agent's name), and its **Access token** if it asks for one. In OpenClaw the Gateway's chat
+completions endpoint is off until you switch it on there. An address that redirects elsewhere is refused.
+
+Under **What answers at this address** you say which it is, and the page shows it:
+
+- **A plain model I run**: this hub's own brain. It uses the identity's tools and sees its memory notes.
+- **An agent with its own tools or memory**: an outside AI. It only chats; its answers are kept as its own words,
+  not yours (the nightly review and the day pages leave them out); it is not shown your memory notes or the hub's
+  status. Saving an access token makes the address an agent, and it stays one when the token is cleared or the
+  address changes.
+
+For an agent you can tick **Let it use the identity's tools**. It then has an outside AI's limits: what it asks to
+change waits for your OK, owner-only tools are refused, and a memory it writes is kept as not your own words.
+Ticking it, or changing an agent back to a plain model, asks for the hub passphrase (with no passphrase, a Yes
+window on this PC). Changing the address or the token unticks it. The token is kept on this PC with your API keys,
+sent to that address only and never shown again.
+
+The built-in engine can also download a small model from Hugging Face for you;
 the app knows the exact file for each model it offers, and a download that is not that file (its checksum or
 size differs) is deleted.
 

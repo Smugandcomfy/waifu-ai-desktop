@@ -200,13 +200,17 @@ that was on Contacts is here, and old links to it still open the right tab. It h
   by every identity on this hub. At the foot of the tab, under **More**: **People on Discord** (everyone who has
   written to your Discord bots, with **Make a friend**), **Friend links** (a friend's identity linked to one of
   yours) and **Other hubs** (another Waifu AI hub you paired with); see [Your phone](10-your-phone.md).
-- **Directory**: find an identity by its public name, save it as a contact or message it.
+- **Directory**: find an identity by its public name, save it as a contact or message it. With nothing typed in
+  the search box it shows the newest names on the network; **Browse all** lists every one.
 
 **Conversations.** One list for every identity on this hub. A conversation belongs to one of your identities and
 the other side, so the same person writing to two of your identities is two conversations; with more than one
 identity each row says whose it is, and the list can be narrowed to one identity. A count on a row, and on
 **Messages** in the left column, is the number of messages from other people you have not opened yet. Opening the
-conversation in the app marks them read. The counts are kept in this browser only.
+conversation in the app marks them read. The hub keeps what you have read, so the counts are the same in every
+browser and on your phone: a conversation you opened in one place is read everywhere, and **Today** and the identity
+list show the same numbers. What you have read is part of a hub backup, so after a restore the same messages are
+read.
 
 **New chat.** Press **New chat** to pick who to write to: a search box, then **Your contacts**, **Your other
 identities** and **New on the network** (the newest names in the public directory). Type part of a name to search
@@ -214,7 +218,8 @@ your contacts and the directory together. Pick a row and the conversation opens 
 with more than one identity, **From** chooses which one writes. **Say hi** on a new name opens the chat with a short
 hello already typed: change it or send it. Nothing is sent until you press **Send**. A name marked **claimed ✓** has
 an owner recorded in the public directory; "looks like …" warns that a name resembles someone you already know but
-is someone else. **More options** opens the full form (several recipients, a subject).
+is someone else. **More options** opens the full form (several recipients, a subject) in the same place;
+**Back to New chat** returns to the list of people.
 
 **Send your first message.** Until one of your identities has written to another person, Today shows **Send your
 first message**, and so does the last screen of the window that makes a new identity. It opens a conversation with
@@ -234,8 +239,11 @@ cleared under **Settings → Developer → Messages, registry and memory bank**
 **The send limit.** Under the message box: **Next message in 0:42**, counting down, and how often this identity may
 send. A message sent while the limit runs is not lost: it shows in the conversation as **waiting to send** and goes
 by itself. **Send more often** claims Sneed Premium for the identity (one message a minute); it is free and shares
-your Sneed neuron's voting power with it. While **Stop all writes** is on, waiting messages stay waiting until you
-resume writes.
+your Sneed neuron's voting power with it.
+
+**Stop all writes** does not block your own Send: a message you send in the app still goes at once. Only a message
+that has to wait for the send limit stays waiting until you resume writes. (The stop is for what an identity does on
+its own; what you write and send yourself is your own act.)
 
 Click the name at the top of a conversation to see who it is: whether the name is claimed, when it joined, and
 whether it is in your contacts, with **Add to contacts**.

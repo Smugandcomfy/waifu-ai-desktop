@@ -62,11 +62,43 @@ To turn it off, or to see it again with **Show it now**:
 **Settings → Appearance → Desktop pop-ups**, under **The daily update**. This browser
 remembers the choice, and which day it has shown.
 
+## Once-only tips on Today
+
+Under the tiles on Today, the hub now and then shows one short line about something you have not tried. Each line
+is shown once on this hub and never again:
+
+- From the day after your first chat, while no phone, Discord or Telegram is connected: **Reach (name) when you are
+  away from this PC**, with **Connect Discord** and **Connect your phone**.
+- A day or more after your first chat, while no reminder was ever set: **Ask (name) to remind you of something**, with
+  one example. Pressing the example puts its words in the chat box. Nothing is sent until you press Send.
+- When a nightly memory review (a dream) has finished: **(name) wrote down what was learned yesterday**, with
+  **Open Memory**.
+
+**Dismiss** ends a line with one press. So does pressing its button, or doing the thing it suggests. A line nobody
+answered leaves by itself after a week. There is one of these lines at a time, and at most one new line a day. They
+are built from what the hub knows (whether you chatted, what is connected), never from what anybody wrote. They do
+not show while the hub is locked. When the daily update shows anyway, the line is its tip.
+
+Today offers one next step at a time. While it says **Next: connect your Codie**, none of these lines shows. They
+start once a Hologram Companion is connected, or once you press **I have no Codie**.
+
+To turn these tips off, turn the daily update off: the same switch covers both.
+
+## While this PC sleeps
+
+Your identities live on this PC. While it sleeps, they are offline: nobody reaches them on Discord, by phone or on
+the Hologram Companion, and reminders wait. When the hub finds the PC was asleep for six hours or more over the last three days
+(a lunch break does not count), and a phone, Discord, Telegram or a Hologram Companion is connected, Today says so once:
+**(name) is offline while this PC sleeps**, with how to keep the PC awake while it is plugged in. On Windows that is
+in Windows Settings, under System, then Power. **Ignore** hides the line for good.
+
 ## Your first steps
 
-1. Make your first identity: on a new hub, Today shows **Create your first identity** (or open
-   **New identity**). One window walks you through it: what it is for, its name, its Hologram Companion or Discord bot,
-   its brain, its key, and a first hello. Every step after the name can be skipped and done later. See
+1. Make your first identity: on a new hub, Today shows **Start with a ready-made identity** and **Create your
+   first identity** (or open **New identity**). The first makes one in a single press, with the free brain
+   and the safe defaults, and opens its chat; you can rename it there and change everything later. The second
+   opens one window that walks you through it: what it is for, its name, its Hologram Companion or Discord bot, its brain, its
+   key, and a first hello. Every step after the name can be skipped and done later. See
    [Set up a new identity (Identities)](02-identities.md#set-up-a-new-identity).
 2. Back up its key: **Settings → Security & backups → Keys**.
 3. Keep talking: **Identity → Chat**.
@@ -75,6 +107,23 @@ Today's **Start here** card lists the getting-started steps. Once the basics are
 as "7 of 8 done · Try a reminder", with that step's button; open the line to see the rest.
 4. Optional: give it a better brain, put it on Discord, give it a memory bank, connect your phone.
 5. Try a reminder: type "remind me in 2 minutes to stretch" in Chat.
+
+## On Linux
+
+There is a Linux version for desktop PCs with an Intel or AMD processor (x64). It is one folder with nothing to
+install: unpack the download, then run `./waifu-ai` in a terminal in that folder, or double-click `waifu-ai` in
+your file manager and choose Run. The app opens as a page in your browser, on this PC only. Run it again to open
+the page again; `./waifu-ai --quit` stops it. There is no version for ARM computers yet.
+
+Three things differ from Windows:
+
+- **Keys.** If your desktop has a keyring and the `secret-tool` program, Waifu AI keeps its key there and your
+  keys are encrypted on disk. Without them your keys are stored in plain text until you set a passphrase, and
+  Today says so. See [Keys and safety](03-keys-and-safety.md).
+- **Confirming at this PC.** A few sensitive steps ask Yes or No in a small window on this desktop. That needs
+  `zenity` or `kdialog`. Without one of them those steps are refused until you set a passphrase.
+- **Updates.** Waifu AI tells you when a new version is out; you download and unpack it yourself. See
+  [Updates](20-updates.md).
 
 ## Today
 

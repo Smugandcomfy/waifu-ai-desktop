@@ -47,7 +47,7 @@ anything private. [Sneed Premium](glossary.md#sneed-premium) raises the limit to
 - `pause Mika` / `resume Mika`: stop or restart one identity acting on its own. The word after it must be one of
   your identities' names (a [former name](glossary.md#former-name) works); anything else is ordinary conversation.
 - `stop all writes` / `resume writes`: the emergency brake for every identity. Connected AI apps and devices are
-  refused any change while it is on.
+  refused any change while it is on. What you send yourself in the app (the **Send** button) still goes.
 - `run a dream` / `did the dream work?`: start the memory [dreaming](glossary.md#dreaming) now, or hear how the last one went.
 - `forget former names`: your identities stop answering to the names they had before you renamed them.
 - `connect P1234` / `no P1234`: let a [coding session](glossary.md#coding-session) connect, or refuse it. See [Text your coding session](12-text-your-coding-session.md).

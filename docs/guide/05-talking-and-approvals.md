@@ -62,6 +62,11 @@ contact or the full address instead.
 
 You can also answer from your phone: reply **yes** within 10 minutes, or text `pending` and then `yes 2`.
 
+If you ask an identity again for exactly the same thing while its request still waits, no second request is made: it
+shows you the same one again. When you name several people ("send hello to Ann, Bob and Cy") and a message was
+prepared for only some of them, the [hub](glossary.md#hub) adds its own line saying who was prepared and who was not, so you
+can ask for the others.
+
 In your own Discord DM with an identity, a plain **yes** also approves what it just asked you there (a message, a
 reply, a post, a setting), within 10 minutes. It never approves money or the shop. The rules, and the switch to turn
 it off, are in [Approve with a plain yes in my own chat (Keys and safety)](03-keys-and-safety.md#approve-with-a-plain-yes-in-my-own-chat).
@@ -168,7 +173,9 @@ anything private. Each identity can send one every 10 minutes ([Sneed Premium](g
 wants to do waits for your OK, a settings change you ask for in a chat waits too, and running coding tasks stop.
 A connected AI app, device or [bridge](glossary.md#bridge) is refused any change (it can still read) until you text
 `resume writes`. The hub's own notes stop too: no facts are taken from conversations and no conversation summaries
-are written; the conversations wait and are summed up after `resume writes`. See [Your phone](10-your-phone.md).
+are written; the conversations wait and are summed up after `resume writes`. Your own **Send** in the app is not
+stopped: a message you write and send yourself still goes. Only one that has to wait for the send limit stays
+waiting until `resume writes`. See [Your phone](10-your-phone.md).
 
 **Activity.** [Activity](glossary.md#activity) in the ☰ menu shows every request: what was asked, who acted, how it
 ended, and what still needs you. Tick **Needs attention** to see only those.

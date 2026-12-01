@@ -106,6 +106,55 @@ Don't run an older copy of Waifu AI on the same data while a newer one runs. Qui
 - **A real Hologram Companion is unreachable**: it must be on the same Wi-Fi as this PC (or use a bridge). See
   [Your Hologram Companion](17-your-hologram-companion.md).
 
+## On Linux
+
+- **Nothing opens when I start it.** Without a desktop session (a text console, or over ssh) no browser can be
+  opened: `./waifu-ai` prints the page's address instead (a line starting with `UI:`). Open that address in a
+  browser on the same PC. That line is the key to your app for one minute: do not paste it anywhere.
+- **The browser says it cannot open a file in a folder named `waifu-ai-open`, the page opens in an editor, or
+  nothing opens.** Waifu AI hands your desktop a small private page that signs you in, instead of putting the
+  sign-in link where other accounts could see it. Your desktop opens it with whatever it uses for web page files,
+  which on some PCs is an editor or a browser that may not read it. Run `./waifu-ai --no-open` in a terminal: it
+  prints a line starting with `UI:`; open that address in your browser yourself. Waifu AI says so itself in the
+  terminal when a page has not signed in after 20 seconds, and again at the next start.
+- **The browser Waifu AI started behaves oddly (a program it needs is not found).** A browser that Waifu AI starts
+  gets a short list of settings and only the system's program folders. Start your browser yourself first, then
+  start Waifu AI: it then only hands the page to the browser that is already running.
+- **Windows Subsystem for Linux.** Waifu AI does not open a Windows browser from inside it. Start it with
+  `./waifu-ai --no-open` and open the printed address in your Windows browser.
+- **"this download is for Linux on x64 PCs".** The Linux version runs on Intel and AMD processors only. There is
+  no version for ARM computers (such as a Raspberry Pi) yet.
+- **Double-clicking does nothing.** Some file managers open scripts in an editor or ask first. Start it from a
+  terminal in the Waifu AI folder with `./waifu-ai`, or allow running it as a program in the file's properties.
+- **"Waifu AI cannot show its confirmation window on this PC".** Install `zenity` (or `kdialog` on KDE) and start
+  Waifu AI from your desktop session, or set a passphrase in
+  **Settings → Security & backups**: with a passphrase the app asks for it instead of the window.
+- **Today says the keys are in plain text.** The line says why the desktop keyring is not used (for example,
+  `secret-tool` is not installed, or there is no keyring in this session). Set a passphrase, or install
+  `secret-tool` (the package is called `libsecret-tools` or `libsecret`), sign in to your desktop and start Waifu
+  AI again.
+- **"Waiting for your desktop keyring".** The hub's key is in your desktop keyring, and the keyring was locked or
+  not running when Waifu AI started (this is usual with automatic login). Unlock the keyring and press **Try
+  again** on that screen. Waifu AI also asks again by itself a few times in the first half hour, then stops so
+  that unlock windows do not pile up; it asks once more each time you open the app. Nothing was changed, and
+  nothing else is used in the keyring's place.
+- **"Your keyring did not give the key".** The keyring answered without the key. Most often it is still locked
+  (for example, its unlock window was closed): unlock it and press **Try again**. Only if the keyring really does
+  not hold the key (a new PC, a new account, or a new keyring after a password reset) restore from a backup made
+  with a passphrase. Waifu AI never puts a new key in a keyring while your files depend on the old one.
+- **"The keyring is switched off for this start".** Waifu AI was started with `WAIFU_NO_KEYRING=1`, and this hub's
+  keys are in the keyring. Quit it and start it again without that setting.
+- **Start at login is refused.** The Waifu AI folder is somewhere other accounts can change, such as the system's
+  temporary folder or a shared folder. Move it into your home folder and start it from there.
+- **A PC you share.** Waifu AI is made for a PC only you use. Another account on this PC cannot read your data,
+  and the sign-in link is never put where it could read it. It can keep Waifu AI from starting (the message says
+  another program holds its lock): restart the PC.
+- **A copy that does not respond.** Find its process number in the message, then in a terminal run `kill` with
+  that number (your system monitor can end it too). Then start Waifu AI again.
+- **The doctor.** In the Waifu AI folder run `./waifu-ai doctor`; it prints the report in the terminal. Add
+  `--shareable` for one without folder paths, Hologram Companion addresses or identity IDs.
+- **The log** is `helper.log` in the data folder: the `waifu-ai` folder inside `.config` in your home folder.
+
 ## Where the log is
 
 The hub writes a log called `helper.log` in its data folder, `%APPDATA%\WaifuAI` on Windows (paste that into

@@ -63,8 +63,9 @@ request still waits, no second request is made: you are shown the same one.
 
 ### What it does on its own
 
-Open the identity's **What it may do** tab. **Actions & autonomy** asks **How much can it do on its own?** and
-has three cards:
+Open the identity's **What it may do** tab. The **Actions & autonomy** card has three sub-tabs: **Level**, **What
+it may do** (the allow list and spending limits) and **History**. **Level** asks **How much can it do on its
+own?** and has three cards:
 
 - **Ask me first**: it reads new messages and suggests what to do; every action waits for your OK.
 - **Everyday things on its own**: replies, reminders and notes happen on their own; everything else waits.
@@ -93,8 +94,9 @@ Your identity can have its own Discord bot. In your server it chats with your me
 **You'll need:** a Discord account (turn on two-factor login), a Discord server you own (in Discord: **+** →
 **Create My Own**; it's free), and Waifu AI running on this PC.
 
-The Discord card is on the identity's **Where it lives** tab. Which servers and channels it answers in is on
-**Teamwork → Places**.
+The Discord card is on the identity's **Where it lives** tab. It has three sub-tabs: **Set up**, **Where it
+answers** and **You & guests**. **Teamwork → Places** shows every server and channel for all your bots in one
+table.
 
 **The easy way:** on **Where it lives → Discord**, press **Guided setup**. It walks you through every step and
 checks each one (the token, the connection, the invite, the pairing).
@@ -104,12 +106,12 @@ checks each one (the token, the connection, the invite, the pairing).
 1. Go to discord.com/developers, press **New Application**, name it after your identity, press **Create**.
 2. Open **Bot**. Add a picture if you like. Turn **Public Bot** off. Leave **Message Content** off.
 3. Press **Reset Token**, confirm, and **Copy**. Never share this token.
-4. In Waifu AI, on the Discord card, paste it under **Bot token** and press **Save**, then **Test**. Wait until
+4. In Waifu AI, on the Discord card's **Set up** sub-tab, paste it under **Bot token** and press **Save**, then **Test**. Wait until
    it says **Connected**.
 5. Press **Invite to a server**, pick your server and press **Authorize**.
 6. Open **Teamwork → Places** and press **Add this server** beside your identity (or **Allow #channel** under a
    channel). Until you do, the bot answers no one there.
-7. On the Discord card, press **Pair my Discord account** and send the bot the `pair …` line it shows, in a DM.
+7. On the card's **You & guests** sub-tab, press **Pair my Discord account** and send the bot the `pair …` line it shows, in a DM.
    Now it knows you're you.
 
 **Good to know:**
@@ -117,7 +119,8 @@ checks each one (the token, the connection, the invite, the pairing).
 - In a channel it answers when mentioned (or answers everything in a **listen** channel, which needs Message
   Content switched on in the Developer Portal). Channels are set on **Teamwork → Places**.
 - Everyone else in your server is a **guest**: chat only, no tools, no memory, no wallet. **Guest limits** (on
-  the Discord card) caps their daily cost (default $1.00 a day).
+  the card's **You & guests** sub-tab) caps their daily cost (default $1.00 a day) and their replies (20 per
+  member a day).
 - On Discord, anything more than a simple setting (a message, a post, a vote, a reminder, a payment) becomes an
   approval. You can always give it **in the app or on your phone**.
 - **A plain yes in your own DM.** When your identity asks for your OK in your own DM with it, you can reply

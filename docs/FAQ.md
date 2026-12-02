@@ -420,7 +420,8 @@ the anonymous daily usage report (below). The app's own page is reachable only f
 
 ### What's in the anonymous usage report?
 Counts only, once a day: the app version and system type, which features and kinds of brain are used, roughly
-how many identities you have, how often actions succeed or fail, error codes, timing ranges and crash signatures.
+how many identities you have, how often actions succeed or fail, error codes, timing ranges and crash signatures,
+and your country, language and time zone (to the hour).
 **Never** your messages, memories, contacts, names, keys, addresses, Discord or phone ids, or anything you type.
 It has no permanent id, just a random number replaced every month. **Settings → Updates → Usage report** shows
 the last report exactly as sent. The Terms of Use describe it.

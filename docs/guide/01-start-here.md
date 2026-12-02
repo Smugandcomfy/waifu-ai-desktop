@@ -102,11 +102,11 @@ in Windows Settings, under System, then Power. **Ignore** hides the line for goo
    [Set up a new identity (Identities)](02-identities.md#set-up-a-new-identity).
 2. Back up its key: **Settings → Security & backups → Keys**.
 3. Keep talking: **Identity → Chat**.
+4. Optional: give it a better brain, put it on Discord, give it a memory bank, connect your phone.
+5. Try a reminder: type "remind me in 2 minutes to stretch" in Chat.
 
 Today's **Start here** card lists the getting-started steps. Once the basics are done it folds to one line, such
 as "7 of 8 done · Try a reminder", with that step's button; open the line to see the rest.
-4. Optional: give it a better brain, put it on Discord, give it a memory bank, connect your phone.
-5. Try a reminder: type "remind me in 2 minutes to stretch" in Chat.
 
 ## On Linux
 

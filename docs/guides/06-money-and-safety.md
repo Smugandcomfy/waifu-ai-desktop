@@ -88,8 +88,7 @@ needs fixing. Today shows the lines that need you.
 Each identity's principal is also a wallet address on the Internet Computer. The wallet is optional. **It moves
 real money: transfers are real and final.**
 
-1. Open the identity's **More** tab and find the **Wallet** card. (Don't see it? Switch to **All details** in the
-   **☰** menu.)
+1. Open the identity's **More** tab and find the **Wallet** card.
 2. **To receive:** copy the **Address** and send tokens to it from any wallet. You'll be told when they arrive.
 3. **To send:** pick a token, the recipient and the amount, press **Review send**, check it, then **Send**.
 
@@ -106,8 +105,9 @@ won't let it go twice).
 
 - **Every send waits for your OK by default.** The approval shows the full address it pays, your name for it,
   and whose it is, and it's fixed to that address and amount.
-- **Spend caps:** the identity's **What it may do → Actions & autonomy** can give each token a cap per send and
-  per 24 hours. A token with no cap is never sent without your OK.
+- **Spend caps:** on the identity's **What it may do** tab, **Actions & autonomy** has a sub-tab also called
+  **What it may do**. Open **Change what it may do without asking, and its spending limits** there to give each
+  token a cap per send and per 24 hours. A token with no cap is never sent without your OK.
 - **Connected apps never move money on their own.** A send or purchase asked by an AI app or device always
   waits for you.
 - **A plain "yes" never moves money.** The easy yes in your own Discord DM covers messages and settings, never

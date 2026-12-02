@@ -36,7 +36,7 @@ the last few turns every brain reads.) On any memory, **Why?** shows where it ca
 they are written again without it. Saying "forget that…" to your identity does the same. Tell it the fact again
 and it is remembered again.
 
-Notes on this PC keep 50 per identity; when full, the oldest go first. A memory bank holds more.
+Notes on this PC keep 200 per identity; when full, the oldest go first. A memory bank holds more.
 
 ## Days: "what did we do yesterday?"
 

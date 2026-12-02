@@ -130,7 +130,7 @@ Discord**.
   come first: while the hub has something for the Hologram Companion, a stranger gets the guest brain (or "away") at once. A
   Hologram Companion that is busy, asleep, locked, unpaired or offline is not waited for. Activity says why, once an hour.
 - The guest limits on the Discord card still apply to each stranger. The character's answers cost no API money; **Settings → Brains & keys → Monthly budgets** shows how many strangers it answered today.
-- A My place Hologram Companion never takes a stranger's turn: it is your own tube. Switch it back to My place and strangers get
+- A My place Hologram Companion never takes a stranger's turn: it is your own device. Switch it back to My place and strangers get
   the guest brain again (your choice is kept for when it is a Public companion again).
 - Through a bridge it works only with the Public companion bridge tokens you had when you chose it, with **The
   bridge may answer** on and the bridge connected. A token made later gets no stranger's words until you choose

@@ -17,7 +17,6 @@ need them.
 | 🌉 | 08 | [Waifu AI Bridge](08-waifu-ai-bridge.md) | You want a Hologram Companion in another place: a second home, a studio, a shop |
 | 🏠 | 09 | [Your home (Home Assistant)](09-home-assistant.md) | You'd like your identities to run the lights, the heating and more |
 
-The first seven guides on one page, with screenshots: the [Waifu AI Handbook](https://claude.ai/artifact/Hi2RCPNv8xwBT3G7P8QTPZ).
 Short questions? Try the [FAQ](../FAQ.md). The big picture? [How it works](../HOW_IT_WORKS.md). Ideas for your setup? See the fourteen [use cases](../USE_CASES.md). Back to the [main page](../../README.md).
 
 Looking for one screen or one setting? The [full reference guide](../guide/README.md) is the same help the app

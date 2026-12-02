@@ -166,8 +166,10 @@ If a brain is busy or fails, the next one answers, ending with the free one.
 
 ## The orchestrator 🎼
 
-Give one identity a baton. The **orchestrator** runs small jobs across your other identities for you: it asks
-them things, waits for their answers, passes messages between them and tells you how it went.
+Give one identity a baton. The **orchestrator** runs small jobs across your other identities for you: it reads
+the hub's status, asks them questions, waits for their answers and tells you how it went. It can also have
+another identity's Hologram Companion say a short line aloud (not in its quiet hours), and pause an identity. A
+job never makes another identity send or post: what a job asks an identity is a question.
 
 It lives on the **Teamwork** page, which is in the left column once you have two identities. Teamwork has four
 sections: **The team**, **The orchestrator**, **Unsafe mode** and **Places** (where your Discord bots answer).
@@ -215,7 +217,7 @@ requests to my other identities**. It is off until you turn it on, and turning i
 
 - Type the request to the orchestrator in your own chat with it: your phone, Telegram or your Discord DM.
 - The other identity prepares the action, and it **waits for your OK in the app**. Nothing is sent before you
-  approve it, even when that identity is set to act on its own.
+  approve it, even when that identity is set to act on its own, and even while Unsafe mode is on.
 - The approval says who asked, for example "asked by Aria (orchestrator)".
 - When you approve or decline, the orchestrator tells you in one short line how it ended.
 - It works for a message, a reply, a Discord post, a vote, or adding a contact. It never works for money, the

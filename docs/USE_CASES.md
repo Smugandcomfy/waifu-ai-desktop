@@ -180,7 +180,7 @@ flowchart LR
 | Setting | Choice |
 |---|---|
 | Brain | Local model, $0 |
-| Memory bank | Off: notes stay on this PC (up to 50 per identity) |
+| Memory bank | Off: notes stay on this PC (up to 200 per identity) |
 | Discord / Telegram / Sneed | Off |
 | Passphrase | On |
 | Backups | Weekly, to an encrypted drive |
@@ -255,7 +255,7 @@ flowchart LR
 
 **A day:**
 - **Morning:** Raj texts Atlas on Telegram, "brief me". Atlas runs a job: it reads Ledger's notes from yesterday and
-  Tick reads the summary aloud.
+  has Tick say the summary aloud. Because the job read private notes, the spoken line waits for Raj's OK first.
 - **During the day:** his script sends alerts through the hub's local tool API, and Tick says them out loud at his
   desk ("BTC position closed, plus 2.1 percent"). Deposits into his wallets are announced (tiny ones are skipped).
 - **A reminder every 30 minutes:** "check your stops".
@@ -299,8 +299,9 @@ connected apps, doors and alarms, or keys and pairing, and it gives viewers noth
 were stolen, the thief could act as her until it turns off, which is why she keeps it short.
 
 **Why it works:** one message from her DM starts a job: "Stage, tell Desk to announce the giveaway, and have Hype post
-the rules." For Hype to post, Luna has ticked **May pass on my requests to my other identities** for Stage; the
-post is prepared by Hype and waits for her OK in the app. Her bots ping only the people a message names, never
+the rules." Stage has Desk's Hologram Companion say the line (from Discord, at most 3 spoken lines a job). A job
+never makes another identity post, so for Hype's post Luna has ticked **May pass on my requests to my other
+identities** for Stage: Hype prepares the post and it waits for her OK in the app, also while Unsafe mode is on. Her bots ping only the people a message names, never
 @everyone. Two of her own bots can talk to each other at most twice per channel every 10 minutes, so they can't
 loop. **Ceiling:** $45 a month; viewers chat inside each bot's $1-a-day guest budget.
 
@@ -360,7 +361,7 @@ So a big setup is **several hubs, each run by one team member**, paired with eac
 ## Case study 8: The influencer network (50 bots)
 
 **Who:** Nova, a creator with a large fan community. Nova's team runs **50 identities**: fan-club bots in different
-Discord servers, each with its own persona, plus **three orchestrators** that keep them on message.
+Discord servers, each with its own persona, plus **three orchestrators** that check on them for their owners.
 
 **Setup:** three hubs on three PCs, one per team member (Nova, a community manager and a moderator lead). Each hub
 has its own AI key, one orchestrator and 15 to 16 bots.
@@ -470,7 +471,8 @@ flowchart TB
 | Quiet hours | Store hours | Follow the hub: silent after closing |
 
 **A morning:** the manager tells Maven in the app, "Announce the scarf sale in every store at 10." Maven runs one
-job, and every greeter says the line through its bridge. Shoppers then ask the greeter about the sale, sizes and
+job that has each greeter's Hologram Companion say the line through its bridge (a line of up to 300 characters,
+outside quiet hours). The job only has them speak: it never makes a greeter send or change anything. Shoppers then ask the greeter about the sale, sizes and
 where the fitting rooms are, and get quick, friendly answers in Fern's voice.
 
 **Peace of mind:** shoppers can chat as much as they like, but nobody in a store can change the hub, read the team's
@@ -573,7 +575,7 @@ flowchart TB
 | Control channel | Telegram | n/a |
 
 **A day:** from Telegram, Kai sends Control: "Tell every site we close at 4 today for the holiday." Control runs one
-job and each site's identity says the line. "Which sites are quiet?" gets a status answer. "Pause site 7" rests
+job that has each site's Hologram Companion say the line (outside its quiet hours). "Which sites are quiet?" gets a status answer. "Pause site 7" rests
 that identity until Kai resumes it in the app.
 
 **Opening a new pop-up:** Kai sets up the bridge PC on site and texts Control *"bridge code for Site 11"*. He
@@ -783,7 +785,7 @@ xychart-beta
 | Telegram | 1 bot per hub | Use Discord for many bots |
 | Claimed public names | 25 per person | A claimed name is kept a year at a time; unclaimed names are 72-hour leases the hub renews |
 | Memory bank | 32 identities per person's space | Spread big teams across people |
-| Local notes | 50 per identity | The bank holds more |
+| Local notes | 200 per identity | The bank holds more |
 | Add-ons and skills | 20 add-ons per hub; 20 skills per identity | Only you can use them; changes ask first |
 | Hologram Companions | On the hub's Wi-Fi, or anywhere with Waifu AI Bridge | One bridge (a PC that stays on) per Hologram Companion; several of your identities can share that device |
 | Bridge visitors | The guest brain within the identity's daily guest budget ($1 a day by default); up to six questions a minute per bridge | Everyone at a Public companion is a friendly guest |

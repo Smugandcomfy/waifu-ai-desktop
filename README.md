@@ -117,7 +117,7 @@ Full details are on the [Releases](../../releases) page.
 | **3. Start** | Double-click **`Waifu AI.exe`**, then read and accept the Terms of Use. |
 | **4. Make an identity** | Press **Start with a ready-made identity** to be chatting in one press, or **Create your first identity** to pick a type and a name yourself. The free brain is fine to start. |
 | **5. Protect it** | Set a passphrase when the wizard asks (or later in **Settings → Security & backups**). Weekly backups then start on their own. |
-| **6. Say hello** | Click your identity in the left column, open **Conversations → Chat**, and type: *"Hi! What can you do?"* |
+| **6. Say hello** | Click your identity in the left column (its page opens on **Chat**) and type: *"Hi! What can you do?"* |
 
 > 🛡️ **"Windows protected your PC"?** The app isn't code-signed yet. Click **More info → Run anyway**.
 > Some antivirus programs (for example Bitdefender) may quarantine the unsigned `Waifu AI.exe`. If it disappears,
@@ -148,7 +148,7 @@ What "early" means:
 
 <table>
 <tr>
-<td width="50%"><img src="assets/screenshots/wizard.png" alt="The new-identity wizard"><br><sub><b>The wizard:</b> type, name, device, key protection.</sub></td>
+<td width="50%"><img src="assets/screenshots/wizard.png" alt="The new-identity wizard"><br><sub><b>A new identity:</b> one window walks you through it.</sub></td>
 <td width="50%"><img src="assets/screenshots/today.png" alt="Today, with the Start here checklist"><br><sub><b>Today:</b> a Start here checklist, what waits for you, what's coming up.</sub></td>
 </tr>
 </table>
@@ -220,7 +220,7 @@ across two homes, with diagrams and budgets:
 
 The bridge lets a Hologram Companion **somewhere else** talk to your hub at home.
 
-1. On your hub, open your identity → **Device → Through a bridge**. Choose **Public companion** or **My place**,
+1. On your hub, open your identity's **Where it lives** tab and, on the **Device** card, choose **Through a bridge**. Choose **Public companion** or **My place**,
    and press **New bridge token** (My place asks for your passphrase).
 2. On a Windows PC next to the Hologram Companion, download the newest **`waifu-ai-bridge-vX.Y.Z-win-x64.zip`**
    from [**Latest**](../../releases/latest), unzip it, and double-click **`Waifu AI Bridge.exe`**. (On Linux, macOS
@@ -236,7 +236,7 @@ a bridge an expiry date. The full walkthrough is in [08 · Waifu AI Bridge](docs
 
 <p align="center"><img src="assets/diagrams/permissions.svg" alt="Who may do what on a normal day: reads run for you everywhere; writes ask first in the app and wait for your OK elsewhere; friends and strangers get almost nothing" width="100%"></p>
 
-- **Writes wait for you** by default. Loosen it per identity under **Behaviour → Actions & autonomy**.
+- **Writes wait for you** by default. Loosen it per identity under **What it may do → Actions & autonomy**.
 - **One OK, one action:** an approval covers exactly what the card shows, and it runs once.
 - **Money never moves on its own** unless you set a spend cap.
 - **Someone else's words** (a web page, a picture, a stranger's message, something heard in the room) make
@@ -262,7 +262,7 @@ When an identity's budget runs out, it uses the free brain until the 1st. More i
 - A **Windows PC, 64-bit (x64)**, or a **Linux desktop (x64, early)**, with an internet connection. The unpacked app
   is about 100 MB on Windows and about 130 MB on Linux.
 - That's all to start. Optional: an **Anthropic** or **OpenAI** API key, a **Discord** server you own, **Telegram**,
-  **Home Assistant**, an **Internet Identity** (free) for the shared memory bank, a **Hologram Companion**, and for a
+  **Home Assistant**, an **Internet Identity** (free) for the shared memory bank, a **Hologram Companion**, and for an
   identity in another place, a second PC for **Waifu AI Bridge** (plus **Tailscale** across networks).
 
 Your identities are online only while Waifu AI runs: a sleeping PC means a sleeping bot.
@@ -346,9 +346,9 @@ For licensing inquiries: smugandcomfy@gmail.com
 
 - **Something not working?** Check [Troubleshooting](docs/guides/07-updates-and-troubleshooting.md) and the [FAQ](docs/FAQ.md) first.
 - **Still stuck?** Open an [issue](../../issues). **Settings → Security & backups → Sessions and diagnostics →
-  Copy diagnostics** makes a short report to paste in (keys and tokens are removed; it does include your
-  identities' names, so trim those if you like). Never post your keys, passphrase, API keys, bot tokens or
-  backup files.
+  Copy shareable diagnostics** copies a short summary to paste in: the version and a few settings as on or off.
+  It holds no identity names, no addresses, no paths and no log lines. Never post your keys, passphrase, API
+  keys, bot tokens or backup files.
 - **What's new:** every version's notes are on the [Releases](../../releases) page.
 
 <p align="center"><img src="assets/screenshots/today-night.png" alt="Today in the Kawaii Night theme" width="70%"><br>

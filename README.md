@@ -285,7 +285,7 @@ The **[full reference guide](docs/guide/README.md)** is the same help the app sh
 
 Inside the app, **Help** in the **☰** menu and the **?** on each card open help for exactly where you are.
 More: [How it works](docs/HOW_IT_WORKS.md) · [The Waifu AI Network](docs/NETWORK.md) ·
-[Handbook](https://claude.ai/artifact/Hi2RCPNv8xwBT3G7P8QTPZ).
+[Use cases](docs/USE_CASES.md) · [FAQ](docs/FAQ.md).
 
 ## Privacy, in plain words
 

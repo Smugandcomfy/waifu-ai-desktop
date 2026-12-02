@@ -30,7 +30,7 @@ private notebook that never touches the cloud, or a network of bots run by a who
 | 🏢 **Enterprise** | 8 to 11 | 6 to 50 identities, one big hub or several hubs |
 | 🌉 **Bridges and smart homes** | 12 to 14 | An identity in another place, a public greeter, a home that listens |
 
-Every case study uses features that exist in **Waifu AI Desktop v0.99.18**. Where a setup reaches a limit of the
+Every case study uses features that exist in **Waifu AI Desktop v0.99.23**. Where a setup reaches a limit of the
 app, we say so and show how the case study plans around it. The people and businesses are illustrations, not
 customers.
 
@@ -38,17 +38,18 @@ customers.
 
 | Block | What it is | Where to read more |
 |---|---|---|
-| 💖 **Hub** | The app on your Windows PC. Everything runs here. One person, one hub, is the usual setup. | [Getting started](guides/01-getting-started.md) |
+| 💖 **Hub** | The app on your Windows PC (or, early, a Linux desktop). Everything runs here. One person, one hub, is the usual setup. | [Getting started](guides/01-getting-started.md) |
 | 🤖 **AI identity** | An identity with its own name, memory, key and personality. No device needed. | [Identities and brains](guides/02-companions-and-brains.md) |
 | ✨ **Hologram Companion** | An identity with a body: a device on your Wi-Fi that speaks, rings alarms and changes the lights. | [Your Hologram Companion](guides/05-your-hologram-companion.md) |
 | 🧠 **Brain** | What thinks for an identity: the free on-chain AI, a local model on your PC, or Claude / ChatGPT with your key and a monthly budget. | [Identities and brains](guides/02-companions-and-brains.md) |
-| 🎼 **Orchestrator** | One identity per hub that runs jobs across your other identities, inside limits you set. | [Identities and brains](guides/02-companions-and-brains.md) |
-| 💬 **Channels** | The app's Chat, a Discord bot per identity, one Telegram bot per hub, and Sneed SMS from your phone. | [Talking everywhere](guides/03-talking-everywhere.md) |
+| 🎼 **Orchestrator** | One identity per hub that runs jobs across your other identities, inside limits you set. With a switch you turn on, it can pass your request on to another identity, which then waits for your OK. | [Identities and brains](guides/02-companions-and-brains.md) |
+| 💬 **Channels** | The app's Chat and Messages page, a Discord bot per identity, one Telegram bot per hub, and Sneed SMS from your phone. | [Talking everywhere](guides/03-talking-everywhere.md) |
 | ✅ **Approvals** | Anything that sends, spends or changes things waits for your OK in the app or on your phone. | [Money and safety](guides/06-money-and-safety.md) |
 | 🗂️ **Memory bank** | One shared memory for all the identities you enroll (optional). | [Memory and dreams](guides/04-memory-and-dreams.md) |
-| 🌉 **Waifu AI Bridge** | A small Windows program that connects a Hologram Companion in another place to your hub. **My place** for somewhere you control, **Public companion** to greet visitors. | [Waifu AI Bridge](guides/08-waifu-ai-bridge.md) |
+| 🌉 **Waifu AI Bridge** | A small program that connects a Hologram Companion in another place to your hub. **My place** for somewhere you control, **Public companion** to greet visitors. | [Waifu AI Bridge](guides/08-waifu-ai-bridge.md) |
 | 🏠 **Home Assistant** | Your identities run the lights, heating and more, from the devices you tick, with locks always asking you. | [Your home](guides/09-home-assistant.md) |
 | 🔌 **Connected apps** | Your own scripts and AI tools can talk to an identity through the hub's local tool API or MCP, with a key you control. | [FAQ](FAQ.md) |
+| 🧩 **Add-ons and skills** | An add-on lets an identity use software you already have through its API (up to 20 per hub); a change always asks you first. A skill is a short routine you write for one identity. | [Identities and brains](guides/02-companions-and-brains.md#add-ons-connect-your-own-software) |
 
 ---
 
@@ -129,7 +130,8 @@ flowchart LR
 **A day with Pip:** 7:30 the alarm rings and the lights come on. "Remind me at 2 to email my tutor." In the evening:
 "What do I have tomorrow?"
 
-**Why it works:** nothing to buy and nothing to configure beyond the wizard. **Good to know:** the free brain is
+**Why it works:** nothing to buy and little to set up: the guided window makes Pip in a few steps, and Today
+then leads Mia to connect her Hologram Companion. **Good to know:** the free brain is
 simpler than Claude or ChatGPT, and day pages and dreams need a paid key. Pip is online only while the PC is on.
 
 ## Case study 2: The duo
@@ -178,12 +180,13 @@ flowchart LR
 | Setting | Choice |
 |---|---|
 | Brain | Local model, $0 |
-| Memory bank | Off: notes stay on this PC (up to 200 per identity) |
+| Memory bank | Off: notes stay on this PC (up to 50 per identity) |
 | Discord / Telegram / Sneed | Off |
 | Passphrase | On |
 | Backups | Weekly, to an encrypted drive |
 
-**Why it works:** the conversation goes from the app to a model running on the same PC and back. **Good to know:**
+**Why it works:** the conversation goes from the app to a model running on the same PC and back. **Test** on
+the Local model setting checks the connection and names the problem if there is one. **Good to know:**
 local models are smaller than Claude or ChatGPT, and a good one wants a PC with plenty of memory. The anonymous daily
 usage report contains counts only, never notes or messages; you can read each report in Settings.
 
@@ -258,6 +261,9 @@ flowchart LR
 - **A reminder every 30 minutes:** "check your stops".
 - **Away from the desk:** he texts Atlas on Telegram and gets the latest from Ledger's notes.
 
+**An add-on, too:** Raj's to-do app has a web API, so he connects "add a task" as an add-on and switches it on for Ledger. "Ledger, add
+'review stops' to my list" asks him first, because it changes something.
+
 **Safety:** a connected app's key can be read-only. Any send it asks for (a message, a payment) waits for Raj's
 OK, which is why his script speaks through Tick instead of texting him. The orchestrator is never offered the
 wallet. **Ceiling:** $45 a month, plus the orchestrator's own $5-a-day cap.
@@ -293,7 +299,9 @@ connected apps, doors and alarms, or keys and pairing, and it gives viewers noth
 were stolen, the thief could act as her until it turns off, which is why she keeps it short.
 
 **Why it works:** one message from her DM starts a job: "Stage, tell Desk to announce the giveaway, and have Hype post
-the rules." Two of her own bots can talk to each other at most twice per channel every 10 minutes, so they can't
+the rules." For Hype to post, Luna has ticked **May pass on my requests to my other identities** for Stage; the
+post is prepared by Hype and waits for her OK in the app. Her bots ping only the people a message names, never
+@everyone. Two of her own bots can talk to each other at most twice per channel every 10 minutes, so they can't
 loop. **Ceiling:** $45 a month; viewers chat inside each bot's $1-a-day guest budget.
 
 ## Case study 7: The developer's lab
@@ -409,8 +417,9 @@ pie showData
 - **Keys.** Each hub has its own AI keys, so the team splits the bill and sees each member's spend.
 - **Orchestrators.** Each hub has exactly one.
 
-**What it can't do:** the bots don't sell anything or take payments. They can talk about Nova's merch and share the
-store link from their persona; the sale happens in Nova's own store.
+**What it can't do:** Discord bots don't sell anything or take payments. They can talk about Nova's merch and share the
+store link from their persona; the sale happens in Nova's own store. (Selling is for a Public Hologram Companion:
+see case study 13.)
 
 **Ceiling:** about $220 a month in budgets (3 × $40 + 20 × $5). The 27 free-brain bots cost nothing.
 
@@ -468,7 +477,9 @@ where the fitting rooms are, and get quick, friendly answers in Fern's voice.
 messages or move money. If a store's internet drops, its bridge reconnects by itself as soon as it's back.
 
 **Good to know:** the greeters chat from their personality and the announcements head office sends; payments stay
-at the till. Each greeter answers up to six questions a minute.
+at the till. (A Public companion can also sell from stores you choose in the app, with the shopper paying on the
+store's own checkout; Willow & Thread keeps its sales at the till.) Each greeter answers up to six questions a
+minute.
 
 **Ceiling:** $190 a month (Maven $40 + 5 greeters × $30 guest budget). Lower a store's daily guest budget to spend
 less; once it's used up for the day, that greeter carries on with the free brain.
@@ -662,6 +673,10 @@ flowchart LR
 with her while they wait: "Poppy, what do you recommend?" At 3 pm Priya has Poppy announce "Happy hour: half-price
 iced lattes until 5!"
 
+**Selling from the counter (optional):** under Poppy's **Who it answers → Selling**, Priya can choose a store
+Poppy may sell from. A customer asks for the café's mug, Poppy reads the quote, and gives a short pay code. The
+customer pays on the store's own checkout, on their own phone, with their own card. Priya's wallet is never used.
+
 **Peace of mind:** customers can chat all day, but nobody at the counter can reach Priya's messages, change her
 hub or spend her money. Poppy answers up to six questions a minute, and when the day's guest budget is used up she
 carries on with the free brain.
@@ -746,7 +761,7 @@ its hub owner, unless that owner switches Unsafe mode on for a short window.
 **5. Bridges take your identity anywhere.** One hub at home or head office can power identities in shops, studios
 and family homes. Choose **Public companion** where visitors chat, and **My place** where it should know you.
 
-## The limits to plan around (v0.99.18)
+## The limits to plan around (v0.99.23)
 
 ```mermaid
 xychart-beta
@@ -766,15 +781,18 @@ xychart-beta
 | Replies to people on Discord and Telegram | 300 a day per hub; 60 per person per identity | Big communities need several hubs |
 | Fan (guest) limits per bot | 20 replies per fan a day, $1 a day guest budget | Chat only for fans |
 | Telegram | 1 bot per hub | Use Discord for many bots |
-| Claimed public names | 25 per person | Unclaimed names are 72-hour leases the hub renews |
+| Claimed public names | 25 per person | A claimed name is kept a year at a time; unclaimed names are 72-hour leases the hub renews |
 | Memory bank | 32 identities per person's space | Spread big teams across people |
-| Local notes | 200 per identity | The bank holds more |
-| Hologram Companions | On the hub's Wi-Fi, or anywhere with Waifu AI Bridge | One bridge (a Windows PC that stays on) per Hologram Companion; several of your identities can share that device |
+| Local notes | 50 per identity | The bank holds more |
+| Add-ons and skills | 20 add-ons per hub; 20 skills per identity | Only you can use them; changes ask first |
+| Hologram Companions | On the hub's Wi-Fi, or anywhere with Waifu AI Bridge | One bridge (a PC that stays on) per Hologram Companion; several of your identities can share that device |
 | Bridge visitors | The guest brain within the identity's daily guest budget ($1 a day by default); up to six questions a minute per bridge | Everyone at a Public companion is a friendly guest |
-| Shop | Buying only, early access, every buy approved in the app | No selling or payment taking |
-| Uptime | While the PC is on | Use an always-on PC for business setups |
+| Shop | Early access; every buy of your own is approved in the app | Your identity never sees a card |
+| Selling | Only at a Public Hologram Companion, from stores you choose; at most 20 quotes and 10 pay codes an hour each | The visitor pays on the store's own checkout; your hub takes no payment |
+| Uptime | While the PC is on and awake | Use an always-on PC for business setups; a sleeping PC means sleeping identities |
+| Linux | Early: x64 with glibc only, for a PC only you have an account on, never updates itself | Windows is the main version |
 
-**Not in v0.99.18:** selling or taking payments, trading or market prices, and email. Email is planned. Watch the [Releases](https://github.com/Smugandcomfy/waifu-ai-desktop/releases) page.
+**Not in v0.99.23:** taking payments yourself (a Public companion only hands the visitor a pay code for the store's own checkout), trading or market prices, and email. Email is planned. Watch the [Releases](https://github.com/Smugandcomfy/waifu-ai-desktop/releases) page.
 
 ## Choosing your setup
 
@@ -801,6 +819,6 @@ flowchart TD
 
 <p align="center">Ready to build yours? Start with <a href="guides/01-getting-started.md"><b>Getting started</b></a>. 💖</p>
 
-<sub>The case studies are illustrations. Features, limits and defaults are those of Waifu AI Desktop v0.99.18 and
+<sub>The case studies are illustrations. Features, limits and defaults are those of Waifu AI Desktop v0.99.23 and
 may change in later versions. Budgets are ceilings you set, not prices; AI providers bill you directly for your own
 keys.</sub>

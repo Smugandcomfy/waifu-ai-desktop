@@ -7,9 +7,9 @@ need them.
 
 | | # | Guide | Read it when... |
 |---|---|---|---|
-| 🚀 | 01 | [Getting started](01-getting-started.md) | You've just downloaded the app |
-| 🧩 | 02 | [Identities and brains](02-companions-and-brains.md) | You want more identities, a smarter brain, or an orchestrator |
-| 💬 | 03 | [Talking everywhere](03-talking-everywhere.md) | You want to chat on Discord, Telegram or from your phone |
+| 🚀 | 01 | [Getting started](01-getting-started.md) | You've just downloaded the app, on Windows or on Linux (early) |
+| 🧩 | 02 | [Identities and brains](02-companions-and-brains.md) | You want more identities, a smarter brain, skills, add-ons or an orchestrator |
+| 💬 | 03 | [Talking everywhere](03-talking-everywhere.md) | You want to chat in Messages, on Discord, on Telegram or from your phone |
 | 🌙 | 04 | [Memory and dreams](04-memory-and-dreams.md) | You want them to remember, or to set reminders |
 | ✨ | 05 | [Your Hologram Companion](05-your-hologram-companion.md) | You have the hologram device |
 | 🛡️ | 06 | [Money and safety](06-money-and-safety.md) | Before anything important: passphrase, backups, the wallet |
@@ -18,7 +18,10 @@ need them.
 | 🏠 | 09 | [Your home (Home Assistant)](09-home-assistant.md) | You'd like your identities to run the lights, the heating and more |
 
 The first seven guides on one page, with screenshots: the [Waifu AI Handbook](https://claude.ai/artifact/Hi2RCPNv8xwBT3G7P8QTPZ).
-Short questions? Try the [FAQ](../FAQ.md). The big picture? [How it works](../HOW_IT_WORKS.md). Ideas for your setup? See the thirteen [use cases](../USE_CASES.md). Back to the [main page](../../README.md).
+Short questions? Try the [FAQ](../FAQ.md). The big picture? [How it works](../HOW_IT_WORKS.md). Ideas for your setup? See the fourteen [use cases](../USE_CASES.md). Back to the [main page](../../README.md).
+
+Looking for one screen or one setting? The [full reference guide](../guide/README.md) is the same help the app
+shows, one page per topic.
 
 ## A few words you'll see
 
@@ -33,10 +36,15 @@ Short questions? Try the [FAQ](../FAQ.md). The big picture? [How it works](../HO
 - **ID** (or **principal**): an identity's public address on the Internet Computer. Safe to share; it never
   reveals the key.
 - **Orchestrator**: the one identity you let run small jobs across your other identities, within limits you
-  set.
+  set. You find it on the **Teamwork** page.
+- **Add-on**: one action of software you already use, connected through its API, that an identity may use for
+  you. A change always asks you first.
+- **Skill**: a short routine you write for one identity ("when I say this, do these steps").
 - **Unsafe mode**: an optional switch that lets what you ask from your own Discord DM run with no confirmation.
   Off unless you turn it on.
-- **Bridge**: Waifu AI Bridge, a small Windows program that connects a Hologram Companion in another place to
+- **Bridge**: Waifu AI Bridge, a small program that connects a Hologram Companion in another place to
   your hub. Each bridge is **My place** (somewhere you control) or **Public companion** (it greets visitors).
-- **Simple / Advanced**: the app starts in Simple mode with the everyday screens. Advanced adds the wallet,
-  developer settings and power-user tools. Switch in the **☰** menu at the top left.
+- **Essentials / All details**: the app starts on Essentials, which keeps the everyday screens tidy. The cards
+  most people never need sit in a closed **More** fold at the foot of their page; one click opens it. **All
+  details** opens every More fold and shows the technical details. Switch in the **☰** menu at the top left.
+  (These were called Simple and Advanced.)

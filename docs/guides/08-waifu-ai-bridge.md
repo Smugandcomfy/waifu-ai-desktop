@@ -21,14 +21,15 @@ flowchart LR
     class HUB pc;
 ```
 
-The bridge is a small Windows program that sits next to the Hologram Companion. It connects **out** to your hub,
+The bridge is a small program that sits next to the Hologram Companion. It connects **out** to your hub,
 speaks what your hub sends, and brings back what people say to it.
 
 ## What you'll need
 
 - Your hub (Waifu AI Desktop 0.99.18 or later) with the identity you want there.
 - A Hologram Companion at the other place, on that place's Wi-Fi.
-- A **Windows PC that stays on** at that place, on the same Wi-Fi (a small mini-PC is perfect).
+- A **Windows PC that stays on** at that place, on the same Wi-Fi (a small mini-PC is perfect). On Linux, macOS
+  or a Raspberry Pi, the bridge zip also has `bridge.mjs` and a how-to for running it with Node.
 - If the other place is on a different network from your hub: **[Tailscale](https://tailscale.com)** (free) on both
   PCs, so they can find each other privately.
 
@@ -47,6 +48,10 @@ Every bridge token has a role. You pick it when you make the token and can chang
 | **Which brain answers** | Your identity's own brain for you | The guest brain: Claude Haiku with short, friendly answers (when you have a Claude key), within a daily guest budget ($1.00 a day unless you change it), then the free brain. An identity on a free brain stays free |
 | **Making it** | Asks for your passphrase | One click |
 
+A **Public companion** can also sell to visitors from stores you choose: it reads a quote and gives a pay code,
+and the visitor pays on the store's own checkout with their own card. Choose the stores on the identity's **What
+it may do** tab → **Who it answers** → **Selling**. None is chosen at first.
+
 Either way, **your hub stays yours**: nobody at the bridge can approve anything, move money, or unlock a door.
 Asking for changes out loud through a bridge ("send Ana a message") is coming in a later update; for now, use the
 app or your phone for those.
@@ -58,9 +63,10 @@ app or your phone for those.
 
 ### 1. Make a token on your hub
 
-1. Open your identity's **Device** tab and choose **Through a bridge**.
+1. Open your identity's **Where it lives** tab and, on the **Device** card, choose **Through a bridge**.
 2. Under **Role of the new token**, pick **Public companion** or **My place**. You can also give the token an
-   expiry date (handy for a pop-up shop or a holiday let), or leave it to never expire.
+   expiry (1 day, 7 days, 30 days or a date; handy for a pop-up shop or a holiday let), or leave it to never
+   expire.
 3. Press **New bridge token** and copy it. It's shown once.
 
 ### 2. Connect the two PCs (different networks only)
@@ -117,7 +123,8 @@ You're told as soon as the code is used.
 - **Revoke** a bridge any time: on the Device card, or text *"revoke the bridge for Mika"* (or *"revoke all
   bridges"*). It stops at once.
 - **Switch roles** on the Device card: **Switch back to Public companion** takes effect from the very next sentence.
-- **Expiry dates** end a token by themselves; you're told when one passes.
+- **Expiry dates** end a token by themselves; you're told when one passes. **Set expiry** on a token's row
+  changes it later.
 - **Activity** (☰ → Activity) lists every token made, used, switched, expired or revoked.
 
 ## Use the app from there too
@@ -145,6 +152,8 @@ In a Command Prompt in the bridge's folder:
   up again by itself as soon as your hub is back.
 - **A new version is out:** the hub and the bridge update separately. Download the new bridge zip on the bridge PC,
   unzip it into a new folder and run it once.
+- **Your hub's PC went to sleep:** the bridge can't reach a sleeping hub. For a bridge, keep the hub PC awake
+  (Windows Settings → System → Power).
 
 More ideas: [Two homes, one family](../USE_CASES.md#case-study-12-two-homes-one-family) and
 [The shop window](../USE_CASES.md#case-study-13-the-shop-window).

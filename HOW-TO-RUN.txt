@@ -9,23 +9,30 @@ Waifu AI Desktop - how to run
    - If Windows shows a blue "Windows protected your PC" box the first
      time, click "More info" -> "Run anyway". The app isn't code-signed
      yet, so Windows asks.
-   - The first time, accept the Terms of Use, then press
-     "Create your first identity" on Today.
+   - The first time, accept the Terms of Use. Then, on Today, press
+     "Start with a ready-made identity" to be chatting in one press, or
+     "Create your first identity" to choose everything yourself.
 
 To quit:
    Open the menu (the three-line button at the top left) and press Quit. Your
-   companions are offline until you start it again.
+   identities are offline until you start it again. Closing the window alone
+   leaves Waifu AI running.
 
 To make a desktop icon:
    Right-click "Waifu AI.exe" -> Send to -> Desktop (create shortcut).
 
-Your companions, keys and settings are stored separately, in Waifu AI's
-data folder under %APPDATA%, so they stay safe if you move or replace this
+Your identities, keys and settings are stored separately, in Waifu AI's
+data folder (%APPDATA%\WaifuAI), so they stay safe if you move or replace this
 folder. Back them up from Settings -> Security & backups.
 
-To update later: Settings -> Updates -> Download, unzip the new version
-into its own folder, Quit Waifu AI, and start it from the new folder. Keep
-the old folder until the new one works.
+To update later: Settings -> Updates says when a new version is out and
+opens the official release page. Download the new zip there, unzip it into
+its own folder, Quit Waifu AI, and start it from the new folder. Keep the
+old folder until the new one works. (Waifu AI does not download updates by
+itself until releases are signed.)
+
+On Linux: this file is about the Windows download. The Linux download
+(early) has its own how-to inside; see "Linux (early)" in README.md.
 
 Guides and FAQ: see README.md and the docs folder on the project's
 GitHub page.

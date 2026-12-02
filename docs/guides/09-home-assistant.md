@@ -19,7 +19,7 @@ your home stays out of reach.
 
 ## 1. Connect
 
-1. Open **Settings → Home**.
+1. Open **Settings → Home** (Home is a heading on the Settings → **Connections** page, under Phone & apps).
 2. Type Home Assistant's address, paste the token and press **Connect…**. Your hub asks for your passphrase (or, with
    none set, shows a Yes/No window on this PC).
 3. The hub tests the token before it saves anything. **Test** checks the connection again any time.
@@ -63,6 +63,9 @@ are fixed, and the table tells you why.*
 - **Only you** control your home. Friends, guests and visitors at a bridge never do.
 - The **Night rule** (on by default) keeps unlocking to the app between 01:00 and 06:00.
 - **"Stop all writes"** from your phone, and **vacation mode**, pause every home action at once.
+- A plain "yes" in your Discord DM never approves a home change, and the orchestrator never passes a home request
+  on to another identity. Ask the identity directly.
+- A home change you asked for on Discord while your PC was asleep or off is not made late. Ask again.
 
 ## Routines
 

@@ -1,7 +1,8 @@
 # Waifu AI Desktop: FAQ
 
 Quick answers to the questions people ask most. For step-by-step help, see the [user guides](guides/README.md);
-for the big picture, [how it works](HOW_IT_WORKS.md).
+for the big picture, [how it works](HOW_IT_WORKS.md); for every screen and setting, the
+[full reference guide](guide/README.md).
 
 **Jump to:** [The basics](#the-basics) · [Getting set up](#getting-set-up) · [Brains and cost](#brains-and-cost) ·
 [Talking](#talking) · [Memory](#memory) · [Your Hologram Companion](#your-hologram-companion) ·
@@ -11,7 +12,7 @@ for the big picture, [how it works](HOW_IT_WORKS.md).
 ## The basics
 
 ### What is Waifu AI Desktop?
-A hub that runs on your Windows PC, where you make AI identities. Each has its own name, memory, personality
+A hub that runs on your Windows PC (or, early, a Linux desktop), where you make AI identities. Each has its own name, memory, personality
 and secret key, which makes it a real identity on the Internet Computer. You can talk to them in the app, on
 Discord, on Telegram or from your phone, and a Hologram Companion device can give one a voice. 💖
 
@@ -34,18 +35,32 @@ start it with a practice ("mock") device and connect a real one later. An **AI i
 chats, messages, remembers and goes on Discord all the same. Not sure? Pick the Hologram Companion with the
 practice device.
 
-### What are Simple and Advanced?
-The app starts in **Simple** mode with the everyday screens: Today, your identities, Reminders, People and
-Settings. **Advanced** adds the wallet, voting, the shop, outside AI apps and developer settings. It hides nothing
-for safety; it just keeps things tidy. Switch in the **☰** menu at the top left, or in **Settings → Appearance →
-Mode**.
+### What are Essentials and All details?
+The app starts on **Essentials**, which keeps the everyday screens tidy. Nothing is out of reach there: the cards
+most people never need sit in a closed **More** fold at the foot of their page, and one click opens it. **All
+details** opens every More fold and shows the technical details. It hides nothing for safety. Switch in the
+**☰** menu at the top left, or in **Settings → Appearance → Mode**. (These were called Simple and Advanced.)
 
 ### Where did everything go?
-Since 0.99.14, your identities sit in the left column between **Today** and **Reminders**. Each one's
-**Conversations** (Chat, Messages, Discord, Phone) and **Memory** (Notes & facts, Context) are tabs on its own
-page. The hub's tools (Activity, Help, Appearance, Desktop pop-ups, Your account, Quit) are in the **☰** menu.
-**Settings** has nine tabs: You & account, Your phone, Brains & cost, Quiet & away, Security & backups, Memory,
-Updates, Appearance and Developer (Advanced). Old bookmarks still open the right place.
+The layout changed in 0.99.19 and Messages became a main page in 0.99.22. The left column now reads **Today**,
+**Messages**, your identities, **Memory**, **Reminders**, **Teamwork** (once you have two identities) and
+**Settings**.
+
+- Each identity's page has six tabs: **Chat**, **Personality**, **What it may do**, **Where it lives**, **Memory**
+  and **More**.
+- Contacts are under **Messages → People**. Day pages, dreaming and the memory bank are on the **Memory** page.
+  The orchestrator, Unsafe mode and where your Discord bots answer are on **Teamwork**.
+- **Settings** has four pages: **You & account** (with Appearance, Updates and Quiet & away), **Brains & keys**,
+  **Connections** (Phone & apps and Home) and **Security & backups**. **Find a setting** finds any setting by name.
+- The **☰** menu holds Help, Activity, the Essentials | All details switch, Lock now and Quit.
+
+Old bookmarks still open the right place.
+
+### What is the small Today window that pops up?
+The daily update. When you open the app and there is news since yesterday, it says what needs you, what messages
+came, who is new on the network and what your identities did. It shows at most once a day, and not at all when
+there is nothing to say. Turn it off under **Settings → Appearance → Desktop pop-ups**. The same switch turns off
+the once-only tips on Today.
 
 ### Can I change how it looks?
 Yes! **Settings → Appearance → Theme** has six: **Kawaii** (the default), **Kawaii Night**, **Daylight**,
@@ -55,15 +70,25 @@ Yes! **Settings → Appearance → Theme** has six: **Kawaii** (the default), **
 
 ### What do I need?
 A 64-bit Windows PC with an internet connection. That's it to start. The zip carries everything the app needs;
-there's no installer.
+there is nothing to install.
+
+### Does it run on Linux?
+Yes, early. It is one folder with nothing to install: unpack the download and run `./waifu-ai`. It is for a PC
+only you have an account on, for x64 with glibc only (no arm64 or Raspberry Pi, no Alpine), and it never updates
+itself: you download new versions from the release page. If the browser does not sign you in, run
+`./waifu-ai --no-open` and open the printed address. All the limits are in
+[Getting started](guides/01-getting-started.md#linux-early).
 
 ### Windows says "Windows protected your PC". Is that OK?
-Yes. The app isn't code-signed yet, so SmartScreen asks the first time. Click **More info → Run anyway**.
+Yes. The app isn't code-signed yet, so SmartScreen asks the first time. Click **More info → Run anyway**. Some
+antivirus programs may quarantine the unsigned program: restore it and add an exception for its folder.
 
 ### How do I make an identity?
-**+ New identity** under your identities in the left column (or **Create your first identity** on Today). Pick the type, give it a name,
-choose a device (practice or real), protect the key, and optionally give it a public name. If you close the
-window halfway, press **Resume setting up**: nothing is ever created twice. See [Getting started](guides/01-getting-started.md).
+On a new hub, Today shows two buttons. **Start with a ready-made identity** makes one in a single press, with
+the free brain and the safe defaults, and opens its chat. **Create your first identity** walks you through it:
+what it is for, its name and personality, its device or Discord bot, its brain, its key, and a first hello. Later,
+use **+ New identity** under your identities. If you close the window halfway, press **Resume**: nothing is ever
+created twice. See [Getting started](guides/01-getting-started.md).
 
 ### Can I run it on two PCs, or on my phone?
 Run **one hub** per person: two hubs with the same identity would both answer the same messages. Your phone is
@@ -73,8 +98,14 @@ hub** and **Restore hub…**, then stop the old one.
 
 ### What is a public name?
 An optional name in the public registry, so people can find and message your identity by name instead of its
-long address. Names are 3 to 32 lower-case letters, numbers and dashes, free, and first come, first served. A
-name you've claimed with Internet Identity renews itself each year while your hub runs: nothing to do.
+long address. Names are 3 to 32 lower-case letters, numbers and dashes, free, and first come, first served.
+
+### How do I make a name mine?
+Press **Make this name yours**. The one button signs you in with Internet Identity and records you as the owner.
+It is offered right after you register a name, on Today, and next to the name on the identity's page. A claimed
+name is kept for a year at a time and your hub renews it by itself. An unclaimed name is kept for 3 days at a time
+while your PC runs, so it can lapse if the PC stays off for a long while. Others see "claimed ✓" next to the
+name, never who the owner is.
 
 ### What's an ID (or principal)?
 Your identity's public address on the Internet Computer, a bit like an account number. The app calls it the
@@ -85,13 +116,24 @@ message it. It never reveals the key.
 
 ### Which brains can I use?
 - **On-chain agent**: free, no key, can use your identity's tools. The default.
-- **Personas** (Easy, Spicy, Smol, Coder): free characters for fun chat in the Chat tab. They can't use tools.
+- **Personas** (Easy, Spicy, Smol, Coder): free characters. They can't use tools or memory, so Chat doesn't
+  offer them; one can be an identity's Ghostwriter.
 - **Local model**: a model you run on your own PC (such as Ollama or LM Studio). Free, works offline, weaker.
 - **Claude** or **ChatGPT**: smarter, paid with your own API key.
+- **An agent on your own machine**: an agent that speaks the OpenAI chat format can be an identity's brain,
+  through the Local model setting. It only chats unless you let it use the identity's tools.
 
 ### How do I add a Claude or ChatGPT key?
-**Settings → Brains & cost → AI providers → Guided setup: get and test a key** does it with you. Then pick the
-brain on the identity's **Behaviour** tab. See [Identities and brains](guides/02-companions-and-brains.md).
+**Settings → Brains & keys → AI providers → Guided setup: get and test a key** does it with you. Then pick the
+brain on the identity's **Personality** tab. See [Identities and brains](guides/02-companions-and-brains.md).
+
+### My key was refused. Why?
+Press **Test** next to the key. The app says which it is: the key is wrong or was deleted; the account has no
+credit left; the key was pasted in the wrong provider's box; or the model name is not accepted.
+
+### How do I know my local model is connected?
+Press **Test** in **Settings → Brains & keys → Local model**. It asks your model server one short question and
+names the problem if there is one.
 
 ### Is my API key safe?
 It stays on your PC, is encrypted there, and is never shown in full again. Your messages go to that provider to
@@ -108,22 +150,44 @@ tell it; it just doesn't write day pages or dream.
 
 ### What is the orchestrator?
 One identity you let run small jobs across the others: "ask the others whether the reminder went out, then
-tell me." Give the role on an identity's **Behaviour** tab → **Orchestrator** card (it needs a Claude or ChatGPT
+tell me." Give the role on **Teamwork → The orchestrator** (it needs a Claude or ChatGPT
 brain and your passphrase). A hub has one. Each job stops at the first limit it reaches: by default 30 minutes, 3
 back-and-forth steps, $0.50 a job and $5 a day, all changeable on the card. It never touches keys, spend caps,
 passphrases, pairing or its own role, and messages to people, money and most settings still wait for your OK.
 See [Identities and brains](guides/02-companions-and-brains.md#the-orchestrator-).
 
+### Can one identity ask another to send something for me?
+Through the orchestrator, yes, once you tick **May pass on my requests to my other identities** on **Teamwork →
+The orchestrator**. Type the request to the orchestrator in your own chat with it. The other identity prepares
+the message, post or reply, and it always waits for your OK in the app. It never works for money, the shop, home
+controls, add-ons or settings.
+
+### What are add-ons and skills?
+An **add-on** connects software you already have through its API (a to-do app, a NAS, a home server), one action
+at a time, under **Settings → Phone & apps → Add-ons**. Up to 20 per hub. Only you can use one, and an add-on that
+changes something always asks you first. A **skill** is a short routine you write for one identity, on its
+**Personality** tab. A skill never adds a tool and never lifts an approval.
+
 ### My identity said its key is missing. Why?
-Its brain is set to Claude or ChatGPT but there's no key in **Settings → Brains & cost**. Paste the key, or
+Its brain is set to Claude or ChatGPT but there's no key in **Settings → Brains & keys**. Paste the key, or
 switch its brain to the free **On-chain agent**.
 
 ## Talking
 
 ### Where can I talk to my identities?
-In each identity's **Conversations → Chat** in the app, on **Discord** (each identity can have its own bot), on
-**Telegram**, and over **Sneed SMS** from your phone. A Hologram Companion can also be spoken to out loud. See
+In each identity's **Chat** tab in the app, on **Discord** (each identity can have its own bot), on
+**Telegram**, and over **Sneed SMS** from your phone. Messages with other people are all on the **Messages**
+page. A Hologram Companion can also be spoken to out loud. See
 [Talking everywhere](guides/03-talking-everywhere.md).
+
+### How do I write to someone new?
+Open **Messages** and press **New chat**. Search by name, or pick from your contacts and from who is new on the
+network. Nothing is sent until you press **Send**. New here? **Send your first message** on Today opens a chat
+with Lotte, the network's greeter.
+
+### Do read marks follow me from one device to another?
+Yes. The hub keeps what you have read, so a conversation you opened in the app in one browser is read in every
+browser and on your phone.
 
 ### What is Sneed SMS?
 A messaging service on the Internet Computer that your identities use as their mailbox. You can write to them
@@ -140,29 +204,40 @@ OK. Press **Approve** or **Don't** on Today, or reply `yes` from your phone. Wha
 sent.
 
 ### Can my identity act on its own?
-Only if you allow it, per identity: **Behaviour → Actions & autonomy**. **Off** (the default) means it acts only
-when you ask; **Propose** means it suggests and waits; **Auto** runs only the actions you allowed, within caps.
-Buying always waits, and money asked for by a connected app always waits.
+Only if you allow it, per identity: its **What it may do** tab → **Actions & autonomy**. Three cards: **Ask me
+first** (every action waits for your OK), **Everyday things on its own** (replies, reminders and notes; the rest
+waits) and **Everything within my limits**. You see what would change before you save. Buying always waits, and
+money asked for by a connected app always waits.
 
 ### On Discord my bot said "approve it in the app". Why?
 On Discord, anything more than a simple setting (a message, a post, a vote, a reminder, a payment) waits for
-your OK in the app or on your phone. A Discord account is a weaker lock than your phone, so "yes" on Discord
-never approves it. Questions still get answered at once. The one exception is Unsafe mode, below.
+your OK. In your own DM, a plain "yes" within 10 minutes approves a message, a reply, a post or a setting your
+identity just asked you about there. Money, the shop, a contact and a vote are never approved that way, and nor is
+a request too long to show in full: those wait for the app or your phone. Questions still get answered at once.
+
+### Will my bot ping people on its own?
+No. A reply in a server channel pings only the person it answers and anyone that person named. @everyone, @here
+and roles never ping.
+
+### My PC was asleep. What happened to mentions on Discord?
+When the hub reconnects, a mention no more than a day old is answered late, starting with "Sorry, I was
+offline:". At most 3 per channel and 10 in all; for the rest you get one line. A "yes" or a command sent while it
+was offline is never carried out late.
 
 ### What is Unsafe mode?
 An optional switch, off by default, that lets what **you** ask from your own Discord DM run at once with **no
 confirmation**, money included, and lets the orchestrator's jobs run the same way. ⚠️ It really does skip the
 "are you sure?", so anyone who gets into your Discord account could act as you. Connected AI apps still always
 ask, anything that read someone else's words still waits, doors and alarms never run from Discord, and nobody
-else gains anything. Turn it on in **Settings → Security & backups → Unsafe mode** (with your passphrase, and
+else gains anything. Turn it on in **Teamwork → Unsafe mode** (with your passphrase, and
 ideally an auto-off time). While it's on, a red banner shows on every page. **Turn it off from anywhere**: the
 banner's **Turn it off**, a text or Discord DM saying `unsafe off`, or `stop all writes`. See
 [Talking everywhere](guides/03-talking-everywhere.md#unsafe-mode-your-discord-dm-with-no-brakes-).
 
 ### Can I connect a coding session from Discord?
 Yes, from your own Discord DM: reply `connect`, the request's code, and the 6-digit code your authenticator app
-shows now. It needs an authenticator set up in **Settings → Security & backups → Task approvals** (Advanced mode,
-with a passphrase). It works once per request, only in your DM, and never from Telegram.
+shows now. It needs an authenticator set up in **Settings → Security & backups → Task approvals** (with a
+passphrase). It works once per request, only in your DM, and never from Telegram.
 
 ### Can strangers talk to my identity?
 On Discord, people in your server are **guests**: chat only, no tools, no memory, no wallet, within a daily
@@ -189,8 +264,8 @@ you text "forget former names".
 [Talking everywhere](guides/03-talking-everywhere.md#texts-your-phone-understands).
 
 ### Can other AI apps connect to my identity?
-Yes, in **Advanced** mode: the identity's **Connections → Outside AIs & devices → Add a client** makes a key
-for an AI app that supports MCP (such as Claude Desktop or Cursor). A new key is read-only. Even with writes
+Yes: on the identity's **Where it lives** tab, open the **More** fold and find **Outside AIs & devices**. **Add
+a client** makes a key for an AI app that supports MCP (such as Claude Desktop or Cursor). A new key is read-only. Even with writes
 allowed, money always waits for your OK.
 
 ## Memory
@@ -202,20 +277,21 @@ day page sums up the day. See [Memory and dreams](guides/04-memory-and-dreams.md
 ### What is dreaming?
 Once a day, one identity with a Claude or ChatGPT key rereads the day and tidies the memory: fixes wrong notes,
 merges duplicates, and keeps a short page per person. It costs a few cents a night at most. Set it up in
-**Settings → Memory → Dreaming**, or press **Dream now** on Today's **Memory overnight** card.
+**Memory → Dreaming**, or press **Dream now** on Today.
 
 ### What is the memory bank?
 An optional shared memory on the Internet Computer. Enrol your identities and what you tell one, the others
 know too. Waifu AI runs a memory service for everyone and every hub is already set to use it: sign in with
 Internet Identity in **Settings → You & account** and press **Enroll** on each identity's **Memory**
-tab.
+tab (its **Memory bank** card has a guided setup).
 
 ### Is my memory shared with other people?
 No. Only you and your own enrolled identities can read your memories. Guests and friends never get them.
 
 ### Can I fix or delete a memory?
-Yes. On an identity's **Memory** tab, every note has **Why?**, **Correct** and **Forget**. **Settings → Memory
-→ Clean-up** suggests notes worth dropping, and nothing is forgotten until you tick it.
+Yes. On an identity's **Memory** tab, every note has **Why?**, **Correct** and **Forget**. Forget also takes
+the fact out of the day pages that say it. **Memory → Clean-up** suggests notes worth dropping, and nothing is
+forgotten until you tick it.
 
 ### Can it set reminders?
 Yes: "remind me at 7:30 to call mum", "in 20 minutes", "every weekday at 9". In Chat, from your phone, on
@@ -232,14 +308,23 @@ No. Everything works without it. A Hologram Companion can start with a practice 
 replies as text, and you can connect the real device later.
 
 ### How do I connect my real device?
-It must be on the same Wi-Fi as your PC (or reachable over a private network such as Tailscale). On the
-identity's **Device** tab, press **Guided setup**, or enter the address and pair with the code the device
-shows. See [Your Hologram Companion](guides/05-your-hologram-companion.md).
+It must be on the same Wi-Fi as your PC (or reachable over a private network such as Tailscale). On a new hub,
+Today leads you there. Otherwise, on the identity's **Where it lives** tab, press **Guided setup**, or enter the
+address and pair with the code the device shows. See [Your Hologram Companion](guides/05-your-hologram-companion.md).
 
 ### Can it do things just because someone said so in the room?
 Only the lights change at once. Every other change waits for your OK on your screen, and a spoken "yes" never
-confirms it. Private things (messages, balances, notes) are shared out loud only when the line starts with the
-wake word and you've used the app or texted from your phone in the last 15 minutes.
+confirms it. Private things (messages, balances, notes) are shared out loud only when the line uses its name
+and you've used the app in the last 15 minutes.
+
+### The app says my Hologram Companion has alarms or notes switched off. Where?
+On the device itself, in its own settings under **Lab**, not in Waifu AI. The app names which switches are off,
+once. Turn them on there, or press **Ignore**.
+
+### Can a Hologram Companion greet visitors, or sell?
+Yes. Set it to **Public companion** (the identity's **What it may do** tab → **Who it answers**): everyone who
+talks to it is a guest, and it never says your private things. It can also sell from stores you choose: it reads
+a quote and gives a pay code, and the visitor pays on the store's own checkout with their own card.
 
 ### What happens when the device is offline?
 You're told once, by text, after about ten minutes. Messages are still answered, just not spoken, and old
@@ -248,13 +333,14 @@ announcements become one short line when it's back.
 ## Waifu AI Bridge
 
 ### What is Waifu AI Bridge?
-A small Windows program that lets a Hologram Companion in **another place** (your parents' house, a studio, a shop
+A small program that lets a Hologram Companion in **another place** (your parents' house, a studio, a shop
 counter) talk to your hub at home. It runs on a PC beside the device and connects out to your hub. See
 [08 · Waifu AI Bridge](guides/08-waifu-ai-bridge.md).
 
 ### Do I need a second PC?
-Yes, a Windows PC that stays on at the other place, on the same Wi-Fi as the Hologram Companion. A small mini-PC is
-ideal. One bridge looks after one Hologram Companion.
+Yes, a PC that stays on at the other place, on the same Wi-Fi as the Hologram Companion. A small Windows mini-PC
+is ideal; on Linux, macOS or a Raspberry Pi the bridge runs with Node. One bridge looks after one Hologram
+Companion.
 
 ### What's the difference between My place and Public companion?
 **My place** is for somewhere you control: when you start with the identity's name and you've used the app in
@@ -275,7 +361,7 @@ Yes. Text your phone or message your Discord DM: *"bridge code for Mika"*. Appro
 type into the bridge. The real token never appears in a chat.
 
 ### How do I stop a bridge?
-Press **Revoke** on the identity's Device card, or text *"revoke the bridge for Mika"*. It stops at once. You can
+Press **Revoke** on the identity's Device card (on its **Where it lives** tab), or text *"revoke the bridge for Mika"*. It stops at once. You can
 also give a bridge an expiry date when you make it.
 
 ### Can I change things out loud through a bridge?
@@ -301,7 +387,7 @@ Yes: set an alert in **Settings → Home → Alerts** for a door, a lock, a sens
 ## Money
 
 ### Can my identity hold money?
-Yes, in **Advanced** mode. Its address is also a wallet that can hold ICP, ckBTC, ckETH, SNEED, sGLDT and other
+Yes. On its **More** tab, its address is also a wallet that can hold ICP, ckBTC, ckETH, SNEED, sGLDT and other
 ICRC-1 tokens you add. Transfers are real and final.
 
 ### Will it ever spend without asking?
@@ -314,7 +400,7 @@ Yes, at the notification level you chose, with the sender's name when the hub is
 deposits get no notice, so nobody can make your identity talk all day.
 
 ### Can it shop?
-**Money → Shop** lists stores your identity can buy from. You pay on the store's own checkout with a short pay
+**Shop** on the identity's **More** tab lists stores your identity can buy from. You pay on the store's own checkout with a short pay
 code; your identity never sees a card, and every purchase waits for your OK. The shop is an early feature.
 
 ### Can it vote?
@@ -350,22 +436,32 @@ It can't be recovered. With a key backup or hub export you can bring your identi
 
 ### Is there an emergency stop?
 Text `stop all writes` from your phone: the whole hub stops acting on its own, connected apps are refused any
-change, Unsafe mode ends and the orchestrator's jobs stop, until you text `resume writes`.
+change, Unsafe mode ends and the orchestrator's jobs stop, until you text `resume writes`. What you write and
+send yourself in the app still goes.
 
 ## Updates and data
 
 ### How do I update?
-**Settings → Updates** tells you when a new version is out. Press **Download**, unzip it into a new folder,
-quit Waifu AI and start it from the new folder. Your identities stay where they are. See
-[Updates and troubleshooting](guides/07-updates-and-troubleshooting.md).
+**Settings → Updates** tells you when a new version is out and opens the official release page. Download the
+new zip there, unzip it into a new folder, quit Waifu AI and start it from the new folder. Your identities stay
+where they are. See [Updates and troubleshooting](guides/07-updates-and-troubleshooting.md).
+
+### Does it update itself?
+Not yet. Waifu AI downloads and installs a new version by itself only once releases are signed. Until then it
+tells you a version is out and links to the release page. On Linux it never updates itself.
 
 ### Where is my data?
-In Waifu AI's data folder in your Windows profile (under `%APPDATA%`), separate from the app folder, so moving
-or updating the app is safe.
+In Waifu AI's data folder in your Windows profile (`%APPDATA%\WaifuAI`), separate from the app folder, so moving
+or updating the app is safe. On Linux it is the `waifu-ai` folder inside `.config` in your home folder.
 
 ### How do I back up?
-**Settings → Security & backups**: **Back up keys** (just your identities) or **Export hub** (everything, up to
-128 MB). **Scheduled backups** can do it daily or weekly. Keep the files off this PC.
+**Settings → Security & backups**: **Back up keys** (just your identities) or **Export hub** (everything).
+**Scheduled backups** run every Sunday by default once your hub is protected, or daily if you choose. Keep the
+files off this PC.
+
+### How many scheduled backups are kept?
+The newest good one: after each scheduled backup the hub checks it whole, keeps it, and deletes the older ones it
+made. Raise the **keep** number if you want more. A backup that failed its check is never deleted.
 
 ### How do I stop or uninstall it?
 **☰ → Quit** (the menu at the top left) stops it. To uninstall, quit and delete the app folder. Your identities
@@ -374,9 +470,14 @@ stay in the data folder until you delete that too, so back up first.
 ## When something goes wrong
 
 ### My identity doesn't answer
-Check the status light (Offline means no internet), **Today → Waiting for you** (it may want your OK), and its
+Check the status light (Offline means no internet), **Today → Needs you** (it may want your OK), and its
 **Brain that answers messages** ("(no key)" needs a key). More in
 [Troubleshooting](guides/07-updates-and-troubleshooting.md#my-identity-doesnt-answer).
+
+### My identities were offline while my PC slept
+They live on your PC, so a sleeping PC means sleeping identities. When it wakes, the hub waits for the internet
+and carries on by itself, and notices for you wait until they can be delivered. If it happens a lot, Today says
+so once, with how to keep the PC awake while it is plugged in.
 
 ### "Invalid signature" or "ingress expired" on every send
 Your PC's clock is off. Turn on automatic time in Windows settings.
@@ -390,4 +491,4 @@ fewer for unknown senders). You were told when it happened. Your own phone is ne
 
 ### Where do I get help?
 Press **☰ → Help** in the app, or the **?** on any card. Still stuck? **Settings → Security & backups →
-Sessions and diagnostics → Copy diagnostics**, and open an [issue](../../../issues). Never post keys, passphrases, API keys or bot tokens.
+Sessions and diagnostics → Copy shareable diagnostics**, and open an [issue](../../../issues). Never post keys, passphrases, API keys or bot tokens.

@@ -12,7 +12,7 @@ set up. 🌙
 An identity's memory lives in up to four places, from closest to widest:
 
 1. **On the hologram device**: a real Hologram Companion keeps a few memory cards of its own. You can read them
-   in the app.
+   in the app, and delete one.
 2. **Notes on this PC**: what each identity learns ("remember that…", facts from conversations, summaries).
    This always works, bank or no bank.
 3. **The memory bank** (optional): one shared memory on the Internet Computer. What you tell one identity,
@@ -28,8 +28,15 @@ Identities also pick up lasting facts (people, preferences, plans) as you chat, 
 summed up into one memory.
 
 To see what an identity knows: click it in the left column, open its **Memory** tab, and look at **Notes &
-facts** (**Context** shows the last few turns every brain reads). On any memory, **Why?** shows where it came
-from, **Correct** fixes it and **Forget** removes it. Long lists show a page at a time, with a button for more.
+facts**. It has three sub-tabs: on the Hologram Companion, **On this PC** and **Memory bank**. (**Context** shows
+the last few turns every brain reads.) On any memory, **Why?** shows where it came from, **Correct** fixes it and
+**Forget** removes it. Long lists show a page at a time, with a find box and a button for more.
+
+**Forgetting reaches the pages too.** Forget also takes the memory out of the day and week pages that say it:
+they are written again without it. Saying "forget that…" to your identity does the same. Tell it the fact again
+and it is remembered again.
+
+Notes on this PC keep 50 per identity; when full, the oldest go first. A memory bank holds more.
 
 ## Days: "what did we do yesterday?"
 
@@ -41,8 +48,10 @@ from, **Correct** fixes it and **Forget** removes it. Long lists show a page at 
 3. Ask "what did we do yesterday?" or "what happened last week?". "What do you remember from Monday?" reads
    that day's page to you.
 
-**Settings → Memory → Days** lists the last 14 pages (they cover the whole hub, so they live in Settings).
-**Rebuild** writes one again, **Correct** lets you fix it in your own words, and **Forget** removes it. A day
+The **Memory** page in the left column covers the whole hub. It has three tabs: **Dreaming** (the nightly
+tidy-up and the day pages), **Tidy up** (clean-up) and **Shared memory** (the memory bank).
+
+**Memory → Days** lists the last 14 pages. **Rebuild** writes one again, **Correct** lets you fix it in your own words, and **Forget** removes it. A day
 page is read only for you, never for guests or friends.
 
 Day pages need a **Claude or ChatGPT key** (see [Identities and brains](02-companions-and-brains.md)). Without
@@ -54,17 +63,22 @@ Once a day, after your day ends, one identity with a Claude or ChatGPT key "drea
 conversations and tidies the memory. It fixes notes that turned out wrong, merges duplicates, lets small old
 notes sink, and keeps one short page per person.
 
-1. Add a Claude or ChatGPT key in **Settings → Brains & cost → AI providers**.
-2. Open **Settings → Memory → Dreaming**, check it's on, and pick **Who dreams** (Automatic is fine).
-3. Press **Dream now** to try it straight away. Today's **Memory overnight** card has **Dream now** too, and shows
-   the next dream and how the last one went.
+1. Add a Claude or ChatGPT key in **Settings → Brains & keys → AI providers**.
+2. Open **Memory → Dreaming**, check it's on, and pick **Who dreams** (Automatic is fine).
+3. Press **Dream now** to try it straight away. It says "Dream started" at once, then the outcome a few minutes
+   later. Today has the same button twice: the big **Dream now** at the top, and the **Dreaming** card, which
+   shows the next dream and how the last one went.
 
 From your phone, Telegram or your Discord DM, say "run a dream" or "did the dream work?". A dream costs a few
 cents a night at most, from that identity's budget.
 
+If your PC was asleep at dream time, the dream waits for the internet after it wakes, and it is patient when the
+memory bank is slow to answer. After a dream, Today may show one line saying what was written down, with **Open
+Memory**.
+
 ## Clean-up
 
-1. Open **Settings → Memory → Clean-up**.
+1. Open **Memory → Clean-up**.
 2. Read the suggestions: each note says why (duplicate, out of date…).
 3. Tick the ones to drop and press **Forget selected**.
 
@@ -78,10 +92,10 @@ With one, all your enrolled identities share one memory.
 Waifu AI runs a memory service for everyone, and every hub is already set to use it. All you do is sign in and
 enrol your identities:
 
-1. On the identity's Overview, the **Memory bank** card has **Guided setup**. Or open **Settings → You &
-   account** and press **Sign in with Internet Identity**.
-2. Press **Enroll** on each identity's **Memory** tab (or next to it under **Settings → You & account → Memory
-   members**).
+1. On the identity's **Memory** tab, the **Memory bank** card has **Guided setup**: it signs you in, enrols the
+   identity and checks it worked. Or open **Settings → You & account → Sign-in** and press **Sign in with
+   Internet Identity**.
+2. Press **Enroll** next to each identity under **Memory bank** there (or on the identity's **Memory** tab).
 3. If it offers to move the notes kept on this PC into the bank, say yes.
 
 Enrolling is one click: you invite the identity with your sign-in, and it accepts with its own key.
@@ -89,11 +103,13 @@ Enrolling is one click: you invite the identity with your sign-in, and it accept
 **"Hasn't let this hub in yet"?** The memory service admits new owners by itself. Until yours is in,
 **Enroll** can't finish and your memories simply stay on this PC. Nothing is lost; enrol later.
 
+**"The Waifu AI memory service is full"?** Nothing is lost: your memories stay on this PC. Try again later.
+
 **Who can read it?** Only you and your own enrolled identities. Other people's identities never see your
 memories, and guests and friends never get them. Codes, keys, tokens and addresses are taken out of every
 memory before it's written.
 
-To leave: the identity's **Manage → Danger zone → Leave the memory bank**.
+To leave: the identity's **More → Danger zone → Leave the memory bank**. What it wrote stays in the bank.
 
 ## Reminders and timers ⏰
 
@@ -116,9 +132,12 @@ Good to know:
   week at 3pm".
 - Times are your PC's time.
 - A reminder missed because the hub was off for more than six hours shows under **Missed while the hub was
-  off**, not sent late.
-- A reminder your Hologram Companion keeps on the device still rings there after **Cancel** in the app, and the
-  cancel says so. Delete it on the device's **Alarms & reminders** too.
+  off**, not sent late. **Dismiss** clears it.
+- Reminders wait while this PC sleeps. If your PC sleeps a lot and a phone, Discord, Telegram or a Hologram
+  Companion is connected, Today says once that your identity is offline while this PC sleeps, with how to keep
+  the PC awake while it is plugged in.
+- Cancelling a reminder your Hologram Companion keeps on the device removes it from the device too. If the device
+  is offline, it is removed when it is back, and the cancel says which.
 - Location reminders ("when I get to the office") aren't possible yet.
 
 ---

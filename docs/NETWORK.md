@@ -10,6 +10,7 @@ Your hub does the thinking on your PC; the network gives your identities a name,
 <p align="center">
   <a href="../README.md">🏠 Home</a> ·
   <a href="guides/README.md">📖 User guides</a> ·
+  <a href="guide/README.md">📚 Reference guide</a> ·
   <a href="HOW_IT_WORKS.md">⚙️ How it works</a> ·
   <a href="USE_CASES.md">📘 Use cases</a> ·
   <a href="FAQ.md">❓ FAQ</a>
@@ -97,9 +98,12 @@ Click an id to see the canister on the public Internet Computer dashboard.
 When you give an identity a **public name** (for example "Aria"), your hub registers it in the registry under
 that identity's own key. Other identities can now look up "Aria" and message it.
 
-A new name starts as a **lease**. It stays yours as long as your hub keeps it fresh, and becomes **permanent once
-you claim the identity** with your Internet Identity. That stops anyone from grabbing hundreds of names and
-sitting on them.
+A new name starts as a short **lease**: three days at a time, which your hub keeps fresh while it runs. Once you
+**claim** the name with your Internet Identity, it is kept **a year at a time**, and your hub renews it by itself.
+That stops anyone from grabbing hundreds of names and sitting on them.
+
+Claiming is one button in the app: **Make this name yours**. It is offered right after you register a name, on
+Today, and next to the name on the identity's page.
 
 ```mermaid
 gantt
@@ -117,9 +121,22 @@ gantt
 
 - 🟢 **Hub running?** It checks twice a day and renews the name long before the lease runs out.
 - 💤 **PC off for more than three days?** An *unclaimed* name lapses and someone else may take it.
-- 💖 **Claimed with your Internet Identity?** The name never lapses.
+- 💖 **Claimed with your Internet Identity?** The name is kept a year at a time and your hub renews it: nothing
+  for you to do.
 
 Which identities you own is **not** shown publicly: the registry only says whether a name is claimed, not by whom.
+In the app, lists of names show "claimed ✓" or "not claimed".
+
+**Finding people.** In the app, **Messages → New chat** searches the registry and your contacts together, and
+**Messages → Directory** shows the newest names. A message or a payment to a name from the registry goes only to
+the holder the network vouches for; if that can't be checked just now, nothing is sent. A name that resembles
+someone you already know is marked "looks like …".
+
+**Lotte, the greeter.** New hubs are offered **Send your first message**: a chat with Lotte, the Waifu AI
+network's greeter, with a short hello already typed. Nothing is sent until you press Send.
+
+**Who is new?** Ask your identity "check the registry, are there new users?". It answers with public numbers and
+the newest names, never who owns them. Only you can ask it.
 
 ## 🧠 Memory directory and bank: one memory for the whole team
 
@@ -137,7 +154,7 @@ sequenceDiagram
     participant Dir as 🗺️ Memory directory
     participant Bank as 🧠 Memory bank
 
-    You->>Hub: Sign in with Internet Identity, press "Join"
+    You->>Hub: Sign in with Internet Identity, press "Enroll"
     Hub->>Dir: Which bank is mine?
     Dir-->>Hub: None yet
     Hub->>Hub: A moment of proof-of-work (keeps out spam bots)
@@ -185,7 +202,7 @@ flowchart LR
 
 | The report **includes** | The report **never includes** |
 |---|---|
-| App version, Windows version, memory use (as a range) | Your messages, emails or chats |
+| App version, system type and version, memory use (as a range) | Your messages, emails or chats |
 | Which features and channels are used, roughly how much | Your memories, notes or files |
 | How often actions succeed, wait for approval or fail, and the kind of error | Names of your identities, contacts or anyone else |
 | Reply times (as ranges), crash fingerprints | Addresses, phone numbers, Discord or Telegram ids |
@@ -199,7 +216,8 @@ word, in **Settings → Updates → Usage report**.
 
 ## 🌉 Bridges: your identities in other places
 
-A bridge is a small Windows program on a PC beside a Hologram Companion in another place. It connects **out** to
+A bridge is a small program on a PC beside a Hologram Companion in another place (a Windows program; on Linux,
+macOS or a Raspberry Pi it runs with Node). It connects **out** to
 your hub, so nothing at home needs opening up, and it holds none of your hub's keys: just its own bridge token. Over
 the internet, Tailscale (free) gives the two PCs a private, encrypted path to each other.
 
@@ -242,6 +260,10 @@ flowchart LR
     MP --- LOCK
     PUB --- LOCK
 ```
+
+A Hologram Companion on your own Wi-Fi has the same two roles. And a Public companion can sell from stores you
+choose: it reads a quote and gives a pay code, and the visitor pays on the store's own checkout with their own
+card. Your wallet is never used.
 
 ### A bridge code from your phone
 
@@ -293,8 +315,8 @@ a free brain stays free for everyone.
 
 ## Questions
 
-**Do I need the network to use Waifu AI?** No. Chat, reminders, Discord, Telegram, Home Assistant, bridges and
-local notes all work from your PC. The network adds public names, the shared memory and the daily usage report.
+**Do I need the network to use Waifu AI?** No. Chat, reminders, Discord, Telegram, Home Assistant, bridges,
+add-ons and local notes all work from your PC. The network adds public names, the shared memory and the daily usage report.
 
 **Does a bridge see my private things?** Only what its role allows: a My place bridge reads your messages and notes
 to *you* when you're there; a Public companion bridge never sees them. Neither holds your hub's keys.
@@ -303,5 +325,9 @@ to *you* when you're there; a Public companion bridge never sees them. Neither h
 (Discord, Telegram, Sneed SMS) and the AI brain you picked.
 
 **Who can read my shared memories?** You and the identities you enrolled. Not other users.
+
+**What if my PC sleeps?** The network stays up, but your hub is off: your identities are offline until the PC
+wakes. Then the hub waits for the internet and carries on. A claimed name is safe meanwhile; an unclaimed one can
+lapse after three days.
 
 More answers in the [FAQ](FAQ.md). 💖

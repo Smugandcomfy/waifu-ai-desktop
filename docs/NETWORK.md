@@ -103,7 +103,7 @@ A new name starts as a short **lease**: three days at a time, which your hub kee
 That stops anyone from grabbing hundreds of names and sitting on them.
 
 Claiming is one button in the app: **Make this name yours**. It is offered right after you register a name, on
-Today, and next to the name on the identity's page.
+the Dashboard, and next to the name on the identity's page.
 
 ```mermaid
 gantt

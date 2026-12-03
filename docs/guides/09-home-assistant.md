@@ -1,6 +1,6 @@
 # 09 · Your home (Home Assistant)
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 9 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 9 of 10 · <a href="../../README.md">Home</a></sub>
 
 If you run **[Home Assistant](https://www.home-assistant.io)**, your identities can turn on the lights, warm up the
 living room and tell you whether the front door is locked, by voice, by text or in chat. 🏠
@@ -19,7 +19,8 @@ your home stays out of reach.
 
 ## 1. Connect
 
-1. Open **Settings → Home** (Home is a heading on the Settings → **Connections** page, under Phone & apps).
+1. Open **Settings → Home** (Home is a heading on the Settings page called **Phone & home**, under Phone & apps).
+   The **Connections** page in the left column shows its state too, under **Everything else**.
 2. Type Home Assistant's address, paste the token and press **Connect…**. Your hub asks for your passphrase (or, with
    none set, shows a Yes/No window on this PC).
 3. The hub tests the token before it saves anything. **Test** checks the connection again any time.
@@ -90,4 +91,4 @@ More ideas: [Case study 14: The smart flat](../USE_CASES.md#case-study-14-the-sm
 
 ---
 
-<p align="center"><a href="08-waifu-ai-bridge.md">← Waifu AI Bridge</a> · <a href="README.md">All guides</a> · <a href="../../README.md">Home →</a></p>
+<p align="center"><a href="08-waifu-ai-bridge.md">← Waifu AI Bridge</a> · <a href="README.md">All guides</a> · <a href="10-cameras.md">Your cameras (Frigate) →</a></p>

@@ -62,6 +62,7 @@ This is the permission table the app is tested against, for a new hub on a norma
 | **You answer "yes" in your own Discord DM** | It approves the message, reply, post or setting your identity just asked you about there, shown in full, within 10 minutes. Never money or the shop. |
 | **The orchestrator passes on your request** (a switch you turn on) | Another of your identities prepares the message, post or reply. It always waits for your OK in the app. Never money, the shop, home controls, add-ons or settings. |
 | **An add-on answered** | Its answer is the service's words, not yours: anything that changes something then waits for your OK. An add-on that changes something always asks first. |
+| **An identity read your cameras** | What the cameras detected is treated like words from outside: things the identity wants to change in that conversation wait for your OK. |
 | **Your PC was asleep** | Nothing runs while it sleeps. After it wakes, the hub waits for the internet, notices wait until they can be delivered, and a command you sent meanwhile is never carried out late. |
 
 **Never, whatever the setting:** a spoken "yes" never approves anything; an AI never approves for you; a skill
@@ -113,6 +114,7 @@ ceiling: when it's spent, that identity uses the free brain until the 1st.
 | **Waifu AI Bridge** | A PC beside a Hologram Companion in another place | Its pairing and its bridge tokens; none of your hub's keys | It connects out to your hub, over your network or Tailscale |
 | **Home Assistant** | Your home network | Your home's devices | The hub, only for the devices you ticked |
 | **An add-on** | Wherever that software runs | Its own data | The hub calls the one address you set, with the values you listed |
+| **Frigate** (your cameras) | This PC or your own network | Your cameras and what they detected | The hub only reads what was detected, for the cameras you switched on. It fetches no picture |
 | **Your phone** | Anywhere | Nothing of the hub's | It messages your identities |
 
 **Your data folder** is `%APPDATA%\WaifuAI` on Windows (on Linux, the `waifu-ai` folder inside `.config` in your
@@ -121,4 +123,4 @@ from **Settings → Security & backups**. Never copy files out of it by hand whi
 
 <p align="center">Ready? Start with <a href="guides/01-getting-started.md"><b>Getting started</b></a>. 💖</p>
 
-<sub>Waifu AI Desktop v0.99.23. Defaults and limits may change in later versions.</sub>
+<sub>Waifu AI Desktop v0.99.24. Defaults and limits may change in later versions.</sub>

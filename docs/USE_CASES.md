@@ -4,7 +4,7 @@
 
 <h1 align="center">📘 Waifu AI Desktop: Use Cases</h1>
 
-<p align="center"><b>Fourteen case studies, from one identity on a desk to fifty bots across a team, a café counter and a family across two homes.<br>
+<p align="center"><b>Fifteen case studies, from one identity on a desk to fifty bots across a team, a café counter and a family across two homes.<br>
 How people set up Waifu AI Desktop, what each setup costs, and how to make the most of it.</b></p>
 
 <p align="center">
@@ -21,16 +21,16 @@ How people set up Waifu AI Desktop, what each setup costs, and how to make the m
 
 Waifu AI Desktop is one app with many shapes. The same building blocks make a quiet desk buddy, a
 private notebook that never touches the cloud, or a network of bots run by a whole team. This paper walks through
-**fourteen case studies** in four groups:
+**fifteen case studies** in four groups:
 
 | Group | Case studies | Size |
 |---|---|---|
 | 🌱 **Simple** | 1 to 4 | 1 or 2 identities, set up in an evening |
 | ⚙️ **Advanced** | 5 to 7 | 3 to 4 identities, 1 to 2 Hologram Companions, automation and approvals |
 | 🏢 **Enterprise** | 8 to 11 | 6 to 50 identities, one big hub or several hubs |
-| 🌉 **Bridges and smart homes** | 12 to 14 | An identity in another place, a public greeter, a home that listens |
+| 🌉 **Bridges and smart homes** | 12 to 15 | An identity in another place, a public greeter, a home that listens, cameras you can ask |
 
-Every case study uses features that exist in **Waifu AI Desktop v0.99.23**. Where a setup reaches a limit of the
+Every case study uses features that exist in **Waifu AI Desktop v0.99.24**. Where a setup reaches a limit of the
 app, we say so and show how the case study plans around it. The people and businesses are illustrations, not
 customers.
 
@@ -48,6 +48,7 @@ customers.
 | 🗂️ **Memory bank** | One shared memory for all the identities you enroll (optional). | [Memory and dreams](guides/04-memory-and-dreams.md) |
 | 🌉 **Waifu AI Bridge** | A small program that connects a Hologram Companion in another place to your hub. **My place** for somewhere you control, **Public companion** to greet visitors. | [Waifu AI Bridge](guides/08-waifu-ai-bridge.md) |
 | 🏠 **Home Assistant** | Your identities run the lights, heating and more, from the devices you tick, with locks always asking you. | [Your home](guides/09-home-assistant.md) |
+| 📷 **Cameras (Frigate)** | If you run Frigate, an identity can tell you what your cameras detected, in your own chats only. Detections, not pictures. | [Your cameras](guides/10-cameras.md) |
 | 🔌 **Connected apps** | Your own scripts and AI tools can talk to an identity through the hub's local tool API or MCP, with a key you control. | [FAQ](FAQ.md) |
 | 🧩 **Add-ons and skills** | An add-on lets an identity use software you already have through its API (up to 20 per hub); a change always asks you first. A skill is a short routine you write for one identity. | [Identities and brains](guides/02-companions-and-brains.md#add-ons-connect-your-own-software) |
 
@@ -58,17 +59,17 @@ customers.
 ```mermaid
 xychart-beta
     title "Identities per case study"
-    x-axis ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"]
+    x-axis ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
     y-axis "Identities" 0 --> 55
-    bar [1, 2, 1, 2, 3, 4, 3, 50, 6, 14, 11, 2, 1, 1]
+    bar [1, 2, 1, 2, 3, 4, 3, 50, 6, 14, 11, 2, 1, 1, 1]
 ```
 
 ```mermaid
 xychart-beta
     title "Monthly AI budgets set, in US dollars (the ceiling, not the bill)"
-    x-axis ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"]
+    x-axis ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15"]
     y-axis "USD per month" 0 --> 350
-    bar [0, 20, 0, 20, 45, 45, 50, 220, 190, 130, 340, 15, 30, 10]
+    bar [0, 20, 0, 20, 45, 45, 50, 220, 190, 130, 340, 15, 30, 10, 10]
 ```
 
 A monthly budget is a **ceiling** you set per identity. When an identity reaches it, the free brain answers until
@@ -98,6 +99,7 @@ quadrantChart
     "Case 12 Two homes": [0.15, 0.3]
     "Case 13 Shop window": [0.08, 0.5]
     "Case 14 Smart flat": [0.1, 0.4]
+    "Case 15 Front door": [0.05, 0.2]
 ```
 
 ---
@@ -130,7 +132,7 @@ flowchart LR
 **A day with Pip:** 7:30 the alarm rings and the lights come on. "Remind me at 2 to email my tutor." In the evening:
 "What do I have tomorrow?"
 
-**Why it works:** nothing to buy and little to set up: the guided window makes Pip in a few steps, and Today
+**Why it works:** nothing to buy and little to set up: the guided window makes Pip in a few steps, and the Dashboard
 then leads Mia to connect her Hologram Companion. **Good to know:** the free brain is
 simpler than Claude or ChatGPT, and day pages and dreams need a paid key. Pip is online only while the PC is on.
 
@@ -597,7 +599,8 @@ sites to spend less. The server needs to stay on: it's the heart of all ten site
 # 🌉 Bridges and smart homes
 
 Waifu AI Bridge takes a Hologram Companion anywhere: one hub at home, identities wherever you need them. Home
-Assistant lets your identities look after the house. These three setups show both.
+Assistant lets your identities look after the house, and Frigate lets one tell you what your cameras detected.
+These four setups show all three.
 
 ## Case study 12: Two homes, one family
 
@@ -724,26 +727,67 @@ and visitors never control the flat.
 
 ---
 
+## Case study 15: The front door
+
+**Who:** Dana runs **[Frigate](https://frigate.video)** on a small home server, with two wired cameras: the front
+door and the garden. Dana wants to ask **Robin**, an AI identity, what the cameras detected, without opening
+another app.
+
+**Setup:** one hub on Dana's PC; Frigate (0.18 or newer) on the same home network, connected under **Connections →
+Cameras** with a login made just for the hub. Dana switches both cameras on, names them "Front door" and "Garden",
+and gives them to Robin.
+
+```mermaid
+flowchart LR
+    DANA(["🙋 Dana"]) -- "Chat, phone, Telegram<br/>or own Discord DM" --> ROBIN["🤖 'Robin'"]
+    ROBIN --- HUB["💖 Hub"]
+    HUB -- "asks what was detected<br/>(no pictures)" --> FR["📷 Frigate"]
+    FR --- C1["Front door"] & C2["Garden"]
+```
+
+| | Robin |
+|---|---|
+| Kind | AI identity (no device) |
+| Brain | Claude, $10/mo |
+| Cameras | Front door, Garden (both switched on and given to Robin) |
+| Names and licence plates | Left out (the switch stays off) |
+
+**A day:**
+- From the sofa, in Chat: "Is anyone at the front door?" Robin answers from what Frigate detected: "Front door: a
+  person, since 15:05."
+- Out shopping, by text: "What was in the garden today?" Robin lists what was detected, when and for how long.
+- "Tell Sam the parcel has arrived." Because Robin has just read the cameras in this conversation, the message
+  waits for Dana's OK.
+
+**Good to know:** Robin answers from detections, not from pictures: it cannot describe the person at the door, and
+it does not message Dana by itself when something is detected. Only Dana can ask; guests, Discord channels and
+connected apps cannot. What is detected is told to Robin's brain, here Claude, a cloud service.
+
+**Ceiling:** $10 a month. Frigate and the cameras are Dana's own.
+
+---
+
 # 🔍 Analysis
 
-## What the fourteen case studies use
+## What the fifteen case studies use
 
-| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Hologram Companions | 1 | 1 | | | 1 | 2 | 1 | | 6 | 2 | 10 | 2 | 1 | 1 |
-| AI identities | | 1 | 1 | 2 | 2 | 2 | 2 | 50 | | 12 | 1 | | | |
-| Hubs | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 3 | 1 | 2 | 1 | 1 | 1 | 1 |
-| Bridges | | | | | | | | | 5 | | 10 | 1 | 1 | |
-| Bridge roles | | | | | | | | | Public | | Public, My place | My place | Public | |
-| Orchestrator | | | | | ✅ | ✅ | ✅ | ✅ ×3 | ✅ | ✅ ×2 | ✅ | | | |
-| Paid brain | | ✅ | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Free / local brain | ✅ | | ✅ | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | |
-| Discord bots | | 1 | | | | 2 | | 47 | | 9 | | | | |
-| Telegram / phone | | | | ✅ | ✅ | | | | | | ✅ | ✅ | | ✅ |
-| Home Assistant | | | | | | | | | | | | | | ✅ |
-| Memory bank | | | | ✅ | | | ✅ | ✅ | | | | | | |
-| Connected apps | | | | | ✅ | | ✅ | | | | | | | |
-| Unsafe mode | | | | | | ✅ | | | | | optional | | | |
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Hologram Companions | 1 | 1 | | | 1 | 2 | 1 | | 6 | 2 | 10 | 2 | 1 | 1 | |
+| AI identities | | 1 | 1 | 2 | 2 | 2 | 2 | 50 | | 12 | 1 | | | | 1 |
+| Hubs | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 3 | 1 | 2 | 1 | 1 | 1 | 1 | 1 |
+| Bridges | | | | | | | | | 5 | | 10 | 1 | 1 | | |
+| Bridge roles | | | | | | | | | Public | | Public, My place | My place | Public | | |
+| Orchestrator | | | | | ✅ | ✅ | ✅ | ✅ ×3 | ✅ | ✅ ×2 | ✅ | | | | |
+| Paid brain | | ✅ | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Free / local brain | ✅ | | ✅ | | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | | |
+| Discord bots | | 1 | | | | 2 | | 47 | | 9 | | | | | |
+| Telegram / phone | | | | ✅ | ✅ | | | | | | ✅ | ✅ | | ✅ | ✅ |
+| Home Assistant | | | | | | | | | | | | | | ✅ | |
+| Cameras (Frigate) | | | | | | | | | | | | | | | ✅ |
+| Memory bank | | | | ✅ | | | ✅ | ✅ | | | | | | | |
+| Connected apps | | | | | ✅ | | ✅ | | | | | | | | |
+| Unsafe mode | | | | | | ✅ | | | | | optional | | | | |
 
 ## Patterns
 
@@ -763,7 +807,7 @@ its hub owner, unless that owner switches Unsafe mode on for a short window.
 **5. Bridges take your identity anywhere.** One hub at home or head office can power identities in shops, studios
 and family homes. Choose **Public companion** where visitors chat, and **My place** where it should know you.
 
-## The limits to plan around (v0.99.23)
+## The limits to plan around (v0.99.24)
 
 ```mermaid
 xychart-beta
@@ -787,6 +831,7 @@ xychart-beta
 | Memory bank | 32 identities per person's space | Spread big teams across people |
 | Local notes | 200 per identity | The bank holds more |
 | Add-ons and skills | 20 add-ons per hub; 20 skills per identity | Only you can use them; changes ask first |
+| Cameras | Through Frigate 0.18 or newer, on this PC or your own network; 20 questions an hour and 100 a day per identity | Detections only, no pictures; only you can ask |
 | Hologram Companions | On the hub's Wi-Fi, or anywhere with Waifu AI Bridge | One bridge (a PC that stays on) per Hologram Companion; several of your identities can share that device |
 | Bridge visitors | The guest brain within the identity's daily guest budget ($1 a day by default); up to six questions a minute per bridge | Everyone at a Public companion is a friendly guest |
 | Shop | Early access; every buy of your own is approved in the app | Your identity never sees a card |
@@ -794,7 +839,7 @@ xychart-beta
 | Uptime | While the PC is on and awake | Use an always-on PC for business setups; a sleeping PC means sleeping identities |
 | Linux | Early: x64 with glibc only, for a PC only you have an account on, never updates itself | Windows is the main version |
 
-**Not in v0.99.23:** taking payments yourself (a Public companion only hands the visitor a pay code for the store's own checkout), trading or market prices, and email. Email is planned. Watch the [Releases](https://github.com/Smugandcomfy/waifu-ai-desktop/releases) page.
+**Not in v0.99.24:** taking payments yourself (a Public companion only hands the visitor a pay code for the store's own checkout), trading or market prices, pictures from your cameras or alerts about them, and email. Email is planned. Watch the [Releases](https://github.com/Smugandcomfy/waifu-ai-desktop/releases) page.
 
 ## Choosing your setup
 
@@ -821,6 +866,6 @@ flowchart TD
 
 <p align="center">Ready to build yours? Start with <a href="guides/01-getting-started.md"><b>Getting started</b></a>. 💖</p>
 
-<sub>The case studies are illustrations. Features, limits and defaults are those of Waifu AI Desktop v0.99.23 and
+<sub>The case studies are illustrations. Features, limits and defaults are those of Waifu AI Desktop v0.99.24 and
 may change in later versions. Budgets are ceilings you set, not prices; AI providers bill you directly for your own
 keys.</sub>

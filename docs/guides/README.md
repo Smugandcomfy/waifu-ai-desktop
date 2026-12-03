@@ -1,6 +1,6 @@
 # Waifu AI Desktop: user guides
 
-<p align="center"><img src="../../assets/screenshots/today.png" alt="Today in Waifu AI Desktop" width="100%"></p>
+<p align="center"><img src="../../assets/screenshots/today.png" alt="The Dashboard in Waifu AI Desktop" width="100%"></p>
 
 Friendly, step-by-step guides for Waifu AI Desktop. Start with the first one; dip into the rest when you
 need them.
@@ -16,8 +16,9 @@ need them.
 | 🔧 | 07 | [Updates and troubleshooting](07-updates-and-troubleshooting.md) | A new version is out, or something is off |
 | 🌉 | 08 | [Waifu AI Bridge](08-waifu-ai-bridge.md) | You want a Hologram Companion in another place: a second home, a studio, a shop |
 | 🏠 | 09 | [Your home (Home Assistant)](09-home-assistant.md) | You'd like your identities to run the lights, the heating and more |
+| 📷 | 10 | [Your cameras (Frigate)](10-cameras.md) | You run Frigate and want to ask an identity what your cameras detected |
 
-Short questions? Try the [FAQ](../FAQ.md). The big picture? [How it works](../HOW_IT_WORKS.md). Ideas for your setup? See the fourteen [use cases](../USE_CASES.md). Back to the [main page](../../README.md).
+Short questions? Try the [FAQ](../FAQ.md). The big picture? [How it works](../HOW_IT_WORKS.md). Ideas for your setup? See the fifteen [use cases](../USE_CASES.md). Back to the [main page](../../README.md).
 
 Looking for one screen or one setting? The [full reference guide](../guide/README.md) is the same help the app
 shows, one page per topic.
@@ -36,8 +37,14 @@ shows, one page per topic.
   reveals the key.
 - **Orchestrator**: the one identity you let run small jobs across your other identities, within limits you
   set. You find it on the **Teamwork** page.
+- **Dashboard**: the first page of the app: what needs you, what is happening and what is connected. It was
+  called Today before 0.99.24.
+- **Connections**: the page in the left column that shows what your hub is connected to: your add-ons, your
+  cameras and everything else.
 - **Add-on**: one action of software you already use, connected through its API, that an identity may use for
   you. A change always asks you first.
+- **Frigate**: camera software you run yourself. Connected to your hub, it lets an identity tell you what your
+  cameras detected.
 - **Skill**: a short routine you write for one identity ("when I say this, do these steps").
 - **Unsafe mode**: an optional switch that lets what you ask from your own Discord DM run with no confirmation.
   Off unless you turn it on.

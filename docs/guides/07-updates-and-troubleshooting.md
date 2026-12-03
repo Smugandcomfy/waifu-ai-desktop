@@ -1,10 +1,10 @@
 # 07 · Updates and troubleshooting
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 7 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 7 of 10 · <a href="../../README.md">Home</a></sub>
 
 Staying up to date, stopping the app, and fixing the usual hiccups. 🔧
 
-![Today, in the Kawaii Night theme: Waiting for you is the first place to look](../../assets/screenshots/today-night.png)
+![The Dashboard, in the Kawaii Night theme: Waiting for you is the first place to look](../../assets/screenshots/today-night.png)
 
 ## Updating
 
@@ -12,7 +12,7 @@ Waifu AI checks for a new version once a day. The check sends nothing about you;
 once a day** in **Settings → Updates** to stop it. Updating never touches your identities, keys or settings:
 they're kept apart from the app.
 
-1. Open **Settings → Updates** (or press **Check now**). Today also shows a line when a newer version is out.
+1. Open **Settings → Updates** (or press **Check now**). The Dashboard also shows a line when a newer version is out.
 2. Press **Open the official release page** and download the new `waifu-ai-vX.Y.Z-win-x64.zip` there. Updates
    are not automatic yet: Waifu AI downloads and installs a new version by itself only once releases are signed.
    Until then the screen says so and links to the release page.
@@ -34,7 +34,7 @@ unless you want to try them.
 Waifu AI on Linux never updates itself: download new versions only from the release page.
 
 1. **Settings → Updates** says when a new version is out. Press **Open the official release page** and download
-   the file whose name ends in `linux-x64.tar.gz`.
+   the file whose name ends in `linux-x64.tar.gz`. The release lists its checksum (SHA-256) too.
 2. Unpack it into a new folder next to the old one.
 3. Quit Waifu AI (**☰ → Quit**, or `./waifu-ai --quit` in the old folder).
 4. Start `./waifu-ai` from the new folder. Your data stays where it is.
@@ -42,7 +42,7 @@ Waifu AI on Linux never updates itself: download new versions only from the rele
 ## Stop, start, uninstall
 
 - **Stop:** **☰ → Quit**. Your identities (and their bots) are offline until you
-  start it again.
+  start it again. A reply that was being written when you quit is sent at the next start, once.
 - **Start:** double-click `Waifu AI.exe`. Starting a newer copy while an older one runs asks the older one to
   quit first. Closing the window alone leaves Waifu AI running.
 - **Uninstall:** quit, then delete the app folder. Your identities stay in Waifu AI's data folder
@@ -55,7 +55,7 @@ Waifu AI on Linux never updates itself: download new versions only from the rele
 1. Look at the status light under the left column. **Offline** means no internet: replies come when it's
    back. **Sneed offline** beside **Live** means only Sneed messages are waiting; chat in the app, Discord and
    Telegram still work.
-2. Check **Today → Needs you**: it may be waiting for your OK, or something under **To fix** may be stopping it.
+2. Check **Dashboard → Needs you**: it may be waiting for your OK, or something under **To fix** may be stopping it.
 3. On the identity's **Personality** tab, check the **Brain that answers messages**. "(no key)" means it needs a
    key in **Settings → Brains & keys → AI providers**, or pick the free **On-chain agent**.
 4. Texting from your phone? Check it's trusted in **Settings → Phone & apps**.
@@ -73,7 +73,7 @@ the Hologram Companion, and reminders wait.
 - Notices for you wait until they can be delivered.
 - On Discord, mentions it missed are answered late, with "Sorry, I was offline:" (see
   [Talking everywhere](03-talking-everywhere.md#discord-)).
-- If the PC sleeps a lot, Today says once that your identity is offline while this PC sleeps. To keep the PC
+- If the PC sleeps a lot, the Dashboard says once that your identity is offline while this PC sleeps. To keep the PC
   awake while it is plugged in, open Windows Settings → System → Power. **Ignore** hides the line for good.
 
 ### My AI key was refused
@@ -87,7 +87,17 @@ model name is not accepted. The fixes are in
 
 Press **Test** in **Settings → Brains & keys → Local model**. It asks your model server one short question and
 names the problem: nothing is answering at that address, the model is not there, the server wants an access
-token or refused it, or it is too slow.
+token or refused it, it may want an extra header or a conversation id, or it is too slow. Headers and the
+conversation id are in [Identities and brains](02-companions-and-brains.md#extras).
+
+### The app is open but does nothing by itself
+
+Until the Terms of Use have been accepted once on a PC, the app does nothing by itself. Open the app, read the
+Terms and press **I accept**: everything starts at once. Nothing is lost while it waits.
+
+### The cameras don't answer
+
+See [Your cameras](10-cameras.md#when-somethings-off).
 
 ### The Discord bot is offline
 
@@ -135,14 +145,14 @@ Without a backup, those identities can't be opened again.
 | An identity replied that its key is missing | Its brain is Claude or ChatGPT with no key. Add the key, or switch to **On-chain agent**. |
 | **Enroll** is refused | The memory service hasn't admitted you yet. Your notes stay on this PC; try again later. |
 | A connected app is told to slow down | Each app has its own limit per minute. It clears within a minute. |
-| "One setting was reset" on Today | One saved setting couldn't be read and went back to its default. Set it again. |
+| "One setting was reset" on the Dashboard | One saved setting couldn't be read and went back to its default. Set it again. |
 | A message was "not sent again" | The same text to the same place within 5 minutes counts as a repeat. Approve again if you really meant twice. |
 | My Discord bot said "approve it in the app" | Some changes asked on Discord (money, the shop, anything too long to show in full) wait for your OK in the app or on your phone. That's on purpose. |
 | A red "Unsafe mode is on" banner | You turned on Unsafe mode. Press **Turn it off** on the banner, or text `unsafe off`. |
 | The orchestrator says its role is suspended | Its brain was switched to one that can't use tools well. Switch it back to Claude or ChatGPT on its **Personality** tab. |
 | Another identity "only acts on what you ask it directly" | Asking one identity to have another send something works only through the orchestrator, with **May pass on my requests to my other identities** ticked on **Teamwork → The orchestrator**. |
 | A "yes" on Discord did nothing | A plain yes works only in your own DM, within 10 minutes, as a new message of its own, and never for money or the shop. Approve in the app instead. |
-| A bookmark to an old Settings page | It still works: old addresses open the new place. |
+| A bookmark to an old Settings page, or to Today | It still works: old addresses open the new place. Today is now the **Dashboard**; add-ons are under **Connections → Add-ons**. |
 | I can't find a setting | Type its name in **Find a setting**, above the Settings pages. |
 | The Hologram Companion is unreachable | It must be on the same Wi-Fi as this PC (or use a bridge), awake and signed in. Press **Test the connection**. |
 | Someone on Discord or Telegram stopped getting answers | Anyone who isn't you gets at most 60 replies a day from each identity. It resets the next day (or on restart). |
@@ -162,7 +172,7 @@ a copy. A file that protects you (keys, contacts, approvals) stays closed until 
   Windows browser.
 - **"Waiting for your desktop keyring":** your keyring was locked when Waifu AI started (usual with automatic
   login). Unlock it and press **Try again**; the app also asks again by itself a few times.
-- **Today says the keys are in plain text:** there is no keyring it can use. Set a passphrase in **Settings →
+- **The Dashboard says the keys are in plain text:** there is no keyring it can use. Set a passphrase in **Settings →
   Security & backups**.
 - **It won't start and says another program holds its lock:** Waifu AI on Linux is for a PC only you have an
   account on. Another account on the same PC cannot read your data, but it can keep Waifu AI from starting.

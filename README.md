@@ -36,6 +36,20 @@ on Discord, on Telegram, by text from your phone, or out loud through a **Hologr
 </tr>
 </table>
 
+## What's new in 0.99.24
+
+- 📷 **New: ask about your cameras.** If you run [Frigate](https://frigate.video), an identity can tell you what your
+  cameras detected ("is anyone at the door?"). Answers come from detections, not pictures. See
+  [Your cameras](docs/guides/10-cameras.md).
+- 🔌 **One place for what's connected.** The new **Connections** page holds your add-ons, your cameras and everything
+  else the hub talks to. The first page is now called **Dashboard**.
+- 🧩 **Add-ons are easier to set up.** One question, "Where is it?", and Test shows exactly what was called. When a
+  call does not run, your identity tells you why.
+- 🧠 **More model services work as a brain.** The Local model box takes extra headers and can send a conversation
+  id, for a service that asks for them.
+- ✅ **Nothing starts before you accept the Terms.** On a new PC the app does nothing by itself until you have
+  accepted them once. Accepted before? Nothing changes for you.
+
 ## What's new in 0.99.23
 
 - 🚀 **One press to start.** "Start with a ready-made identity" gets you chatting right away; the wizard is still
@@ -143,13 +157,14 @@ What "early" means:
 - If your keyring is locked when Waifu AI starts (automatic login), unlock it and press **Try again**; the app also
   asks again by itself a few times. With no keyring, set a passphrase in **Settings → Security & backups**.
 - Keys kept by the desktop keyring are lost if that keyring is deleted or reset. Make a backup with a passphrase.
-- Waifu AI on Linux never updates itself: download new versions only from this page.
+- Waifu AI on Linux never updates itself: download new versions only from this page. Each release lists the Linux
+  file's checksum (SHA-256) too, so you can check your download.
 - x64 with glibc only: no arm64 (Raspberry Pi), no Alpine.
 
 <table>
 <tr>
 <td width="50%"><img src="assets/screenshots/wizard.png" alt="The new-identity wizard"><br><sub><b>A new identity:</b> one window walks you through it.</sub></td>
-<td width="50%"><img src="assets/screenshots/today.png" alt="Today, with the Start here checklist"><br><sub><b>Today:</b> a Start here checklist, what waits for you, what's coming up.</sub></td>
+<td width="50%"><img src="assets/screenshots/today.png" alt="The Dashboard, with the Start here checklist"><br><sub><b>Dashboard:</b> a Start here checklist, what waits for you, what's coming up.</sub></td>
 </tr>
 </table>
 
@@ -212,7 +227,7 @@ identity to send a message, which waits for your OK.
 Each identity can hold tokens on the Internet Computer. Sending always shows you exactly what goes where and waits
 for your OK, unless you set a spending cap. A connected app can never move money.
 
-Fourteen bigger setups, from one identity on a desk to a 50-bot creator network, a café counter and a family
+Fifteen bigger setups, from one identity on a desk to a 50-bot creator network, a café counter and a family
 across two homes, with diagrams and budgets:
 [**Use cases**](docs/USE_CASES.md).
 
@@ -280,6 +295,7 @@ Your identities are online only while Waifu AI runs: a sleeping PC means a sleep
 | 🔧 | [07 · Updates and troubleshooting](docs/guides/07-updates-and-troubleshooting.md) | A new version is out, or something is off |
 | 🌉 | [08 · Waifu AI Bridge](docs/guides/08-waifu-ai-bridge.md) | You want a Hologram Companion in another place |
 | 🏠 | [09 · Your home (Home Assistant)](docs/guides/09-home-assistant.md) | You'd like your identities to run the lights and heating |
+| 📷 | [10 · Your cameras (Frigate)](docs/guides/10-cameras.md) | You run Frigate and want to ask what your cameras detected |
 
 The **[full reference guide](docs/guide/README.md)** is the same help the app shows, for every screen and setting.
 
@@ -351,5 +367,5 @@ For licensing inquiries: smugandcomfy@gmail.com
   keys, bot tokens or backup files.
 - **What's new:** every version's notes are on the [Releases](../../releases) page.
 
-<p align="center"><img src="assets/screenshots/today-night.png" alt="Today in the Kawaii Night theme" width="70%"><br>
+<p align="center"><img src="assets/screenshots/today-night.png" alt="The Dashboard in the Kawaii Night theme" width="70%"><br>
 <sub>Kawaii Night, one of six themes. More is on the way. 💖</sub></p>

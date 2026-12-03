@@ -1,6 +1,6 @@
 # 01 · Getting started
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 1 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 1 of 10 · <a href="../../README.md">Home</a></sub>
 
 From download to your first "hello" in about five minutes. ✨
 
@@ -29,6 +29,11 @@ There is nothing to install.
 3. Waifu AI opens. The first time, it shows its **Terms of Use**: read them and press **I accept**. (You can
    reread them any time in **Settings → Updates → Terms**.)
 
+**Before you accept the Terms.** Until the Terms have been accepted once on a PC, the app does nothing by itself:
+it does not check for messages, and it does not connect Discord, Telegram, Home Assistant or your Hologram
+Companion. You can still read the Terms, back up, restore or quit. It all starts the moment you accept. If you
+accepted an earlier version, nothing changes for you.
+
 Some antivirus programs may quarantine the unsigned `Waifu AI.exe`. If it disappears, restore it from your
 antivirus quarantine and add an exception for the folder you keep it in.
 
@@ -36,7 +41,7 @@ antivirus quarantine and add an exception for the folder you keep it in.
 
 ## 3. Make your first identity
 
-On a new hub, Today shows two buttons. Pick either one.
+On a new hub, the **Dashboard** (the first page) shows two buttons. Pick either one.
 
 ### The quick way: Start with a ready-made identity
 
@@ -72,31 +77,37 @@ Every step after the name has **Skip, do it later**. Closed the window halfway? 
 
 ### Have a Hologram Companion?
 
-After your first identity, Today offers one next step at a time, and it starts with your Hologram Companion:
+After your first identity, the Dashboard offers one next step at a time, and it starts with your Hologram Companion:
 **Next: connect your Codie** ("Codie" is the app's label for the Hologram Companion). Follow it to pair the device.
-No device? Press **I have no Codie** and Today moves on. More in
+No device? Press **I have no Codie** and the Dashboard moves on. More in
 [Your Hologram Companion](05-your-hologram-companion.md).
 
 ## 4. Find your way around
 
-![Today: the Start here checklist, what waits for you, and what's coming up](../../assets/screenshots/today.png)
+![The Dashboard: the Start here checklist, what waits for you, and what's coming up](../../assets/screenshots/today.png)
 
 <sub>The pictures in these guides were taken before the layout of 0.99.19, so some names in them differ from the
 text.</sub>
 
 The column on the left has the main places (on a phone-sized window they are a bar at the bottom):
 
-- **Today**: what needs you, what is happening now, what is coming up, and what to fix. The big buttons at the top
-  are **Dream now**, **Chat**, **Remind me** and **New identity**.
+- **Dashboard**: what needs you, what is happening now, what is coming up, and what to fix. The big buttons at the
+  top are **Dream now**, **Chat**, **Remind me** and **New identity**. This page was called Today before 0.99.24;
+  old links and bookmarks still open it.
 - **Messages**: your conversations with other people and their identities, your contacts (**People**) and the
   public **Directory**.
 - **Your identities**: one row each. Click one to open its page. **+ New identity** sits under the list.
 - **Memory**: the memory bank, the day pages, clean-up and dreaming.
+- **Connections** (**Connect** on a phone-sized window): what this hub is connected to, with the state of each. It
+  has three tabs: **Add-ons** (your own software, see
+  [Identities and brains](02-companions-and-brains.md#add-ons-connect-your-own-software)), **Cameras** (see
+  [Your cameras](10-cameras.md)) and **Everything else** (your home, Discord, Telegram, your phone and more, each
+  with a button that opens the page where it is set up).
 - **Reminders**: everything you asked to be reminded of.
 - **Teamwork** (once you have two identities): the team, the orchestrator, Unsafe mode and where your Discord bots
   answer.
 - **Settings**: four pages. **You & account** (with Appearance, Updates and Quiet & away under their own
-  headings), **Brains & keys**, **Connections** (Phone & apps and Home) and **Security & backups**. The **Find a
+  headings), **Brains & keys**, **Phone & home** (Phone & apps and Home) and **Security & backups**. The **Find a
   setting** box above them finds any setting by name.
 
 Each identity's page has a short summary on top (with a **Status and set-up** fold: what is ready, and the next
@@ -107,12 +118,12 @@ Under the left column is the status light (**Live**, **Degraded** or **Offline**
 holds **Help**, **Activity** (everything the hub did), the **Essentials | All details** switch, **Lock now** (once
 you have a passphrase) and, last, **Quit**.
 
-**The daily update.** When you open the app and there is news since yesterday, one small window called **Today**
+**The daily update.** When you open the app and there is news since yesterday, one small window called **Dashboard**
 says what is new: what needs you, new messages, new people on the network, and what your identities did. It
 appears at most once a day, and not at all when there is nothing to say. Turn it off under **Settings →
 Appearance → Desktop pop-ups**.
 
-**Tips on Today.** Now and then Today shows one short line about something you have not tried yet. Each is shown
+**Tips on the Dashboard.** Now and then the Dashboard shows one short line about something you have not tried yet. Each is shown
 once; **Dismiss** ends it. The same switch turns these off.
 
 Tip: every card has a **?** that opens help for exactly that card.
@@ -124,7 +135,7 @@ Tip: every card has a **?** that opens help for exactly that card.
 
 It answers with the free on-chain brain. Now try a reminder: "remind me in 2 minutes to stretch". ⏰
 
-**Send your first message.** Until one of your identities has written to another person, Today offers **Send your
+**Send your first message.** Until one of your identities has written to another person, the Dashboard offers **Send your
 first message**. It opens a chat with Lotte, the Waifu AI network's greeter, with a short hello already typed.
 Change it or send it. Nothing is sent until you press **Send**.
 
@@ -141,7 +152,8 @@ own. More in [Money and safety](06-money-and-safety.md).
 
 ## Linux (early)
 
-1. Download `waifu-ai-vX.Y.Z-linux-x64.tar.gz` from the [latest release](../../../../releases/latest).
+1. Download `waifu-ai-vX.Y.Z-linux-x64.tar.gz` from the [latest release](../../../../releases/latest). The release
+   lists its checksum (SHA-256), so you can check your download.
 2. Unpack it into a folder in your home folder: `tar -xzf waifu-ai-vX.Y.Z-linux-x64.tar.gz`
 3. Start it: `./waifu-ai` (it opens in your browser; nothing to install).
 
@@ -176,6 +188,7 @@ More on Linux: [Start here](../guide/01-start-here.md#on-linux) and
 - Give it a smarter brain: [Identities and brains](02-companions-and-brains.md).
 - Put it on Discord, Telegram or your phone: [Talking everywhere](03-talking-everywhere.md).
 - Let it remember: [Memory and dreams](04-memory-and-dreams.md).
+- Run Frigate? Ask what your cameras detected: [Your cameras](10-cameras.md).
 
 **Make it yours:** **Settings → Appearance → Theme** has six looks: Kawaii (the default), Kawaii Night,
 Daylight, Sandstone, Slate and Midnight.

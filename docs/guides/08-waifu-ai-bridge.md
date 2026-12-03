@@ -1,6 +1,6 @@
 # 08 · Waifu AI Bridge: your identity in another place
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 8 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 8 of 10 · <a href="../../README.md">Home</a></sub>
 
 Your hub lives on your PC at home. With **Waifu AI Bridge**, a Hologram Companion can live somewhere else, at your
 parents' house, your studio, a holiday flat or a shop counter, and still be your identity, with the same name,

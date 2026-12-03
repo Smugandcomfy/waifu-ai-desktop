@@ -9,7 +9,7 @@ Waifu AI Desktop - how to run
    - If Windows shows a blue "Windows protected your PC" box the first
      time, click "More info" -> "Run anyway". The app isn't code-signed
      yet, so Windows asks.
-   - The first time, accept the Terms of Use. Then, on Today, press
+   - The first time, accept the Terms of Use. Then, on the Dashboard, press
      "Start with a ready-made identity" to be chatting in one press, or
      "Create your first identity" to choose everything yourself.
 

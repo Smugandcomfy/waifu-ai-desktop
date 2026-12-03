@@ -1,6 +1,6 @@
 # 05 · Your Hologram Companion
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 5 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 5 of 10 · <a href="../../README.md">Home</a></sub>
 
 Give your identity a body. A Hologram Companion speaks its replies out loud, rings its own alarms and can
 change the room's lights. ✨
@@ -19,7 +19,7 @@ text in the app. Switch to the real thing any time.
 
 ## Connect it
 
-On a new hub, Today leads with this step (**Next: connect your Codie**) and takes you there.
+On a new hub, the Dashboard leads with this step (**Next: connect your Codie**) and takes you there.
 
 **The easy way:** on the identity's **Where it lives** tab, press the **Guided setup** for a real device. It
 finds the address, saves it, pairs, and checks that you hear it speak. Right after pairing, the app shows one
@@ -107,7 +107,7 @@ You can also ask from Chat, your phone, Telegram or your Discord DM: "what's the
 The Hologram Companion has its own switches for what an app like your hub may use: alarms, notes and reminders,
 memory cards, lights and music. They are on the device itself, in its own settings under **Lab**, not in Waifu AI.
 
-When one is off, the app tells you at once which: Today shows one clear line naming the switches, and the hub
+When one is off, the app tells you at once which: the Dashboard shows one clear line naming the switches, and the hub
 stops asking for that part in the background. Everything else keeps working.
 
 - **To use them:** open the device's own settings, go to Lab, and switch the named ones on. The hub notices within
@@ -142,7 +142,7 @@ Ask from your phone or your Discord DM, in your own words:
 - **Retry** on the Device card, or **Test the connection**, checks straight away.
 - If the device at that address starts answering as a different device (an update of its software can do this),
   the hub stops listening and tells you once. Pair it again.
-- While your PC sleeps, the hub is off too, so the device gets nothing from it. Today tells you once if that
+- While your PC sleeps, the hub is off too, so the device gets nothing from it. The Dashboard tells you once if that
   happens a lot.
 
 ## A device in another place 🌉

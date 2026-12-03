@@ -6,7 +6,7 @@ for the big picture, [how it works](HOW_IT_WORKS.md); for every screen and setti
 
 **Jump to:** [The basics](#the-basics) · [Getting set up](#getting-set-up) · [Brains and cost](#brains-and-cost) ·
 [Talking](#talking) · [Memory](#memory) · [Your Hologram Companion](#your-hologram-companion) ·
-[Waifu AI Bridge](#waifu-ai-bridge) · [Your home](#your-home-home-assistant) · [Money](#money) · [Privacy and safety](#privacy-and-safety) · [Updates and data](#updates-and-data) ·
+[Waifu AI Bridge](#waifu-ai-bridge) · [Your home](#your-home-home-assistant) · [Your cameras](#your-cameras-frigate) · [Money](#money) · [Privacy and safety](#privacy-and-safety) · [Updates and data](#updates-and-data) ·
 [When something goes wrong](#when-something-goes-wrong)
 
 ## The basics
@@ -42,25 +42,29 @@ details** opens every More fold and shows the technical details. It hides nothin
 **☰** menu at the top left, or in **Settings → Appearance → Mode**. (These were called Simple and Advanced.)
 
 ### Where did everything go?
-The layout changed in 0.99.19 and Messages became a main page in 0.99.22. The left column now reads **Today**,
-**Messages**, your identities, **Memory**, **Reminders**, **Teamwork** (once you have two identities) and
-**Settings**.
+The layout changed in 0.99.19, Messages became a main page in 0.99.22, and 0.99.24 renamed the first page and
+added Connections. The left column now reads **Dashboard**, **Messages**, your identities, **Memory**,
+**Connections**, **Reminders**, **Teamwork** (once you have two identities) and **Settings**.
+
+- **Dashboard** is the page that was called Today. Old links and bookmarks still open it.
+- **Connections** shows what your hub is connected to: **Add-ons**, **Cameras** and **Everything else**. Add-ons
+  moved there from Settings → Phone & apps.
 
 - Each identity's page has six tabs: **Chat**, **Personality**, **What it may do**, **Where it lives**, **Memory**
   and **More**.
 - Contacts are under **Messages → People**. Day pages, dreaming and the memory bank are on the **Memory** page.
   The orchestrator, Unsafe mode and where your Discord bots answer are on **Teamwork**.
 - **Settings** has four pages: **You & account** (with Appearance, Updates and Quiet & away), **Brains & keys**,
-  **Connections** (Phone & apps and Home) and **Security & backups**. **Find a setting** finds any setting by name.
+  **Phone & home** (Phone & apps and Home) and **Security & backups**. **Find a setting** finds any setting by name.
 - The **☰** menu holds Help, Activity, the Essentials | All details switch, Lock now and Quit.
 
 Old bookmarks still open the right place.
 
-### What is the small Today window that pops up?
+### What is the small Dashboard window that pops up?
 The daily update. When you open the app and there is news since yesterday, it says what needs you, what messages
 came, who is new on the network and what your identities did. It shows at most once a day, and not at all when
 there is nothing to say. Turn it off under **Settings → Appearance → Desktop pop-ups**. The same switch turns off
-the once-only tips on Today.
+the once-only tips on the Dashboard. (Before 0.99.24 this window was called Today.)
 
 ### Can I change how it looks?
 Yes! **Settings → Appearance → Theme** has six: **Kawaii** (the default), **Kawaii Night**, **Daylight**,
@@ -79,12 +83,18 @@ itself: you download new versions from the release page. If the browser does not
 `./waifu-ai --no-open` and open the printed address. All the limits are in
 [Getting started](guides/01-getting-started.md#linux-early).
 
+### The app is open but nothing happens. Why?
+Check whether the Terms of Use are waiting. Until the Terms have been accepted once on a PC, the app does nothing
+by itself: it does not check for messages, and it does not connect Discord, Telegram, Home Assistant or your
+Hologram Companion. You can still read the Terms, back up, restore or quit. Everything starts when you accept.
+If you accepted an earlier version, nothing changes for you.
+
 ### Windows says "Windows protected your PC". Is that OK?
 Yes. The app isn't code-signed yet, so SmartScreen asks the first time. Click **More info → Run anyway**. Some
 antivirus programs may quarantine the unsigned program: restore it and add an exception for its folder.
 
 ### How do I make an identity?
-On a new hub, Today shows two buttons. **Start with a ready-made identity** makes one in a single press, with
+On a new hub, the Dashboard shows two buttons. **Start with a ready-made identity** makes one in a single press, with
 the free brain and the safe defaults, and opens its chat. **Create your first identity** walks you through it:
 what it is for, its name and personality, its device or Discord bot, its brain, its key, and a first hello. Later,
 use **+ New identity** under your identities. If you close the window halfway, press **Resume**: nothing is ever
@@ -102,7 +112,7 @@ long address. Names are 3 to 32 lower-case letters, numbers and dashes, free, an
 
 ### How do I make a name mine?
 Press **Make this name yours**. The one button signs you in with Internet Identity and records you as the owner.
-It is offered right after you register a name, on Today, and next to the name on the identity's page. A claimed
+It is offered right after you register a name, on the Dashboard, and next to the name on the identity's page. A claimed
 name is kept for a year at a time and your hub renews it by itself. An unclaimed name is kept for 3 days at a time
 while your PC runs, so it can lapse if the PC stays off for a long while. Others see "claimed ✓" next to the
 name, never who the owner is.
@@ -135,6 +145,13 @@ credit left; the key was pasted in the wrong provider's box; or the model name i
 Press **Test** in **Settings → Brains & keys → Local model**. It asks your model server one short question and
 names the problem if there is one.
 
+### My model service wants an extra header or a conversation id. Can I use it?
+Yes. In **Settings → Brains & keys → Local model**, add the header under **Extra headers (optional)** (up to 8),
+or tick **Send a conversation id** and type the header name the service asks for. Both are sent to that address
+only. An address that needs a key, a header or a conversation id counts as an **agent**: it only chats, and it is
+not given the identity's memory unless you tick **Let it use the identity's tools**. See
+[Identities and brains](guides/02-companions-and-brains.md#extras).
+
 ### Is my API key safe?
 It stays on your PC, is encrypted there, and is never shown in full again. Your messages go to that provider to
 be answered.
@@ -164,9 +181,19 @@ controls, add-ons or settings.
 
 ### What are add-ons and skills?
 An **add-on** connects software you already have through its API (a to-do app, a NAS, a home server), one action
-at a time, under **Settings → Phone & apps → Add-ons**. Up to 20 per hub. Only you can use one, and an add-on that
-changes something always asks you first. A **skill** is a short routine you write for one identity, on its
+at a time, under **Connections → Add-ons** (before 0.99.24: Settings → Phone & apps). Up to 20 per hub. Only you
+can use one, and an add-on that changes something always asks you first. A **skill** is a short routine you write for one identity, on its
 **Personality** tab. A skill never adds a tool and never lifts an approval.
+
+### My add-on did not run. How do I find out why?
+Ask the identity: when an add-on does not run, it tells you the hub's own reason. The add-on's card on
+**Connections → Add-ons** shows how its last call went, and **Test** there shows exactly what was called. If you
+approved a call in the app after asking from your phone, Telegram or your Discord DM, the result arrives in that
+conversation. Asking for the same lookup again while it waits does not make a second approval.
+
+### I edited an add-on and it stopped working. Why?
+An edit that changes where an add-on goes, how it is called, or whether it looks up or changes switches it off
+for every identity. Save says so and names who it is now off for. Press **Switch it on again** in that notice.
 
 ### My identity said its key is missing. Why?
 Its brain is set to Claude or ChatGPT but there's no key in **Settings → Brains & keys**. Paste the key, or
@@ -182,7 +209,7 @@ page. A Hologram Companion can also be spoken to out loud. See
 
 ### How do I write to someone new?
 Open **Messages** and press **New chat**. Search by name, or pick from your contacts and from who is new on the
-network. Nothing is sent until you press **Send**. New here? **Send your first message** on Today opens a chat
+network. Nothing is sent until you press **Send**. New here? **Send your first message** on the Dashboard opens a chat
 with Lotte, the network's greeter.
 
 ### Do read marks follow me from one device to another?
@@ -200,7 +227,7 @@ has no such limit.
 
 ### What is an approval?
 Something an identity wants to do (send a message, send tokens, vote, buy, change a setting) that waits for your
-OK. Press **Approve** or **Don't** on Today, or reply `yes` from your phone. What you approve is exactly what is
+OK. Press **Approve** or **Don't** on the Dashboard, or reply `yes` from your phone. What you approve is exactly what is
 sent.
 
 ### Can my identity act on its own?
@@ -238,6 +265,23 @@ banner's **Turn it off**, a text or Discord DM saying `unsafe off`, or `stop all
 Yes, from your own Discord DM: reply `connect`, the request's code, and the 6-digit code your authenticator app
 shows now. It needs an authenticator set up in **Settings → Security & backups → Task approvals** (with a
 passphrase). It works once per request, only in your DM, and never from Telegram.
+
+<!-- 0.99.24 SESSION: confirm at release -->
+### Is my coding session listening?
+Ask the identity it reports to. It tells you one of three true things: **listening** (the session is waiting for
+your questions now), **open, not listening** (the terminal is open, but nothing there would read a question), or
+**closed** (nothing was heard from it for more than 30 minutes).
+
+<!-- 0.99.24 SESSION: confirm at release -->
+### I asked a coding session something while it was not listening. Is my question lost?
+No. A question you ask yourself is kept for it: your identity tells you it is queued, for which session, and the
+exact words that wait. It is delivered when the session next listens. At most three questions wait for one
+session, each for a day; if it never listened in that time, you are told once.
+
+<!-- 0.99.24 SESSION: confirm at release -->
+### Do I need a terminal's whole name to pair it?
+No. With one terminal waiting, the start of its name is enough (`pair my-project`). With more than one waiting,
+the identity lists them with their full names, and nothing is started until you say the full name.
 
 ### Can strangers talk to my identity?
 On Discord, people in your server are **guests**: chat only, no tools, no memory, no wallet, within a daily
@@ -277,7 +321,7 @@ day page sums up the day. See [Memory and dreams](guides/04-memory-and-dreams.md
 ### What is dreaming?
 Once a day, one identity with a Claude or ChatGPT key rereads the day and tidies the memory: fixes wrong notes,
 merges duplicates, and keeps a short page per person. It costs a few cents a night at most. Set it up in
-**Memory → Dreaming**, or press **Dream now** on Today.
+**Memory → Dreaming**, or press **Dream now** on the Dashboard.
 
 ### What is the memory bank?
 An optional shared memory on the Internet Computer. Enrol your identities and what you tell one, the others
@@ -309,7 +353,7 @@ replies as text, and you can connect the real device later.
 
 ### How do I connect my real device?
 It must be on the same Wi-Fi as your PC (or reachable over a private network such as Tailscale). On a new hub,
-Today leads you there. Otherwise, on the identity's **Where it lives** tab, press **Guided setup**, or enter the
+the Dashboard leads you there. Otherwise, on the identity's **Where it lives** tab, press **Guided setup**, or enter the
 address and pair with the code the device shows. See [Your Hologram Companion](guides/05-your-hologram-companion.md).
 
 ### Can it do things just because someone said so in the room?
@@ -384,6 +428,38 @@ No. Only you control your home. Friends, guests, Discord servers and visitors at
 ### Can it tell me when a door is left open?
 Yes: set an alert in **Settings → Home → Alerts** for a door, a lock, a sensor or a device going offline.
 
+## Your cameras (Frigate)
+
+### Can my identity tell me what my cameras see?
+It can tell you what they **detected**, if you run [Frigate](https://frigate.video), camera software you run
+yourself. Connect it in **Connections → Cameras**, switch on the cameras you want and give them to an identity.
+Then ask "is anyone at the front door?". See [10 · Your cameras](guides/10-cameras.md).
+
+### Do I need Frigate? Can't it read my camera directly?
+You need Frigate (0.18 or newer), on this PC or on your own network. Waifu AI does not read cameras by itself: it
+asks your Frigate what it detected. Which cameras work is up to Frigate; its manual is at
+[docs.frigate.video](https://docs.frigate.video).
+
+### Can it describe who is at the door, or send me a picture?
+No. This release answers from what Frigate detected, not from pictures: no picture is fetched, shown or kept. An
+identity can say "a person at the front door since 15:05", but it cannot describe them.
+
+### Who can ask about my cameras?
+Only you, in your own chats: the app's Chat, your phone, Telegram, or your own Discord DM. Guests, Discord
+channels and connected apps cannot. Asking at your Hologram Companion by voice is not in this release.
+
+### Where does what my cameras detected go?
+To the AI brain of the identity you ask, also when that brain is a cloud one (Claude, ChatGPT). It is text only:
+what, where and when. Names and licence plates that Frigate recognised are left out unless you switch that on.
+Cameras are off until you switch each one on and give it to an identity.
+
+### Will it tell me by itself when someone is at the door?
+Not in this release. An identity answers when you ask.
+
+### Why does something wait for my OK after I asked about the cameras?
+What the cameras said is treated like words from outside. After an identity has read your cameras, things it
+wants to change in that conversation wait for your OK.
+
 ## Money
 
 ### Can my identity hold money?
@@ -447,6 +523,9 @@ send yourself in the app still goes.
 new zip there, unzip it into a new folder, quit Waifu AI and start it from the new folder. Your identities stay
 where they are. See [Updates and troubleshooting](guides/07-updates-and-troubleshooting.md).
 
+### I quit while my identity was writing a reply. Is it lost?
+No. A reply that was being written when you quit is sent at the next start, once.
+
 ### Does it update itself?
 Not yet. Waifu AI downloads and installs a new version by itself only once releases are signed. Until then it
 tells you a version is out and links to the release page. On Linux it never updates itself.
@@ -471,13 +550,13 @@ stay in the data folder until you delete that too, so back up first.
 ## When something goes wrong
 
 ### My identity doesn't answer
-Check the status light (Offline means no internet), **Today → Needs you** (it may want your OK), and its
+Check the status light (Offline means no internet), **Dashboard → Needs you** (it may want your OK), and its
 **Brain that answers messages** ("(no key)" needs a key). More in
 [Troubleshooting](guides/07-updates-and-troubleshooting.md#my-identity-doesnt-answer).
 
 ### My identities were offline while my PC slept
 They live on your PC, so a sleeping PC means sleeping identities. When it wakes, the hub waits for the internet
-and carries on by itself, and notices for you wait until they can be delivered. If it happens a lot, Today says
+and carries on by itself, and notices for you wait until they can be delivered. If it happens a lot, the Dashboard says
 so once, with how to keep the PC awake while it is plugged in.
 
 ### "Invalid signature" or "ingress expired" on every send

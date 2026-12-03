@@ -1,6 +1,6 @@
 # 02 · Identities and brains
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 2 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 2 of 10 · <a href="../../README.md">Home</a></sub>
 
 Make as many identities as you like, and give each one the brain that suits it. 🧠
 
@@ -14,7 +14,7 @@ can message it.
 
 ### Make another one
 
-1. Press **+ New identity** under your identities in the left column (or **New identity** on Today).
+1. Press **+ New identity** under your identities in the left column (or **New identity** on the Dashboard).
 2. Follow the same window as in [Getting started](01-getting-started.md): what it is for, its name and
    personality, its device or Discord bot, its brain, its key, and a first hello. Every step after the name can
    be skipped and done later.
@@ -74,7 +74,7 @@ public, free, and first come, first served.
 **Make the name yours (claim it).** Press **Make this name yours**. The one button does all of it: it opens the
 Internet Identity sign-in if you are not signed in, and records you as the owner in the public registry. If it
 stops halfway, press it again: it carries on from where it stopped. You find the button right after you register
-a name, on **Today** under **Needs you**, and by the name at the top of the identity's page ("not claimed").
+a name, on the **Dashboard** under **Needs you**, and by the name at the top of the identity's page ("not claimed").
 
 A claimed name is kept for a year at a time, and your hub renews it by itself. An unclaimed name is kept for 3
 days at a time while this PC runs, so it can lapse when the PC stays off for a long while. Claiming doesn't copy
@@ -232,11 +232,25 @@ An **add-on** is one action of software you already use that has a web API: "add
 "what is free on my NAS". You describe it once, and the identities you switch it on for can use it when you ask.
 It is not a plug-in: no code from anyone runs on your hub.
 
-1. Open **Settings → Phone & apps → Add-ons** and press **Add an add-on**.
+1. Open **Connections → Add-ons** and press **Add an add-on**. (Add-ons were under Settings → Phone & apps before
+   0.99.24; old links open the new place.)
 2. Give it a name, say in one sentence what it does, and say whether it **looks things up** or **changes
    something**. If you are not sure, leave it as a change.
-3. Type the address it calls and, if the service needs one, paste its key.
-4. Press **Save**, switch it on for one or more identities, and press **Test**.
+3. Under **Where is it?** choose one:
+   - **The internet**: a service with a public address. Type the address. It is called over https only.
+   - **My network**: a device or server on your own network. Type its address, with its port if it has one. Only
+     that exact host is called.
+   - **This PC**: a program running on this computer. Type its **port** once (for example `5000`). The form puts
+     the address together and shows it in a line that starts "It will call".
+
+   **My network** and **This PC** ask for your passphrase when you save (or show a Yes window on this PC, if the
+   hub has no passphrase).
+4. If the service needs a key, paste it.
+5. Press **Save**, switch it on for one or more identities, and press **Test**.
+
+**Test shows what was called**: the method and the whole address, with your sample values. Your key is never
+shown, only where it was sent. Then comes the answer code and the start of the service's answer. If the answer is
+a front page or plain text instead of data, a line under it says so and what to check.
 
 You stay in charge:
 
@@ -244,6 +258,20 @@ You stay in charge:
 - An add-on that changes something always asks you first, and shows every value in full.
 - The identity can only fill in the values you listed. It can't change the address.
 - **Turn off all add-ons** stops every add-on at once (and skills too).
+
+When a call waits or does not run:
+
+- **Your identity tells you why.** When an add-on does not run (the address is blocked, the service did not
+  answer, a limit is reached), the identity passes on the hub's own reason. The add-on's card on **Connections →
+  Add-ons** shows how its last call went, and so does the Dashboard when it went wrong.
+- **After you approve, the result arrives where you asked.** If you asked from your phone, Telegram or your
+  Discord DM and approved in the app, the hub writes one line in that conversation: the answer, that it ran, or
+  why it did not.
+- **Asking again does not make a second approval.** If the same lookup is already waiting for your OK, your
+  identity says so, and there is still one approval to answer.
+- **An edit can switch an add-on off.** If you change where an add-on goes, how it is called, or whether it looks
+  up or changes, it is switched off for every identity. Save says so and names who it is now off for, with one
+  button to switch the same identities on again.
 
 A hub holds up to 20 add-ons. Step by step:
 [Add-ons: connect your own software](../guide/13-add-ons-connect-your-own-software.md).
@@ -256,12 +284,25 @@ A hub holds up to 20 add-ons. Step by step:
 - **Local model:** **Settings → Brains & keys → Local model** connects a model server you run (such as Ollama or
   LM Studio): give its address and model name, then press **Test**. Test asks the server one short question and
   names the problem if there is one: nothing answers at that address, the model is not there, the server wants an
-  access token, or it is too slow. Then pick **Local model** as an identity's brain.
+  access token, it may want an extra header or a conversation id, or it is too slow. Then pick **Local model** as
+  an identity's brain.
+- **Extra headers:** some model services want one more thing with every request, such as a second key or an
+  account name. Under **Extra headers (optional)**, type the header's name and its value and press **Add header**
+  (up to 8). They are sent to the Local model address and to no other. A value is kept on this PC with your API
+  keys and cannot be read back in the app, only replaced or removed.
+- **Send a conversation id:** some services refuse a request that has no id for the conversation. Tick **Send a
+  conversation id** and type the header name the service asks for. The hub then makes a random id for each
+  conversation and sends it under that name, to that address only. It is not made from your name or the
+  identity's, and it is never written down.
+- **What this changes:** an address that needs a key, an extra header or a conversation id counts as an
+  **agent**, even when it is only a model. An agent only chats, and it is not given the identity's memory, unless
+  you tick **Let it use the identity's tools**. Then it can look the notes up itself, and what it looks up is
+  sent to that address.
 - **An agent on your own machine as the brain:** an agent that speaks the OpenAI chat format can go in the same
   **Local model** box, with its address, its model name and its access token if it asks for one. Under **What
   answers at this address**, choose **An agent with its own tools or memory**. It then only chats: it is not
   shown your memory notes, and its answers are kept as its own words, not yours. You can tick **Let it use the
-  identity's tools**; what it asks to change then waits for your OK.
+  identity's tools**; what it asks to change then waits for your OK. An agent is not given your cameras.
 - **Meaning search:** with an OpenAI key, memory search ranks by meaning, not just matching words.
 - **On Discord:** send `/model haiku` (or `opus`, `sonnet`, `gpt`, `local`, `onchain`) to switch the brain there
   for two hours; `/model auto` goes back.

@@ -1,6 +1,6 @@
 # 06 · Money and safety
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 6 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 6 of 10 · <a href="../../README.md">Home</a></sub>
 
 Keys, passphrase, backups, and the wallet. The serious bit, kept short. 🛡️
 
@@ -14,7 +14,7 @@ who copies the data folder to another PC, or opens it from another Windows accou
 programs running as *you* can still ask Windows for that key. A passphrase stops that.
 
 **On Linux (early)**, Waifu AI uses your desktop's keyring instead. With a keyring, your keys are encrypted on
-disk. Without one they are stored in plain text until you set a passphrase, and Today says so. Keys kept by the
+disk. Without one they are stored in plain text until you set a passphrase, and the Dashboard says so. Keys kept by the
 desktop keyring are lost if that keyring is deleted or reset, so make a backup with a passphrase.
 
 ## Set a passphrase
@@ -77,11 +77,12 @@ that failed its check is never counted and never deleted: it stays for you to lo
 Run Waifu AI on **one PC only**: two hubs with the same identity would both answer the same messages.
 
 Three things never travel in a backup: authenticator keys, keys of connected AI apps and devices, and browser
-sign-ins. Set them up again. Add-ons come back switched off for every identity: switch on the ones you want.
+sign-ins. Set them up again. Add-ons come back switched off for every identity: switch on the ones you want. Cameras come back switched off
+and given to nobody, and the Frigate login does not travel: connect again and check its certificate.
 Which messages you have read does travel, so the same messages are read after a restore.
 
 **Health:** **Settings → Security & backups → Health** shows how your files are kept, your backups, and anything that
-needs fixing. Today shows the lines that need you.
+needs fixing. The Dashboard shows the lines that need you.
 
 ## The wallet 🪙
 

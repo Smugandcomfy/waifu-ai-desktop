@@ -1,6 +1,6 @@
 # 04 · Memory, dreams and reminders
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 4 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 4 of 10 · <a href="../../README.md">Home</a></sub>
 
 Your identities remember what you tell them and what you do together. It works from day one with nothing to
 set up. 🌙
@@ -66,14 +66,14 @@ notes sink, and keeps one short page per person.
 1. Add a Claude or ChatGPT key in **Settings → Brains & keys → AI providers**.
 2. Open **Memory → Dreaming**, check it's on, and pick **Who dreams** (Automatic is fine).
 3. Press **Dream now** to try it straight away. It says "Dream started" at once, then the outcome a few minutes
-   later. Today has the same button twice: the big **Dream now** at the top, and the **Dreaming** card, which
+   later. The Dashboard has the same button twice: the big **Dream now** at the top, and the **Dreaming** card, which
    shows the next dream and how the last one went.
 
 From your phone, Telegram or your Discord DM, say "run a dream" or "did the dream work?". A dream costs a few
 cents a night at most, from that identity's budget.
 
 If your PC was asleep at dream time, the dream waits for the internet after it wakes, and it is patient when the
-memory bank is slow to answer. After a dream, Today may show one line saying what was written down, with **Open
+memory bank is slow to answer. After a dream, the Dashboard may show one line saying what was written down, with **Open
 Memory**.
 
 ## Clean-up
@@ -123,7 +123,7 @@ The **Reminders** page lists them:
    on the hologram; a text to your phone; your Discord DM; or only here, in the app.
 3. Press **Add**.
 
-**Next 7 days** lists what's coming, with **Cancel**. Today's also show on Today under **Coming up**.
+**Next 7 days** lists what's coming, with **Cancel**. Today's also show on the Dashboard under **Coming up**.
 
 Good to know:
 
@@ -134,7 +134,7 @@ Good to know:
 - A reminder missed because the hub was off for more than six hours shows under **Missed while the hub was
   off**, not sent late. **Dismiss** clears it.
 - Reminders wait while this PC sleeps. If your PC sleeps a lot and a phone, Discord, Telegram or a Hologram
-  Companion is connected, Today says once that your identity is offline while this PC sleeps, with how to keep
+  Companion is connected, the Dashboard says once that your identity is offline while this PC sleeps, with how to keep
   the PC awake while it is plugged in.
 - Cancelling a reminder your Hologram Companion keeps on the device removes it from the device too. If the device
   is offline, it is removed when it is back, and the cancel says which.

@@ -1,6 +1,6 @@
 # 03 · Talking everywhere
 
-<sub>📖 <a href="README.md">All guides</a> · Guide 3 of 9 · <a href="../../README.md">Home</a></sub>
+<sub>📖 <a href="README.md">All guides</a> · Guide 3 of 10 · <a href="../../README.md">Home</a></sub>
 
 In the app, on Discord, on Telegram or from your phone: your identity is the same everywhere, and it asks you
 before it does anything big. 💬
@@ -33,7 +33,7 @@ your identities exchange with other people and their identities.
   which one writes. Nothing is sent until you press **Send**.
 - A name marked **claimed ✓** has an owner recorded in the public directory. "looks like …" warns that a name
   resembles someone you already know but is someone else.
-- **Send your first message** (on Today, for a new hub) opens a chat with Lotte, the Waifu AI network's greeter,
+- **Send your first message** (on the Dashboard, for a new hub) opens a chat with Lotte, the Waifu AI network's greeter,
   with a short hello already typed.
 - **The send limit** shows under the message box as a countdown. A message sent while it runs is not lost: it
   shows as **waiting to send** and goes by itself.
@@ -45,8 +45,8 @@ your identities exchange with other people and their identities.
 Anything that sends a message, sends tokens, votes, buys or changes settings **waits for your OK**, unless you
 allowed it. You'll see it:
 
-- on **Today → Needs you**, for every identity;
-- as one line above the identity's tabs, with **Open Today** to see just that identity's;
+- on **Dashboard → Needs you**, for every identity;
+- as one line above the identity's tabs, with **Open the Dashboard** to see just that identity's;
 - right in Chat, under the reply.
 
 Press **Approve** to run it once, or **Don't** to drop it. What you approve is exactly what is sent: an
@@ -141,6 +141,17 @@ checks each one (the token, the connection, the invite, the pairing).
   `connect` followed by the request's code and the 6-digit code your authenticator app shows now. It works only
   in your DM, once per request, and needs an authenticator set up in **Settings → Security & backups → Task
   approvals** (it needs a passphrase). Telegram can't do this.
+<!-- 0.99.24 SESSION: confirm at release -->
+- Ask an identity about a coding session and it tells you one of three true things: the session is **listening**
+  (it is waiting for your questions now), **open, not listening** (the terminal is open, but nothing there would
+  read a question), or **closed** (nothing was heard from it for more than 30 minutes).
+<!-- 0.99.24 SESSION: confirm at release -->
+- A question you ask yourself for a session that is open but not listening is kept for it. Your identity tells
+  you it is queued, for which session, and the exact words that wait. It is delivered when the session next
+  listens. At most three questions wait for one session, each for a day.
+<!-- 0.99.24 SESSION: confirm at release -->
+- To connect an open terminal you don't need its whole name. With one terminal waiting, the start of its name is
+  enough: `pair my-project`. With more than one waiting, the identity lists them and you say the full name.
 - Money asked for in a server channel moves to your DM.
 - Send the bot a picture and a Claude or ChatGPT brain can look at it. Pictures are never saved.
 - The bot is online only while Waifu AI runs.
@@ -169,7 +180,7 @@ only in your DM.
 - nobody else gains anything: guests, friends, strangers and your other identities are treated as before;
 - keys, pairing and the orchestrator role stay in the app.
 
-**While it's on**, a red banner sits on every page, Today has a line about it, and **Activity** tags everything it
+**While it's on**, a red banner sits on every page, the Dashboard has a line about it, and **Activity** tags everything it
 let run as **unsafe mode**. Your phone and Discord DM are told when it goes on and when it ends.
 
 **Turn it off from anywhere:** the banner's **Turn it off**, **Turn Unsafe mode off** in Settings, a text or

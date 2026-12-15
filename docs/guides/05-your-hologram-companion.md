@@ -82,7 +82,7 @@ own card. Your wallet, keys and approvals are never used, and nothing is bought 
 **Strangers on Discord.** A Public companion can also let strangers on its Discord bot talk to the device's own
 character. It is off until you choose it, and it asks for your passphrase.
 
-More in [Your Hologram Companion](../guide/17-your-hologram-companion.md#my-place-or-public-companion) in the
+More in [Your Hologram Companion](../guide/18-your-hologram-companion.md#my-place-or-public-companion) in the
 reference guide.
 
 ## Its own features (a paired real device)

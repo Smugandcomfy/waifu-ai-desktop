@@ -55,7 +55,7 @@ anything private. [Sneed Premium](glossary.md#sneed-premium) raises the limit to
   Hologram Companion in another place, sent to the identity that runs your hub (its [orchestrator](glossary.md#orchestrator)). Answer `yes 1234`; a
   My place code also needs your authenticator code (`yes 1234 123456`), or press **Approve** on the request in the app
   (the code is still sent here). The code comes back here, works once and
-  lasts 10 minutes; you are told here when it is used. See [Your Hologram Companion](17-your-hologram-companion.md).
+  lasts 10 minutes; you are told here when it is used. See [Your Hologram Companion](18-your-hologram-companion.md).
 - `revoke the bridge for <name>` / `revoke all bridges`: stops a bridge at once, no code needed.
 - `help`: the list.
 

@@ -4,7 +4,7 @@
 
 _An identity's address can hold tokens, show its history, give and stop allowances, shop, and vote with a neuron you share with it._
 
-_This topic is about Advanced mode (☰ menu → Simple | Advanced)._
+_This topic is about All details (☰ menu → Essentials | All details)._
 
 An identity's [principal](glossary.md#principal) is also a wallet address on the [Internet Computer](glossary.md#internet-computer). Everything here is
 optional, and it is on the identity's **More** tab. It moves real money: take care.

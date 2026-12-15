@@ -23,7 +23,7 @@ You can ask in Chat, from your phone, on Discord, or out loud to a Hologram Comp
 
 **Next 7 days** lists what is coming, with **Cancel**. Later reminders show 10 at a time with **Show more**, and
 missed ones 5 with **Show all**. What you are typing in **Add a reminder** stays when the list changes. Today's
-are also on Today under **Coming up**. Cancelling a reminder the Hologram Companion keeps itself removes it from the Hologram Companion too;
+are also on the Dashboard under **Coming up**. Cancelling a reminder the Hologram Companion keeps itself removes it from the Hologram Companion too;
 if the Hologram Companion is offline, it is removed there when it is back, and the cancel says which.
 
 ## Where a reminder reaches you
@@ -41,4 +41,4 @@ if the Hologram Companion is offline, it is removed there when it is back, and t
 - A reminder the hub missed because it was off for more than six hours shows under **Missed while the hub was
   off**, not sent late. **Dismiss** clears it.
 - Places ("when I get to the office") are not possible yet.
-- A real Hologram Companion also has its own alarms: see [Your Hologram Companion](17-your-hologram-companion.md).
+- A real Hologram Companion also has its own alarms: see [Your Hologram Companion](18-your-hologram-companion.md).

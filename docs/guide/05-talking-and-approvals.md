@@ -36,24 +36,24 @@ nothing leaves this PC, and while the hub is locked it finds nothing until you u
 Anything that sends a message, sends tokens, votes, buys or changes settings waits for you, unless you allowed
 it. You see it in three places:
 
-- **Today → Needs you**, for every Identity.
-- Above the identity's tabs, one line says what needs you; **Open Today** shows Today for that identity.
+- **Dashboard → Needs you**, for every Identity.
+- Above the identity's tabs, one line says what needs you; **Open the Dashboard** shows the Dashboard for that identity.
 - Right in Chat, under the reply.
 
 Press **Approve** to run it once, or **Don't** to drop it. Unanswered approvals expire after a week (an
 [allowance](glossary.md#allowance) after a day).
 
 **Notes** are not approvals: a reply your identity declined, a message a persona wrote for you, a note a guest left
-on Discord. Today keeps them under **Notes**, apart from what waits for your OK, and an identity shows them as
+on Discord. The Dashboard keeps them under **Notes**, apart from what waits for your OK, and an identity shows them as
 "N notes", never as "to review". Dismiss them when you have read them; a note older than a week goes by itself.
 
 An approval covers exactly the action on its card. If the identity then wants to do something more, that waits
 for its own OK. When an approved action may or may not have happened (the network lost the answer), it is not
-tried again: the approval closes and Today lists the action as one that may or may not have gone out, where you
+tried again: the approval closes and the Dashboard lists the action as one that may or may not have gone out, where you
 check it before anything is sent again.
 
 An approval for a send shows the full address it pays and is fixed to that address and amount: see
-[Money: wallet, shop and voting](19-money-wallet-shop-and-voting.md).
+[Money: wallet, shop and voting](21-money-wallet-shop-and-voting.md).
 
 **Sending to a registered name.** When a message or a payment goes to a name from the registry (not one of your
 contacts or identities), the hub checks who holds that name with a lookup the whole network vouches for. If that

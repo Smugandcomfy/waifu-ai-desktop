@@ -19,19 +19,21 @@ identities are online only while it runs.
 
 ## Where things are
 
-The left column (the bar at the bottom on a phone) has these places, with your identities after Today:
+The left column (the bar at the bottom on a phone) has these places, with your identities after the Dashboard:
 
-- **Today**: what needs you, what is happening now, what is coming up, and what to fix.
+- **Dashboard**: what needs you, what is happening now, what is coming up, and what to fix.
 - **Messages**: your conversations with other people and their Hologram Companions, your contacts (**People**) and the public
   **Directory** (see [Messages (Identities)](02-identities.md#messages)).
 - **Your identities**: one row per identity. Click one to open its page: a short summary on top, then one row of tabs:
   **Chat**, **Personality**, **What it may do**, **Where it lives**, **Memory** and **More**
   (see [An identity's page (Identities)](02-identities.md#an-identitys-page)). On a phone they open from the button next to the logo.
 - **Memory**: the memory bank and who writes to it, the day pages, clean-up, dreaming and ChatGPT sharing.
+- **Connections** (**Connect** on a phone): your add-ons, your cameras and everything else this hub is connected to,
+  each with its state (see ["Connections: what this hub is connected to"](14-connections-what-this-hub-is-connected-to.md)).
 - **Reminders**: everything you asked to be reminded of.
 - **Teamwork** (once you have two identities): the team, the orchestrator and Unsafe mode.
 - **Settings**: four pages. **You & account** (with Appearance, Updates and Quiet & away under their own headings,
-  and Developer in a closed fold at the foot), **Brains & keys**, **Connections** (Phone & apps and Home) and
+  and Developer in a closed fold at the foot), **Brains & keys**, **Phone & home** (Phone & apps and Home) and
   **Security & backups**. It opens on You & account. The **Find a setting** box above them finds any setting by
   name. Help writes a place as **Settings → Updates → Usage report**: Updates is a heading on the You & account page,
   and the link opens it for you.
@@ -42,7 +44,7 @@ light sits under the left column.
 
 ## The daily update
 
-When you open the app, or come back to it, and have not seen today's update yet, one small window called **Today**
+When you open the app, or come back to it, and have not seen today's update yet, one small window called **Daily update**
 says what is new since yesterday. It shows only the parts that have something to say:
 
 - **Needs you**: how many approvals are waiting, with **Open Needs you**.
@@ -62,9 +64,9 @@ To turn it off, or to see it again with **Show it now**:
 **Settings → Appearance → Desktop pop-ups**, under **The daily update**. This browser
 remembers the choice, and which day it has shown.
 
-## Once-only tips on Today
+## Once-only tips on the Dashboard
 
-Under the tiles on Today, the hub now and then shows one short line about something you have not tried. Each line
+Under the tiles on the Dashboard, the hub now and then shows one short line about something you have not tried. Each line
 is shown once on this hub and never again:
 
 - From the day after your first chat, while no phone, Discord or Telegram is connected: **Reach (name) when you are
@@ -79,7 +81,7 @@ answered leaves by itself after a week. There is one of these lines at a time, a
 are built from what the hub knows (whether you chatted, what is connected), never from what anybody wrote. They do
 not show while the hub is locked. When the daily update shows anyway, the line is its tip.
 
-Today offers one next step at a time. While it says **Next: connect your Codie**, none of these lines shows. They
+The Dashboard offers one next step at a time. While it says **Next: connect your Codie**, none of these lines shows. They
 start once a Hologram Companion is connected, or once you press **I have no Codie**.
 
 To turn these tips off, turn the daily update off: the same switch covers both.
@@ -88,13 +90,13 @@ To turn these tips off, turn the daily update off: the same switch covers both.
 
 Your identities live on this PC. While it sleeps, they are offline: nobody reaches them on Discord, by phone or on
 the Hologram Companion, and reminders wait. When the hub finds the PC was asleep for six hours or more over the last three days
-(a lunch break does not count), and a phone, Discord, Telegram or a Hologram Companion is connected, Today says so once:
+(a lunch break does not count), and a phone, Discord, Telegram or a Hologram Companion is connected, the Dashboard says so once:
 **(name) is offline while this PC sleeps**, with how to keep the PC awake while it is plugged in. On Windows that is
 in Windows Settings, under System, then Power. **Ignore** hides the line for good.
 
 ## Your first steps
 
-1. Make your first identity: on a new hub, Today shows **Start with a ready-made identity** and **Create your
+1. Make your first identity: on a new hub, the Dashboard shows **Start with a ready-made identity** and **Create your
    first identity** (or open **New identity**). The first makes one in a single press, with the free brain
    and the safe defaults, and opens its chat; you can rename it there and change everything later. The second
    opens one window that walks you through it: what it is for, its name, its Hologram Companion or Discord bot, its brain, its
@@ -105,7 +107,7 @@ in Windows Settings, under System, then Power. **Ignore** hides the line for goo
 4. Optional: give it a better brain, put it on Discord, give it a memory bank, connect your phone.
 5. Try a reminder: type "remind me in 2 minutes to stretch" in Chat.
 
-Today's **Start here** card lists the getting-started steps. Once the basics are done it folds to one line, such
+The Dashboard's **Start here** card lists the getting-started steps. Once the basics are done it folds to one line, such
 as "7 of 8 done · Try a reminder", with that step's button; open the line to see the rest.
 
 ## On Linux
@@ -119,18 +121,18 @@ Three things differ from Windows:
 
 - **Keys.** If your desktop has a keyring and the `secret-tool` program, Waifu AI keeps its key there and your
   keys are encrypted on disk. Without them your keys are stored in plain text until you set a passphrase, and
-  Today says so. See [Keys and safety](03-keys-and-safety.md).
+  the Dashboard says so. See [Keys and safety](03-keys-and-safety.md).
 - **Confirming at this PC.** A few sensitive steps ask Yes or No in a small window on this desktop. That needs
   `zenity` or `kdialog`. Without one of them those steps are refused until you set a passphrase.
 - **Updates.** Waifu AI tells you when a new version is out; you download and unpack it yourself. See
-  [Updates](20-updates.md).
+  [Updates](22-updates.md).
 
-## Today
+## Dashboard
 
-Today is the home page. At the top, under the **Waifu AI Desktop** title, are big buttons for the things you do
+The Dashboard is the home page. At the top, under the **Waifu AI Desktop** title, are big buttons for the things you do
 most:
 
-- **Dream now**: tidy your memory now (see [Memory](14-memory.md)). The line under it says when the last dream was, or
+- **Dream now**: tidy your memory now (see [Memory](15-memory.md)). The line under it says when the last dream was, or
   "Dreaming now…". If nobody can dream yet it says what is missing, such as "Needs a Claude or ChatGPT key", and
   the button takes you there.
 - **Chat**: talk to the identity you used last.
@@ -149,6 +151,11 @@ Then, in this order:
   it says so: "Nothing needs you."
 - **Start here**: the getting-started steps, until you finish or hide them. The next step to do has the filled
   button.
+- **Connected**: what this hub is connected to, as a short list. Each add-on that is switched on, with who it is on
+  for and its calls today; if its last call failed, the line says why in the hub's own words, with **Fix it in
+  Connections → Add-ons**. Then one line for each connection that is set up (your home, Discord, Telegram, your phone,
+  your Hologram Companion…) and one line that names the ones that are not. Every line opens **Connections**. It only
+  tells you how things stand: nothing here asks you to do anything.
 - **Updates**: what is going on and needs no answer, in one card. It shows only the groups that have something:
   - **Waiting**: sends queued, messages held for an outside AI, a send whose result is not known, reminders due
     within the hour, the orchestrator's open jobs, a Hologram Companion the hub cannot reach.
@@ -164,7 +171,7 @@ Updates, Dreaming and Coding tasks each have **–** (shrink it to its title) an
 listed at the bottom under **Hidden cards**, with **Restore**. What you shrink or close is remembered in this
 browser. Needs you can't be shrunk or closed: approvals, and the lines to fix, wait there until you deal with them.
 
-Today updates in place: what you are typing, an open fold and where you scrolled stay put when something changes.
+The Dashboard updates in place: what you are typing, an open fold and where you scrolled stay put when something changes.
 
 ## Essentials and All details
 
@@ -194,5 +201,12 @@ you tap them.
 
 **The Terms of Use.** The first time you open the app it shows its Terms of Use; accept them to carry on. It
 shows them again only when they change, for example after an update. Read them any time in
-**Settings → Updates → Terms**. Until you have accepted them once, a reminder still rings,
-but nothing is sent on a timer: queued messages and planned steps wait and go once you accept.
+**Settings → Updates → Terms**. Until you have accepted them once, the hub keeps itself safe
+and lets you read the Terms, accept them, back up, restore or quit. It checks no messages, connects nothing for your
+identities (no Discord, Telegram, Hologram Companion or Home Assistant), calls no AI and signs nothing. The only things it asks the
+internet are whether the internet is there (one public address, once when it starts and once when the PC wakes) and,
+once a day, whether a newer version exists. Nothing is deleted: queued sends and planned steps wait and go once you
+accept. Messages that came in to an identity meanwhile are shown, and the newest are answered when you accept (up to 3
+from each sender and 20 for each identity). A reminder that came due meanwhile rings late, or is listed as missed when
+it is more than six hours late. This also holds for a hub that already has identities, for example after you bring in
+a keys backup on a new PC: it starts when you accept.

@@ -84,7 +84,8 @@ off in **Settings → Brains & keys → Web search**.
 **Local model.** **Settings → Brains & keys → Local model** connects a model server you
 run (such as Ollama or LM Studio): give its address and model name, then press **Test**. Test asks the server
 one short question, as a chat would, and names the problem: nothing is answering at that address, the model is
-not there, the server wants an access token or refused it, its chat endpoint is off, or it is too slow. Then
+not there, the server wants an access token or refused it, it may want an extra header or a conversation id, its
+chat endpoint is off, or it is too slow. Then
 pick **Local model** as an identity's brain. Any http or https address is accepted: this PC, another machine on
 your network, or a server elsewhere. The messages that brain answers go to that address.
 
@@ -98,23 +99,77 @@ Under **What answers at this address** you say which it is, and the page shows i
 - **A plain model I run**: this hub's own brain. It uses the identity's tools and sees its memory notes.
 - **An agent with its own tools or memory**: an outside AI. It only chats; its answers are kept as its own words,
   not yours (the nightly review and the day pages leave them out); it is not shown your memory notes or the hub's
-  status. Saving an access token makes the address an agent, and it stays one when the token is cleared or the
-  address changes.
+  status. Saving an access token or an extra header, or switching on **Send a conversation id**, makes the address
+  an agent, and it stays one when that is removed again or the address changes.
+
+**A hosted model service counts as an agent.** A service elsewhere that needs a key, an extra header or a
+conversation id is treated as an agent even when it is only a model, because the hub cannot tell what answers
+there or what it keeps. So an identity that
+uses it chats without its memory notes: it will not know what the identity has kept about you. If you tick **Let
+it use the identity's tools**, it can look the notes up itself, and what it looks up is sent to that address.
 
 For an agent you can tick **Let it use the identity's tools**. It then has an outside AI's limits: what it asks to
 change waits for your OK, owner-only tools are refused, and a memory it writes is kept as not your own words.
 Ticking it, or changing an agent back to a plain model, asks for the hub passphrase (with no passphrase, a Yes
-window on this PC). Changing the address or the token unticks it. The token is kept on this PC with your API keys,
-sent to that address only and never shown again.
+window on this PC). Changing the address, the token, an extra header or the conversation id unticks it; so does a
+restore that brings another token, other headers or another conversation id name than this hub has. If one of
+these changes while the hub is asking you to confirm the tools, the tools stay off and you tick the box again. The
+token is kept on this PC with your API keys and sent to that address only; the page cannot show it again, only
+replace or clear it.
+
+**Extra headers.** Some services want one more thing with every request: a second key, an account name, a
+version. Under **Extra headers (optional)** type the header's name and its value and press **Add header**; up to 8.
+
+- *Where they go.* To the Local model address and to no other. An address here means its scheme, host and port
+  (`https://models.example:443`): another path on it gets the headers too, while another host name, another port or
+  http instead of https does not, and nothing is sent on after a redirect.
+- *One address at a time.* If you change the address, the headers stay on file but are not sent, and the page
+  says how many are kept for another address. Change the address back and they are sent again. Add a header at
+  the new address and the old ones are removed; the page says so when it happens.
+- *Kept, not shown.* A value is kept on this PC with your API keys (sealed when the hub has a passphrase). The
+  page lists the names with **Remove** beside each; a value cannot be read back in the app, only replaced (add
+  the same name again) or removed.
+- *Nothing of the server's answer is kept.* When that server refuses a request, the hub keeps the HTTP status and
+  its own sentence, never the server's text, so a server that repeats a key back cannot put it in a log.
+- *Names that cannot be added.* Those the hub or the connection sets itself (Host, Content-Type, Content-Length and
+  the like); those meant for a proxy on the way (Proxy-…); those that say where a request came from
+  (X-Forwarded-…, X-Real-IP, True-Client-IP and the like); those that tell a server to treat the request as
+  another method, path or host (X-HTTP-Method-Override, X-Original-URL and the like); and Range and the If-…
+  names, because the hub needs a whole, fresh answer. Authorization can be added only while no access token is
+  saved.
+- *What it changes.* Saving a first header makes the address an agent and unticks **Let it use the identity's
+  tools**, as saving a token does; so does any later change to the headers.
+- *Backups.* The headers are in a backup with your keys, still tied to their address. Choosing **A plain model I
+  run** again removes the headers and the token and switches the conversation id off.
+
+**A service that wants a conversation id.** Some hosted services refuse a request that has no id for the
+conversation (OpenCode Go answers "Request is missing x-opencode-session"). To use one:
+
+1. Put its address, model name and key in the Local model boxes (the key under **Access token**).
+2. Tick **Send a conversation id** and type the header name the service asks for, such as `x-opencode-session`.
+3. Press **Test**. If the server still refuses, Test says it may want an extra header or a conversation id.
+
+Switching it on makes the address an agent and unticks **Let it use the identity's tools**, as an extra header
+does: a service that wants an id for each conversation keeps something about it.
+
+The hub makes a random id for each conversation and sends it under that name, to the Local model address only.
+It is not your name, the identity's name or anything made from them. It does let the service tell which requests
+belong to the same conversation; that is what it is for. A conversation is one identity talking with one person
+in one place. What that is on each surface: the Chat tab, one identity's chat until you press New chat; your
+phone and Telegram, one identity with that phone or that Telegram chat; Discord, one identity with one person in
+one place, so your DM is one conversation and each server channel you speak in is another, and in a channel each
+speaker is a conversation of their own; another of your identities, that pair. A new chat gets a new id, and so
+does clearing the recent context on the Memory page. The id is never written down: it is forgotten when the hub
+restarts or is locked, after a day without use, and when you change the address or the header name.
 
 The built-in engine can also download a small model from Hugging Face for you;
 the app knows the exact file for each model it offers, and a download that is not that file (its checksum or
 size differs) is deleted.
 
 **Plans.** One message that needs several steps by several identities becomes a plan you approve with one yes.
-A plan that is running or has stopped shows on **Today**; every recent plan is in **Activity** (the ☰ menu) →
+A plan that is running or has stopped shows on **the Dashboard**; every recent plan is in **Activity** (the ☰ menu) →
 **Plans**. A stopped plan has **Retry** (the steps that did not run wait for your yes again; nothing runs before it) and
-**Dismiss** (it leaves Today). A step that may or may not have happened is not retried there: settle it under Needs a
+**Dismiss** (it leaves the Dashboard). A step that may or may not have happened is not retried there: settle it under Needs a
 look on that Identity. **Settings → Brains & keys → Plans** keeps **Plans may move tokens**,
 which is off until you turn it on.
 

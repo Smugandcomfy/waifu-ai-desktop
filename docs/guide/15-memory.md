@@ -72,7 +72,7 @@ small old notes sink, and keeps one short page per person plus a dashboard every
 2. Open **Memory → Dreaming**.
 3. Check it is on and pick **Who dreams** (Automatic is fine).
 4. Press **Dream now** to try it at once. It says "Dream started" straight away, then the outcome when the dream
-   ends, a few minutes later. Today has the same button twice: the big **Dream now** button at the top, and the
+   ends, a few minutes later. The Dashboard has the same button twice: the big **Dream now** button at the top, and the
    **Dreaming** card, which also shows the last result.
 
 From your phone, Telegram or your Discord DM you can also say "run a dream": you get one line when it is done.
@@ -123,7 +123,7 @@ on this PC only.
 
 - Your notes on this PC, and the bank, are yours: only you and your enrolled identities read them. The one
   exception is one you set up yourself: memories you approve one by one for ChatGPT
-  (see [ChatGPT, roaming and drafts](15-chatgpt-roaming-and-drafts.md)).
+  (see [ChatGPT, roaming and drafts](16-chatgpt-roaming-and-drafts.md)).
 - Talk between you and your identities is kept owner-only; guests and friends never get your memories.
 - Codes, keys, tokens and addresses are taken out of every memory before it is written.
 - Guests on Discord are quoted as guests, never taken as your own words.
@@ -137,7 +137,7 @@ the conversations and memories stay.
 **Try your first memory.** Above the identity's tabs, open **Status and set-up**: **Try your first memory** saves one fact and checks, step by
 step, that it was heard, saved and recalled by another identity.
 
-**Limits.** Notes on this PC keep 50 per identity; when full, the oldest copies go first. A bank has its own
+**Limits.** Notes on this PC keep 200 per identity; when full, the oldest copies go first. A bank has its own
 limit and says when it is full.
 
 **Leave the bank.** **Identity → More** → **Danger zone** → **Leave the memory bank**. What it wrote

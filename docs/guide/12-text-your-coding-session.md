@@ -4,7 +4,7 @@
 
 _Let an AI coding session in a terminal report to an identity, and ask it how it's going from your phone._
 
-_This topic is about Advanced mode (☰ menu → Simple | Advanced)._
+_This topic is about All details (☰ menu → Essentials | All details)._
 
 A [coding session](glossary.md#coding-session) (an AI coding tool in a terminal on this PC) can report to one of your identities.
 Then you can text "how's the terminal session doing?" from your phone and hear back.
@@ -40,6 +40,13 @@ folder are shown, never what it is doing, and it gets nothing until you pair it:
   waiting to be paired apart from the sessions already connected (with when each was last heard from).
 - Say `pair <name>` (for example `pair my-project-ab12cd`) in that same conversation. The identity answers with the
   request and its code. Then reply `yes` within 10 minutes and the terminal is connected. `no` leaves it unpaired.
+- You don't need to know the whole name. With one terminal waiting, the start of its name is enough: `pair my-project`
+  finds `my-project-ab12cd` (the letters after the last dash are added by the tool), and so does `pair the newest`.
+  The identity names the terminal in full, with the folder it says it is in, before you say `yes`.
+- With more than one terminal waiting, the start of a name or "the newest" starts nothing. The identity lists the
+  terminals with their full names and codes; say `pair` with the full name of yours.
+- If the name is a session that is already connected, the identity says so and tells you whether it is listening.
+  A connected session does not need pairing again.
 - The plain `yes` is enough only because the terminal is on this PC and you asked for it yourself, in your own DM
   or from your phone, just before. Anywhere else the usual rule stays: your authenticator code on Discord, or the
   app, or `connect P1234` from your phone. A plain `yes` never works on Telegram, in a server channel, in a
@@ -56,12 +63,45 @@ A terminal stops being listed when its Claude Code session ends, or 3 minutes af
 
 **It keeps listening.** Once a session is connected and its key is saved, a small listener in the background
 receives your questions, and the session's monitor prints them. A monitor stops after 30 minutes; started again,
-it misses nothing and repeats nothing. The listener opens no port and ends with the session (or after a day with
-no monitor reading it, or when its key is taken away).
+it misses nothing and repeats nothing. The listener opens no port and ends with the session, or when its key is
+taken away. While the session runs, the listener keeps its key in memory.
+
+**Listening, open, or closed.** The hub tells three things apart, and so does the identity when you ask:
+
+- **listening**: the session is waiting for your questions right now.
+- **open, not listening**: the terminal is open, but its monitor is not running, so nothing there would read a
+  question. The listener stops taking questions after 35 minutes with no monitor, and tells the hub every 5 minutes
+  that the terminal is still open.
+- **closed**: nothing was heard from it for more than 30 minutes. Its terminal is closed, or nothing in it is
+  telling the hub.
+
+To make a session listen again, start its monitor in that terminal: `node waifu-agent.mjs monitor --name <name>`.
+
+**When the session is not listening.** A question you ask yourself, from your Sneed SMS phone, your Discord DM or
+the Chat tab, is kept for it: the identity tells you it is queued, for which session, and the exact words that
+wait. It is delivered when the session next listens, and the answer comes back to you as usual. At most three
+questions wait for one session, each for a day; if it never listened in that time you are told once.
+
+- What waits is your question in your own words: the part of your message that asks. What you told the identity
+  before that is left out, and anything shaped like a key or a token is removed. Read the words the identity shows
+  you: that is what the session will read.
+- Nothing is handed to the session while "stop all writes" is on; it is delivered after you resume.
+- A question said aloud, sent from Telegram or a server channel, asked by a job or passed on by another identity is
+  never kept. At your Hologram Companion your question is asked at once, as before; elsewhere you are told the session is not
+  listening.
+- A closed session is not asked at all.
+
+**A key copied in by hand.** The setup the app shows sets `WAIFU_AGENT_KEY` and `WAIFU_AGENT_KEY_ID`. The script
+sends the key only after the hub has proved it holds it, and it needs the id for that. A session set up by hand
+with only the key must add the id line (make a new key to see it) or pair instead.
+
+**Keep it open by itself (the beat hook).** Add `node waifu-agent.mjs beat` as a `UserPromptSubmit` hook next to
+the start hook. On each prompt it starts the listener again if it stopped. While the listener is running it does
+nothing at all. It never fails and never holds up your prompt.
 
 **On Windows.** The listener is tied to the Claude Code session when it can be found. When it cannot, the listener
 is tied to nothing: it keeps running after the monitor's window closes, and ends after an hour with no monitor
-reading it. It is started with only the settings it needs, not the rest of the session's environment.
+reading it. The beat hook starts it again at your next prompt. It is started with only the settings it needs, not the rest of the session's environment.
 
 **See or stop it by hand.** `node waifu-agent.mjs listener status --name N` says whether this session's listener
 is running. `node waifu-agent.mjs listener stop --name N` asks it to stop. It only ends a process it can prove is
@@ -128,11 +168,11 @@ keys, sign-ins, the hub's data folder) is a seatbelt, not a wall: the tests a ta
 Only running the task runner as a separate Windows user stops that (see docs/TASK_RUNNER.md). A [task approval](glossary.md#task-approval) code works once. Five
 wrong codes in an hour lock task approvals until you unlock them in Settings.
 
-**Your tasks are on Today**, in **Coding tasks**: each row has **Stop**, **Merge** when it is done, and the files
+**Your tasks are on the Dashboard**, in **Coding tasks**: each row has **Stop**, **Merge** when it is done, and the files
 it changed that decide what runs on this PC. It shows 10 at a time with **Older**, and a filter (All, Running,
 Waiting for you, Finished).
 
-**When a task asks you something.** The task's row in Today → Coding tasks shows the question with an answer box:
+**When a task asks you something.** The task's row in Dashboard → Coding tasks shows the question with an answer box:
 type the answer and press **Answer**. From your phone, text the task's number and the answer, like
 `T1 keep the old name`.
 

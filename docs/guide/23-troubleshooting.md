@@ -11,7 +11,7 @@ someone else help you.
 
 1. Look at the status light under the left column (in the header on a phone). **Offline** means no internet: replies come when it is back.
    **Sneed offline** beside **Live** means only Sneed messages are waiting; chat in the app, Discord and Telegram still work.
-2. Open Today → **Needs you**: she may be waiting for your OK, or something under **To fix** may be stopping her.
+2. Open Dashboard → **Needs you**: she may be waiting for your OK, or something under **To fix** may be stopping her.
 3. On **Identity → Personality**, check the **Brain that answers messages**. "(no key)" means it
    needs a key: add one in **Settings → Brains & keys → AI providers**, or pick
    **On-chain agent** (free).
@@ -83,13 +83,13 @@ Don't run an older copy of Waifu AI on the same data while a newer one runs. Qui
 - **The sign-in window doesn't open**: allow pop-ups for the app's address.
 - **"This page is not signed in"** or **"That launch link was already used or has expired"**: close the tab and
   open Waifu AI from its icon again. The icon signs the page in; a bookmark or a copied address does not.
-- **"The last scheduled backup failed"** on Today or in Health: the line says why. The file is kept and the hub
+- **"The last scheduled backup failed"** on the Dashboard or in Health: the line says why. The file is kept and the hub
   tries again in an hour; press **Back up now**, or pick another folder. See [Keys and safety](03-keys-and-safety.md).
 - **"No backup has been verified yet"**: back up once with this version (**Back up now**, or **Back up keys**).
 - **"The Waifu AI memory service is full"** when you enrol: nothing is lost, your memories stay on this PC. Try
   again later.
-- **ChatGPT memory sharing, roaming or a saved draft shows an error**: see [ChatGPT, roaming and drafts](15-chatgpt-roaming-and-drafts.md).
-- **Enroll is refused**: the memory bank hasn't admitted you. See [Set up the memory bank (optional) (Memory)](14-memory.md#set-up-the-memory-bank-optional).
+- **ChatGPT memory sharing, roaming or a saved draft shows an error**: see [ChatGPT, roaming and drafts](16-chatgpt-roaming-and-drafts.md).
+- **Enroll is refused**: the memory bank hasn't admitted you. See [Set up the memory bank (optional) (Memory)](15-memory.md#set-up-the-memory-bank-optional).
 - **"Unlock the hub to change settings"**: nothing in Settings can be changed while the hub is locked. Type
   your passphrase on the lock screen first.
 - **"A restore was interrupted and could not be undone"** (a red line on every page): the hub changes nothing until
@@ -99,12 +99,12 @@ Don't run an older copy of Waifu AI on the same data while a newer one runs. Qui
   the hub does not unlock while it waits for a repair. **Download the snapshot** saves the copies from before the
   restore and the files as they are now in one file, encrypted with a passphrase you type for it (they hold your
   keys); it changes nothing in the hub.
-- **"One setting was reset" on Today**: a saved setting could not be read, so that one went back to its default.
+- **"One setting was reset" on the Dashboard**: a saved setting could not be read, so that one went back to its default.
   Set it again; everything else is as you left it.
 - **A connected app is told to slow down**: each connected app, device and coding session has its own limit
   per minute. It clears by itself within a minute.
 - **A real Hologram Companion is unreachable**: it must be on the same Wi-Fi as this PC (or use a bridge). See
-  [Your Hologram Companion](17-your-hologram-companion.md).
+  [Your Hologram Companion](18-your-hologram-companion.md).
 
 ## On Linux
 
@@ -129,7 +129,7 @@ Don't run an older copy of Waifu AI on the same data while a newer one runs. Qui
 - **"Waifu AI cannot show its confirmation window on this PC".** Install `zenity` (or `kdialog` on KDE) and start
   Waifu AI from your desktop session, or set a passphrase in
   **Settings → Security & backups**: with a passphrase the app asks for it instead of the window.
-- **Today says the keys are in plain text.** The line says why the desktop keyring is not used (for example,
+- **The Dashboard says the keys are in plain text.** The line says why the desktop keyring is not used (for example,
   `secret-tool` is not installed, or there is no keyring in this session). Set a passphrase, or install
   `secret-tool` (the package is called `libsecret-tools` or `libsecret`), sign in to your desktop and start Waifu
   AI again.

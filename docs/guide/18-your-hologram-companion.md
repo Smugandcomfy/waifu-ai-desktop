@@ -130,7 +130,7 @@ Discord**.
   come first: while the hub has something for the Hologram Companion, a stranger gets the guest brain (or "away") at once. A
   Hologram Companion that is busy, asleep, locked, unpaired or offline is not waited for. Activity says why, once an hour.
 - The guest limits on the Discord card still apply to each stranger. The character's answers cost no API money; **Settings → Brains & keys → Monthly budgets** shows how many strangers it answered today.
-- A My place Hologram Companion never takes a stranger's turn: it is your own device. Switch it back to My place and strangers get
+- A My place Hologram Companion never takes a stranger's turn: it is yours alone. Switch it back to My place and strangers get
   the guest brain again (your choice is kept for when it is a Public companion again).
 - Through a bridge it works only with the Public companion bridge tokens you had when you chose it, with **The
   bridge may answer** on and the bridge connected. A token made later gets no stranger's words until you choose
@@ -246,7 +246,7 @@ The Hologram Companion has its own switches for what an app like this hub may us
 lights and music. They are on the Hologram Companion itself, in its own settings under **Lab** (Laboratory), not in this app.
 
 When one is off, the Hologram Companion refuses that part and everything else keeps working. The hub then stops asking for it in
-the background, writes one row in Activity, and shows one line on Today: "Mira's Codie has alarms and notes
+the background, writes one row in Activity, and shows one line on the Dashboard: "Mira's Codie has alarms and notes
 switched off in its own settings (Lab): turn them on there, or ignore this".
 
 - **To use them:** open the Hologram Companion's own settings, go to Lab, and switch the named ones on. The hub notices within a
@@ -255,11 +255,11 @@ switched off in its own settings (Lab): turn them on there, or ignore this".
 - Asking for an alarm or a note yourself still gets a plain answer saying which switch is off.
 
 If the Hologram Companion refuses a background job for another reason (for example older Hologram Companion software that does not have it),
-Today says which one, with **Try again**. The hub tries by itself once a day, and at once after you pair the Hologram Companion
+the Dashboard says which one, with **Try again**. The hub tries by itself once a day, and at once after you pair the Hologram Companion
 again.
 
 If the Hologram Companion is a Public companion and still holds memory cards the hub wrote for you, because it refuses to let the
-hub remove them, Today says so on a line of its own: "Mira's Codie still holds 2 of your memory cards and visitors use
+hub remove them, the Dashboard says so on a line of its own: "Mira's Codie still holds 2 of your memory cards and visitors use
 it". **Ignore** does not hide that line. Switch memory cards on in the Hologram Companion's Lab settings and press **Try again**,
 or delete the cards on the Hologram Companion itself.
 
@@ -269,6 +269,14 @@ or delete the cards on the Hologram Companion itself.
 - The hub remembers that she is offline, also across a restart. It checks every minute for the first half hour,
   then every five minutes. **Retry** on the Device card and **Test the connection** check at once.
 - Messages are still answered, just not spoken. When she is back, what waited starts at once.
+- **What your Hologram Companion says when a message arrives** depends on who sent it. From your own phone, one of your other
+  identities or a friend (a contact you saved as a friend): "Message from <name>" and the message's first words. From
+  anyone else (a stranger, a contact you marked as a stranger, an AI you have not saved, an app you connected): only
+  "A message from <the name you saved>", or "A message from someone new", then "Open Waifu AI to read it." Their
+  subject and text are never spoken, shown on the Hologram Companion or sent to the announce webhook, so nobody you have not
+  chosen can put words in your room. With notifications on **Chime** it says the short chime line instead of the
+  words; on **Off** it says nothing. The announce webhook gets the same title, and a friend's words only when
+  notifications are on **Full**.
 - Spoken announcements don't pile up: one older than 15 minutes is not read out late. Together they become one
   line, "N messages came in while I was away. Open Waifu AI to read them." An answer to something you asked
   waits up to six hours.

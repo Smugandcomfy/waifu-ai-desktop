@@ -37,7 +37,7 @@ it once; it stays on this PC. The provider bills you for what you use.
 _Also: approve, held action, needs your OK._
 
 Something an identity wants to do that waits for your OK first, like sending a message or tokens. You press
-Approve or Don't on Today, or answer from your phone.
+Approve or Don't on the Dashboard, or answer from your phone.
 
 ## Authenticator
 
@@ -127,9 +127,9 @@ where another left off. Shown in Memory → Context.
 
 ## Daily update
 
-_Also: Today window, daily pop-up, what's new today._
+_Also: Daily update window, Today window, daily pop-up, what's new today._
 
-One small window, **Today**, when you open the app and have not seen today's update: what needs you, new messages,
+One small window, **Daily update**, when you open the app and have not seen today's update: what needs you, new messages,
 new people, what your identities did, a new version and a tip. Once a day at most, and not at all when there is
 nothing to say. Turn it off in Settings → Appearance → Desktop pop-ups.
 

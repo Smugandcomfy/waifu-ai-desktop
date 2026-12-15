@@ -185,7 +185,7 @@ a copy. A file that protects you (keys, contacts, approvals) stays closed until 
 - **"this download is for Linux on x64 PCs":** x64 with glibc only: no arm64 (Raspberry Pi), no Alpine.
 - **A health report:** run `./waifu-ai doctor` in the Waifu AI folder.
 
-The full list is under [On Linux](../guide/21-troubleshooting.md#on-linux) in the reference guide.
+The full list is under [On Linux](../guide/23-troubleshooting.md#on-linux) in the reference guide.
 
 ## Asking for help
 

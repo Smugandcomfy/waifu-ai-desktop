@@ -11,7 +11,7 @@ the key is lost, that identity is gone for good.
 ## Encrypted on this PC
 
 On Windows, Waifu AI encrypts your keys, API keys, conversations and notes with a key that Windows keeps for
-your Windows account. Nothing to set up: it happens the first time Waifu AI starts. Today tells you once
+your Windows account. Nothing to set up: it happens the first time Waifu AI starts. The Dashboard tells you once
 ("Your keys are now encrypted on this PC").
 
 - Someone who copies the data folder to another PC, or opens it from another Windows account, can't read it.
@@ -19,7 +19,7 @@ your Windows account. Nothing to set up: it happens the first time Waifu AI star
 - This key never leaves this PC, so a backup made with it opens only here. Scheduled backups still run without a
   passphrase, for this PC only (see Details); a backup that moves to a new PC needs a passphrase.
 
-If Windows can't keep the key (some work PCs block it), the keys stay unencrypted and Today says why. Set a
+If Windows can't keep the key (some work PCs block it), the keys stay unencrypted and the Dashboard says why. Set a
 passphrase to encrypt them instead.
 
 On a Mac or on Linux there is no such key yet: set a passphrase to encrypt your keys.
@@ -35,7 +35,7 @@ encrypted with it, the same as on Windows:
 - Programs running as you can ask the unlocked keyring for that key. A passphrase stops that.
 
 Without a keyring or without `secret-tool`, your keys are stored in plain text, readable by your user account,
-and Today says so with the reason. Set a passphrase to encrypt them: that works on every system. To start once
+and the Dashboard says so with the reason. Set a passphrase to encrypt them: that works on every system. To start once
 without the keyring, set `WAIFU_NO_KEYRING=1` before `./waifu-ai` (a hub whose keys are already in the keyring
 then can't open them until you start it normally).
 
@@ -213,7 +213,7 @@ starts on this PC, so bridges and messages carry on after a reboot.
 **Settings → Security & backups → Health** shows how your keys and files are kept, in one list:
 encrypted with your passphrase, with Windows's key, or in plain text; plain copies of the key file still on disk;
 files that were damaged, that stay closed or that can't be saved; your backups, and whether the last one was
-verified; and how the last start went (see [Waifu AI says it is already running (Troubleshooting)](21-troubleshooting.md#waifu-ai-says-it-is-already-running)). Today
+verified; and how the last start went (see [Waifu AI says it is already running (Troubleshooting)](23-troubleshooting.md#waifu-ai-says-it-is-already-running)). The Dashboard
 shows the ones that need you. A damaged file that holds keys, contacts or approvals stays closed until you restore a backup or press
 **Reset** (it then starts empty; a copy of the damaged file is kept). **Hide** removes a line about something
 that is over.
@@ -261,18 +261,18 @@ a file in the data folder to delete by hand instead.
 The hub warns about settings that can cost money or let things happen without asking: an Identity that runs every
 action without asking, one that answers strangers with a paid brain, a paid brain with no monthly budget, the
 ghostwriter, a connected app or key that may change things, sends with no cap, tool doors open on your Wi-Fi. Each
-warning has a one-click fix on **Today** (in **Needs you**, under **To fix**), above the identity's tabs and in
+warning has a one-click fix on **the Dashboard** (in **Needs you**, under **To fix**), above the identity's tabs and in
 **Settings → Security & backups → Safety summary**.
 
 Some of these you chose on purpose. Press **Keep it this way** and the warning becomes one quiet line in the Safety
-summary ("2 choices you made"); Today shows a short "Safety summary" line with **Review**. Nothing about the setting
+summary ("2 choices you made"); the Dashboard shows a short "Safety summary" line with **Review**. Nothing about the setting
 changes. The warning comes back by itself only if it changes: another brain, another budget, another name, another
 app. A settled "answers strangers with a paid brain" warning also comes back when the Identity's spend this month
 reaches 80% of its monthly budget; keep it again and it stays quiet for the rest of that month (next month it comes
 back only if the spend reaches 80% again). **Warn me again** in the Safety summary brings it back at once. The hub keeps these choices, so they are the
 same in every browser you use.
 
-A warning you did not settle stays on Today, in **Needs you** under **To fix**, and counts in that card's number.
+A warning you did not settle stays on the Dashboard, in **Needs you** under **To fix**, and counts in that card's number.
 Needs you can't be closed, so a warning never goes out of sight until you fix it or keep it.
 
 ## Approve from my Discord DM
@@ -378,7 +378,7 @@ whole-hub backup every day or every Sunday. **Back up now** writes one at once. 
 **on by default**: every Sunday at 03:00, once your keys are sealed (a passphrase, or on Windows the key Windows
 keeps for this PC). The first one is written soon after you start, not on the first Sunday. If you choose **Off**,
 they stay off, also after an update. With no passphrase and no Windows key, a backup would hold your keys in plain
-text, so none is made: Health and Today ask you to set a passphrase, and backups start once you have.
+text, so none is made: Health and the Dashboard ask you to set a passphrase, and backups start once you have.
 
 **Which backups are kept.** After each scheduled backup the hub keeps the newest good one and deletes the older
 ones it made. A backup is "good" once the hub has opened it again and checked it whole. If an update was installed
@@ -392,7 +392,7 @@ Health says the last backup was checked, you can delete the older files in the b
 Point the folder at a drive that isn't this PC's disk; a USB stick, a network share or a synced folder all work.
 The default folder is the `backups` folder inside the data folder, which is on the same disk: a backup there does
 not survive a dead disk. While the folder is inside the data folder or on the same drive, the Scheduled backups
-section says so, and so do Health and Today (hide the line on Health once you have read it). Each name
+section says so, and so do Health and the Dashboard (hide the line on Health once you have read it). Each name
 carries the time to the second, a short hub id and an ending that is different for every file
 (`waifu-hub-<time>-<hub id>-<ending>.json`). A backup never replaces a file that is already there, and each hub
 keeps and clears only the files with its own id, so two hubs can share one folder.
@@ -401,7 +401,7 @@ keeps and clears only the files with its own id, so two hubs can share one folde
   on any PC with that passphrase.
 - **On Windows with no passphrase** each backup is made for this PC only (`waifu-hub-local-<time>-<hub id>-<ending>.json`):
   Windows keeps its key, and it opens only for your Windows account on this PC. It cannot move the hub to a new
-  PC, so Health and Today show it in amber and never count it as backed up. At most seven are kept, none older
+  PC, so Health and the Dashboard show it in amber and never count it as backed up. At most seven are kept, none older
   than 30 days.
 - When you set a passphrase, the first passphrase backup that passes its check deletes this hub's own this-PC-only
   backups from the folder. Copies you made elsewhere still exist, and the app can't count them. On a hub with a
@@ -411,7 +411,7 @@ keeps and clears only the files with its own id, so two hubs can share one folde
 
 **Backed up means checked.** After a scheduled backup is written, the hub reads the file back and opens it with
 its key. Only then does it count, and only then are older backups cleared. Health says "Last backup, verified".
-If the check fails, the file is kept, Health and Today say the last scheduled backup failed, and the hub tries
+If the check fails, the file is kept, Health and the Dashboard say the last scheduled backup failed, and the hub tries
 again an hour later; **Back up now** tries at once. A backup made by an older version that never checked shows as
 "not verified" and does not count until the next one.
 
@@ -449,7 +449,7 @@ authenticator app. Most people never need them; see [Text your coding session](1
   paused.
 
 **A setting that could not be read.** If one saved setting is damaged, only that one goes back to its default;
-the rest stay as you set them. Today says which one, and the old file is kept in the data folder.
+the rest stay as you set them. The Dashboard says which one, and the old file is kept in the data folder.
 
 **Two hubs.** A copy of an identity restored on a second PC starts as a [standby hub](glossary.md#standby-hub): it shows messages
 and answers none. To make it the one that acts, switch **Active on this hub** on, on

@@ -4,7 +4,7 @@
 
 _Let an AI app on your PC, or a device, use one identity's tools with a key you control._
 
-_This topic is about Advanced mode (☰ menu → Simple | Advanced)._
+_This topic is about All details (☰ menu → Essentials | All details)._
 
 An AI app such as Claude Desktop or Cursor can use one of your identities through [MCP](glossary.md#mcp): read its
 balances and memory, and (if you allow it) send messages. Each app gets its own key.
@@ -22,7 +22,7 @@ balances and memory, and (if you allow it) send messages. Each app gets its own 
 5. Ask the app something like "what is my identity's name?" to check it works.
 
 A new key is read-only. Tick **Allow writes** to let the app send or remember. Its writes still wait for your OK
-on Today unless [autonomy](glossary.md#autonomy) allows them, and a send of tokens or a purchase always waits.
+on the Dashboard unless [autonomy](glossary.md#autonomy) allows them, and a send of tokens or a purchase always waits.
 
 ## What a connected app can't do
 

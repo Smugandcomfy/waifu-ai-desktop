@@ -160,7 +160,7 @@ hub's version.
 Guests' answers can cost money, so **Guest limits** caps them: a daily guest budget (default $1.00), replies per
 member per day, and the gap between replies. When the budget is spent, guests get the free brain until tomorrow.
 An identity whose Hologram Companion is a Public companion can let strangers talk to the Hologram Companion's own character instead: no API
-cost, no tools, and the hub sends nothing of yours (the Hologram Companion's own memory may still hold your words). See "Strangers talk to its own character" in [Your Hologram Companion](17-your-hologram-companion.md).
+cost, no tools, and the hub sends nothing of yours (the Hologram Companion's own memory may still hold your words). See "Strangers talk to its own character" in [Your Hologram Companion](18-your-hologram-companion.md).
 
 ## Pictures
 
@@ -236,7 +236,7 @@ in the app or from your phone. See [Text your coding session](12-text-your-codin
 My place code also needs your authenticator code: "yes 1234 123456"), or press **Approve** on the request in the app,
 which sends the code to the DM. It answers in the DM with a one-time code for the
 bridge program, which works once and lasts 10 minutes. Never in a server channel. "revoke the bridge for <her name>"
-stops a bridge at once. See [Your Hologram Companion](17-your-hologram-companion.md).
+stops a bridge at once. See [Your Hologram Companion](18-your-hologram-companion.md).
 
 **Unpair.** **Unpair** under **Your Discord account** stops that account acting as you at once.
 

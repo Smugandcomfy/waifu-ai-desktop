@@ -183,7 +183,7 @@ The address that `./waifu-ai --no-open` prints signs in whoever opens it first, 
 and do not paste it anywhere.
 
 More on Linux: [Start here](../guide/01-start-here.md#on-linux) and
-[Troubleshooting](../guide/21-troubleshooting.md#on-linux) in the reference guide, and
+[Troubleshooting](../guide/23-troubleshooting.md#on-linux) in the reference guide, and
 [Updates and troubleshooting](07-updates-and-troubleshooting.md#on-linux-early).
 
 ## What next?

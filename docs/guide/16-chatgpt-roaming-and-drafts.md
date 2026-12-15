@@ -4,7 +4,7 @@
 
 _Let ChatGPT read the memories you approve, use your identities at more than one device, and get back what you were typing._
 
-_This topic is about Advanced mode (☰ menu → Simple | Advanced)._
+_This topic is about All details (☰ menu → Essentials | All details)._
 
 Three optional things that build on memory. ChatGPT can read the memories you choose. An identity can speak at a
 device in another room. And a message you were typing is kept if the page reloads. All three are off, or do
@@ -56,12 +56,12 @@ ChatGPT can never write a memory.
 Three more permissions, each off until you tick it:
 
 - **Message requests.** A message ChatGPT wants to send waits for you under **ChatGPT message requests**, with who
-  it is from, who it reaches and its full text. Today lists it too, with the first 140 characters of the text
+  it is from, who it reaches and its full text. The Dashboard lists it too, with the first 140 characters of the text
   (**Open** shows the rest), and an open page shows a short note when a new one arrives. It goes out only when you press **Approve and
   send this message**; **Cancel request** drops it. A request you leave for 15 minutes expires and nothing is
   sent. A request to someone who is not one of your contacts is listed too, named the way ChatGPT wrote it, and can
   only be canceled. If you have Telegram or Discord set up, you get a message about waiting requests at most once
-  per connection every 2 hours, plus one "more are waiting" line; Today always lists every request. When ChatGPT
+  per connection every 2 hours, plus one "more are waiting" line; the Dashboard always lists every request. When ChatGPT
   asks again with the same text to the same recipient within a day, the new request is marked **Repeat of an
   earlier request** with the time of the first one. It is still a request of its own: review it,
   and approve or cancel it, like any other.
@@ -93,7 +93,7 @@ These stop what comes next. They cannot take back what ChatGPT or the gateway al
 - **"Waifu AI: a ChatGPT connection was closed for safety"** as a desktop pop-up: the gateway closed the connection
   because a used sign-in token was presented again. Pair again. The pop-up follows the connected identity's
   notification level: none when it is Off.
-- **"ChatGPT connector paused"** on Today, or **"Gateway credential rejected"** in Settings: the gateway refused
+- **"ChatGPT connector paused"** on the Dashboard, or **"Gateway credential rejected"** in Settings: the gateway refused
   the hub's credential, so the hub stopped trying. Press **Retry now** if the gateway was mistaken. Otherwise get
   a new credential from whoever runs the gateway, type it under **Replace credential and pair again**, and enter
   the new code in ChatGPT. The memories and conversations you approved stay approved.
@@ -114,7 +114,7 @@ These stop what comes next. They cannot take back what ChatGPT or the gateway al
   record (without the text) is kept 30 days, so the same request is never sent twice.
 - **A request expired**: it waited more than 15 minutes. Nothing was sent; ask ChatGPT again.
 - **"Uncertain"** on a sent request: it may already have reached the recipient. Press **Check exact provider
-  receipt** before asking again. Checking never sends it a second time. Today counts it until you settle it: once
+  receipt** before asking again. Checking never sends it a second time. The Dashboard counts it until you settle it: once
   you know (you asked the recipient, say), press **Mark as checked**. It is still never sent again.
 
 ## Devices and roaming
@@ -127,7 +127,7 @@ a gateway.
 
 1. Open **Memory → Devices and roaming**.
 2. Pick the bridge, type a [place](glossary.md#place) for it (your own word, such as "Home office") and press **Assign
-   place**. If no bridge is listed, make one first: see [Your Hologram Companion](17-your-hologram-companion.md).
+   place**. If no bridge is listed, make one first: see [Your Hologram Companion](18-your-hologram-companion.md).
 3. When you are at that device, pick it, tick **Allow spoken replies here for 15 minutes** if it may speak, and
    press **Continue here**. **Leave** ends it.
 

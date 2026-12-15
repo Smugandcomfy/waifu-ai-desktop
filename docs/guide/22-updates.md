@@ -57,7 +57,7 @@ when one is out and links to the official release page.
   builds can point it anywhere else, and the screen warns you when they do.
 - Starting a newer copy while an older one runs asks the older one to quit first.
 - Only one Waifu AI uses your data at a time, and a running one is never replaced. If a start is refused, a box
-  says why: see [Waifu AI says it is already running (Troubleshooting)](21-troubleshooting.md#waifu-ai-says-it-is-already-running).
+  says why: see [Waifu AI says it is already running (Troubleshooting)](23-troubleshooting.md#waifu-ai-says-it-is-already-running).
 - Don't run an older copy of Waifu AI on the same data while a newer one runs: an old copy does not look for the
   newer one. Quit the newer one first.
 - **Stop:** ☰ → **Quit**. Closing the window alone leaves Waifu AI running.
@@ -99,4 +99,4 @@ fold, and Developer is a closed fold at its foot; a link from here opens the fol
   webhook stay on its **Where it lives** tab; Developer lists them.
 - A **memory bank id** that is not one of Waifu AI's own banks is used only once you confirm it: the app asks for
   your passphrase (or, with none, a window on this PC asks). The hub never takes another bank from the memory
-  service or from a backup by itself; if one is named, Today says so and nothing is written to it.
+  service or from a backup by itself; if one is named, the Dashboard says so and nothing is written to it.

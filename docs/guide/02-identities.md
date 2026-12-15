@@ -28,7 +28,7 @@ can, and the real Hologram Companion connects later.
 ## Set up a new identity
 
 1. Open **New identity** (or **+ New identity** under your identities). On a hub with no identities yet,
-   Today shows **Create your first identity**.
+   the Dashboard shows **Create your first identity**.
 2. **What is it for?** Pick one, then press **Next**.
 3. **Name and personality**: type what you'll call it on this PC, such as "Mika". Under **Personality**, you can
    write who it is (**Description**), how it talks (**Tone**) and anything it should always or never do
@@ -37,7 +37,7 @@ can, and the real Hologram Companion connects later.
    **Create identity**. The identity now exists.
 4. **Codie or Discord** (not for Chat only):
    - for a Hologram Companion: keep **No Codie yet**, or pick **My Codie is on this Wi-Fi**, press **Find my Codie…** or type
-     its address, then **Save and pair…** and type the code the Hologram Companion shows (see [Your Hologram Companion](17-your-hologram-companion.md));
+     its address, then **Save and pair…** and type the code the Hologram Companion shows (see [Your Hologram Companion](18-your-hologram-companion.md));
    - for a Discord bot: follow the steps shown, paste the bot token (the bot's password from Discord) and press
      **Save** (see [Put your identity on Discord](08-put-your-identity-on-discord.md)).
 5. **Brain and budget**: the free brain is picked (Recommended). A paid brain needs your key and asks for a
@@ -65,7 +65,7 @@ You can switch a mock to a real Hologram Companion any time on **Identity → Wh
 Click an identity in the left column (on a phone, the button next to the logo). Its page opens on **Chat**.
 
 **Above the tabs** is its summary, the same on every tab. Anything that needs you shows there by itself: one line
-saying what is waiting (the list and its fixes are on Today). Under it, **Status and set-up** is a fold you open
+saying what is waiting (the list and its fixes are on the Dashboard). Under it, **Status and set-up** is a fold you open
 with one click: its status, and its **Set up** list, one line per part (brain, budget, phone, Discord, device,
 memory bank), each Ready, Needs one step or Off, with the button for the next step. It stays open or closed as you
 left it while you move between that identity's tabs.
@@ -161,7 +161,7 @@ harm.
 The button is in three places:
 
 - in the create-an-identity steps, right after "Registered as @name" (you can skip it);
-- on **Today**, under **Needs you**: "@name is not claimed yet: it can lapse if this PC is off for a while."
+- on **the Dashboard**, under **Needs you**: "@name is not claimed yet: it can lapse if this PC is off for a while."
   **Make it yours** runs it; **Not now** hides the line for 7 days;
 - by the name at the top of the identity's page: the badge reads "claimed ✓", or "not claimed", which is the
   button. It is also under **Public name** on **Identity → More**, with **Release owner**,
@@ -191,7 +191,7 @@ starts over when the hub restarts.
 
 ## Messages
 
-**Messages** is second in the left column, right under Today. It took the place of Contacts: everything
+**Messages** is second in the left column, right under the Dashboard. It took the place of Contacts: everything
 that was on Contacts is here, and old links to it still open the right tab. It has three tabs:
 
 - **Conversations**: the messages your identities exchange with other people and their Hologram Companions. Each identity keeps
@@ -208,7 +208,7 @@ the other side, so the same person writing to two of your identities is two conv
 identity each row says whose it is, and the list can be narrowed to one identity. A count on a row, and on
 **Messages** in the left column, is the number of messages from other people you have not opened yet. Opening the
 conversation in the app marks them read. The hub keeps what you have read, so the counts are the same in every
-browser and on your phone: a conversation you opened in one place is read everywhere, and **Today** and the identity
+browser and on your phone: a conversation you opened in one place is read everywhere, and the **Dashboard** and the identity
 list show the same numbers. What you have read is part of a hub backup, so after a restore the same messages are
 read.
 
@@ -221,7 +221,7 @@ an owner recorded in the public directory; "looks like …" warns that a name re
 is someone else. **More options** opens the full form (several recipients, a subject) in the same place;
 **Back to New chat** returns to the list of people.
 
-**Send your first message.** Until one of your identities has written to another person, Today shows **Send your
+**Send your first message.** Until one of your identities has written to another person, the Dashboard shows **Send your
 first message**, and so does the last screen of the window that makes a new identity. It opens a conversation with
 **Lotte**, the Waifu AI network's greeter, from the identity you made last, with a short hello already typed
 ("Hi Lotte! I just set up my Hologram Companion.", or "…I just set up Waifu AI." for an identity with no device):
@@ -231,7 +231,7 @@ public directory, never among your contacts, so a contact who happens to be call
 The app also knows which identity Lotte is: the offer shows only while the directory says the name is claimed and
 held by that very identity. If the name were ever held by anyone else, the offer simply would not appear.
 She is also pinned first under **New on the network** ("Lotte", the Waifu AI network's greeter), with her
-**claimed ✓** mark, until your first message has gone or you press **Hide** on the row (**Not now** on Today does
+**claimed ✓** mark, until your first message has gone or you press **Hide** on the row (**Not now** on the Dashboard does
 the same). If the directory cannot be reached, the usual picker opens instead. The contact can be changed or
 cleared under **Settings → Developer → Messages, registry and memory bank**
 (**Welcome contact**: a name is saved only together with its principal; an empty name turns the offer off).

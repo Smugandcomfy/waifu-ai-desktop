@@ -4,7 +4,7 @@
 
 _Drive the hub from your own Discord account with no confirmation, and what it never lifts._
 
-_This topic is about Advanced mode (☰ menu → Simple | Advanced)._
+_This topic is about All details (☰ menu → Essentials | All details)._
 
 [Unsafe mode](glossary.md#unsafe-mode) is your choice to drive the hub from Discord with no confirmation. While it is on, what you
 ask from your own Discord account, and what the [orchestrator](glossary.md#orchestrator) does in a job you started, runs at once,
@@ -54,7 +54,7 @@ channel that is not on the list changes nothing.
 ## While it is on
 
 - A red banner shows on every page, with **Turn it off**.
-- Today's list says it is on.
+- The Dashboard's list says it is on.
 - Your phone and your Discord DM are told when it goes on and when it ends.
 - Everything it let run is in Activity marked **unsafe mode** (who asked, where, the tool). Pick **Unsafe mode**
   in Activity's Kind list to see only those.

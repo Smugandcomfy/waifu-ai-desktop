@@ -195,7 +195,7 @@ switched off and given to nobody, and you check the certificate again.
 | An identity says it was not given a camera by that name | Give it the camera under **Who may ask**, and check the camera is switched on. |
 | An identity says it has asked as often as it may | It reached 20 questions in an hour or 100 in a day. Try again later. |
 
-The full page, as the app shows it: [Your cameras (Frigate)](../guide/README.md) in the reference guide.
+The full page, as the app shows it: [Your cameras (Frigate)](../guide/20-your-cameras-frigate.md) in the reference guide.
 
 More ideas: [Case study 15: The front door](../USE_CASES.md#case-study-15-the-front-door).
 

@@ -42,7 +42,9 @@ Waifu AI on Linux never updates itself: download new versions only from the rele
 ## Stop, start, uninstall
 
 - **Stop:** **☰ → Quit**. Your identities (and their bots) are offline until you
-  start it again. A reply that was being written when you quit is sent at the next start, once.
+  start it again. A message from your phone, Telegram or another identity that was being answered when you quit is
+  answered at the next start (within three days), once and never twice. Discord is the exception: a reply to a
+  Discord message that the quit caught is dropped, so ask again there.
 - **Start:** double-click `Waifu AI.exe`. Starting a newer copy while an older one runs asks the older one to
   quit first. Closing the window alone leaves Waifu AI running.
 - **Uninstall:** quit, then delete the app folder. Your identities stay in Waifu AI's data folder
@@ -92,8 +94,11 @@ conversation id are in [Identities and brains](02-companions-and-brains.md#extra
 
 ### The app is open but does nothing by itself
 
-Until the Terms of Use have been accepted once on a PC, the app does nothing by itself. Open the app, read the
-Terms and press **I accept**: everything starts at once. Nothing is lost while it waits.
+Until the Terms of Use have been accepted once on a PC, the hub waits: it checks no messages and connects nothing
+for your identities, and only a few pages can be read. Open the app, read the Terms and press **I accept**:
+everything starts at once. Nothing is deleted while it waits: queued sends go when you accept, and the newest
+messages that came in meanwhile are answered then (up to 3 from each sender and 20 for each identity). A reminder
+that came due rings late, or is listed as missed when it is more than six hours late.
 
 ### The cameras don't answer
 

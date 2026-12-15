@@ -141,17 +141,17 @@ checks each one (the token, the connection, the invite, the pairing).
   `connect` followed by the request's code and the 6-digit code your authenticator app shows now. It works only
   in your DM, once per request, and needs an authenticator set up in **Settings → Security & backups → Task
   approvals** (it needs a passphrase). Telegram can't do this.
-<!-- 0.99.24 SESSION: confirm at release -->
-- Ask an identity about a coding session and it tells you one of three true things: the session is **listening**
+- Ask an identity about a coding session and it tells you one of three things: the session is **listening**
   (it is waiting for your questions now), **open, not listening** (the terminal is open, but nothing there would
   read a question), or **closed** (nothing was heard from it for more than 30 minutes).
-<!-- 0.99.24 SESSION: confirm at release -->
-- A question you ask yourself for a session that is open but not listening is kept for it. Your identity tells
-  you it is queued, for which session, and the exact words that wait. It is delivered when the session next
-  listens. At most three questions wait for one session, each for a day.
-<!-- 0.99.24 SESSION: confirm at release -->
-- To connect an open terminal you don't need its whole name. With one terminal waiting, the start of its name is
-  enough: `pair my-project`. With more than one waiting, the identity lists them and you say the full name.
+- A question you ask yourself, from your phone, your Discord DM or the Chat tab, for a session that is open but
+  not listening is kept for it. Your identity tells you it is queued, for which session, and the exact words that
+  wait. It is asked when the session next listens. At most three questions wait for one session, each for 24
+  hours; if it never listened in that time, you are told once. A closed session is not asked at all, and a
+  question from Telegram or a server channel is not kept.
+- To pair a terminal that is open and waiting you don't need its whole name. With one terminal waiting, the start
+  of its name is enough: `pair my-project`, then `yes` within 10 minutes. With more than one waiting, the identity
+  lists them and you say the full name.
 - Money asked for in a server channel moves to your DM.
 - Send the bot a picture and a Claude or ChatGPT brain can look at it. Pictures are never saved.
 - The bot is online only while Waifu AI runs.

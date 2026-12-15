@@ -62,7 +62,7 @@ This is the permission table the app is tested against, for a new hub on a norma
 | **You answer "yes" in your own Discord DM** | It approves the message, reply, post or setting your identity just asked you about there, shown in full, within 10 minutes. Never money or the shop. |
 | **The orchestrator passes on your request** (a switch you turn on) | Another of your identities prepares the message, post or reply. It always waits for your OK in the app. Never money, the shop, home controls, add-ons or settings. |
 | **An add-on answered** | Its answer is the service's words, not yours: anything that changes something then waits for your OK. An add-on that changes something always asks first. |
-| **An identity read your cameras** | What the cameras detected is treated like words from outside: things the identity wants to change in that conversation wait for your OK. |
+| **An identity read your cameras** | Anything it wants to change or send in that same answer waits for your OK. If you switched on names and licence plates, the answer can carry Frigate's own words, so the conversation is treated as holding words from outside for 24 hours. |
 | **Your PC was asleep** | Nothing runs while it sleeps. After it wakes, the hub waits for the internet, notices wait until they can be delivered, and a command you sent meanwhile is never carried out late. |
 
 **Never, whatever the setting:** a spoken "yes" never approves anything; an AI never approves for you; a skill

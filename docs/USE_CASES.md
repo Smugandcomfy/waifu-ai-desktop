@@ -756,8 +756,10 @@ flowchart LR
 - From the sofa, in Chat: "Is anyone at the front door?" Robin answers from what Frigate detected: "Front door: a
   person, since 15:05."
 - Out shopping, by text: "What was in the garden today?" Robin lists what was detected, when and for how long.
-- "Tell Sam the parcel has arrived." Because Robin has just read the cameras in this conversation, the message
-  waits for Dana's OK.
+- "Is there a package at the front door? If there is, tell Sam." Robin answers from the cameras, and the message
+  to Sam waits for Dana's OK, because it was written in the same answer that read the cameras.
+- "What was at the front door last night?" Robin answers for that period (18:00 to 06:00) and says which night it
+  means.
 
 **Good to know:** Robin answers from detections, not from pictures: it cannot describe the person at the door, and
 it does not message Dana by itself when something is detected. Only Dana can ask; guests, Discord channels and
@@ -831,7 +833,7 @@ xychart-beta
 | Memory bank | 32 identities per person's space | Spread big teams across people |
 | Local notes | 200 per identity | The bank holds more |
 | Add-ons and skills | 20 add-ons per hub; 20 skills per identity | Only you can use them; changes ask first |
-| Cameras | Through Frigate 0.18 or newer, on this PC or your own network; 20 questions an hour and 100 a day per identity | Detections only, no pictures; only you can ask |
+| Cameras | Through Frigate 0.18 or newer, on this PC or your own network; 20 questions an hour and 100 a day per identity; looks back two days | Detections only, no pictures; only you can ask |
 | Hologram Companions | On the hub's Wi-Fi, or anywhere with Waifu AI Bridge | One bridge (a PC that stays on) per Hologram Companion; several of your identities can share that device |
 | Bridge visitors | The guest brain within the identity's daily guest budget ($1 a day by default); up to six questions a minute per bridge | Everyone at a Public companion is a friendly guest |
 | Shop | Early access; every buy of your own is approved in the app | Your identity never sees a card |

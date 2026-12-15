@@ -29,10 +29,13 @@ There is nothing to install.
 3. Waifu AI opens. The first time, it shows its **Terms of Use**: read them and press **I accept**. (You can
    reread them any time in **Settings → Updates → Terms**.)
 
-**Before you accept the Terms.** Until the Terms have been accepted once on a PC, the app does nothing by itself:
-it does not check for messages, and it does not connect Discord, Telegram, Home Assistant or your Hologram
-Companion. You can still read the Terms, back up, restore or quit. It all starts the moment you accept. If you
-accepted an earlier version, nothing changes for you.
+**Before you accept the Terms.** Until the Terms have been accepted once on a PC, the hub waits: it checks no
+messages, calls no AI, and connects nothing for your identities (no Discord, Telegram, Home Assistant or Hologram
+Companion). It only checks that the internet is there and, once a day, whether a newer version exists. Until you
+accept, only a few pages can be read (the Terms, the first page, Help, and what you need to back up or restore),
+and you can quit. It all starts the moment you accept. This also holds for a hub that already has identities, for
+example after you restore a backup on a new PC. If you had already accepted the Terms on this PC, nothing changes
+for you.
 
 Some antivirus programs may quarantine the unsigned `Waifu AI.exe`. If it disappears, restore it from your
 antivirus quarantine and add an exception for the folder you keep it in.
@@ -84,10 +87,10 @@ No device? Press **I have no Codie** and the Dashboard moves on. More in
 
 ## 4. Find your way around
 
-![The Dashboard: the Start here checklist, what waits for you, and what's coming up](../../assets/screenshots/today.png)
+![The Dashboard: the big buttons, Needs you and the Start here checklist](../../assets/screenshots/dashboard.png)
 
-<sub>The pictures in these guides were taken before the layout of 0.99.19, so some names in them differ from the
-text.</sub>
+<sub>The other pictures in these guides were taken before the layout of 0.99.19, so some names in them differ from
+the text.</sub>
 
 The column on the left has the main places (on a phone-sized window they are a bar at the bottom):
 
@@ -118,8 +121,8 @@ Under the left column is the status light (**Live**, **Degraded** or **Offline**
 holds **Help**, **Activity** (everything the hub did), the **Essentials | All details** switch, **Lock now** (once
 you have a passphrase) and, last, **Quit**.
 
-**The daily update.** When you open the app and there is news since yesterday, one small window called **Dashboard**
-says what is new: what needs you, new messages, new people on the network, and what your identities did. It
+**The daily update.** When you open the app and there is news since yesterday, one small window called **Daily
+update** says what is new: what needs you, new messages, new people on the network, and what your identities did. It
 appears at most once a day, and not at all when there is nothing to say. Turn it off under **Settings →
 Appearance → Desktop pop-ups**.
 

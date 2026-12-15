@@ -38,17 +38,11 @@ on Discord, on Telegram, by text from your phone, or out loud through a **Hologr
 
 ## What's new in 0.99.24
 
-- 📷 **New: ask about your cameras.** If you run [Frigate](https://frigate.video), an identity can tell you what your
-  cameras detected ("is anyone at the door?"). Answers come from detections, not pictures. See
-  [Your cameras](docs/guides/10-cameras.md).
-- 🔌 **One place for what's connected.** The new **Connections** page holds your add-ons, your cameras and everything
-  else the hub talks to. The first page is now called **Dashboard**.
-- 🧩 **Add-ons are easier to set up.** One question, "Where is it?", and Test shows exactly what was called. When a
-  call does not run, your identity tells you why.
-- 🧠 **More model services work as a brain.** The Local model box takes extra headers and can send a conversation
-  id, for a service that asks for them.
-- ✅ **Nothing starts before you accept the Terms.** On a new PC the app does nothing by itself until you have
-  accepted them once. Accepted before? Nothing changes for you.
+- 🔌 **Connections is now its own page:** add-ons, cameras and everything else you have linked. Today is now the **Dashboard**, and it shows what is connected and working.
+- 🧩 **Adding an add-on is easier:** one "Where is it?" form, clearer answers when something does not connect, and extra headers for services that need them.
+- 📷 **New: [cameras](docs/guides/10-cameras.md).** Connect your own Frigate and ask an identity what is there now, or what was seen today, yesterday or last night. No pictures are fetched, and only you can ask.
+- 🧠 **A local model or an agent on your own machine fits in better,** and an open terminal shows whether it is listening and keeps your question until it is.
+- 🚀 **Fewer dead ends on first start:** Send is the main button, the welcome page says what to do next, and a reply caught by closing the app is no longer sent twice.
 
 ## What's new in 0.99.23
 
@@ -164,7 +158,7 @@ What "early" means:
 <table>
 <tr>
 <td width="50%"><img src="assets/screenshots/wizard.png" alt="The new-identity wizard"><br><sub><b>A new identity:</b> one window walks you through it.</sub></td>
-<td width="50%"><img src="assets/screenshots/today.png" alt="The Dashboard, with the Start here checklist"><br><sub><b>Dashboard:</b> a Start here checklist, what waits for you, what's coming up.</sub></td>
+<td width="50%"><img src="assets/screenshots/dashboard.png" alt="The Dashboard, with the Start here checklist"><br><sub><b>Dashboard:</b> a Start here checklist, what waits for you, what's coming up.</sub></td>
 </tr>
 </table>
 

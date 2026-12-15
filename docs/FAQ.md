@@ -60,11 +60,11 @@ added Connections. The left column now reads **Dashboard**, **Messages**, your i
 
 Old bookmarks still open the right place.
 
-### What is the small Dashboard window that pops up?
+### What is the small Daily update window that pops up?
 The daily update. When you open the app and there is news since yesterday, it says what needs you, what messages
 came, who is new on the network and what your identities did. It shows at most once a day, and not at all when
 there is nothing to say. Turn it off under **Settings → Appearance → Desktop pop-ups**. The same switch turns off
-the once-only tips on the Dashboard. (Before 0.99.24 this window was called Today.)
+the once-only tips on the Dashboard. (Before 0.99.24 this window was called Today; it is now **Daily update**.)
 
 ### Can I change how it looks?
 Yes! **Settings → Appearance → Theme** has six: **Kawaii** (the default), **Kawaii Night**, **Daylight**,
@@ -84,10 +84,11 @@ itself: you download new versions from the release page. If the browser does not
 [Getting started](guides/01-getting-started.md#linux-early).
 
 ### The app is open but nothing happens. Why?
-Check whether the Terms of Use are waiting. Until the Terms have been accepted once on a PC, the app does nothing
-by itself: it does not check for messages, and it does not connect Discord, Telegram, Home Assistant or your
-Hologram Companion. You can still read the Terms, back up, restore or quit. Everything starts when you accept.
-If you accepted an earlier version, nothing changes for you.
+Check whether the Terms of Use are waiting. Until the Terms have been accepted once on a PC, the hub waits: it
+checks no messages, calls no AI, and connects nothing for your identities (no Discord, Telegram, Home Assistant or
+Hologram Companion). Only a few pages can be read until then (the Terms, the first page, Help, and what you need to
+back up or restore), and you can quit. Everything starts when you accept. If you had already accepted the Terms on
+this PC, nothing changes for you.
 
 ### Windows says "Windows protected your PC". Is that OK?
 Yes. The app isn't code-signed yet, so SmartScreen asks the first time. Click **More info → Run anyway**. Some
@@ -266,19 +267,18 @@ Yes, from your own Discord DM: reply `connect`, the request's code, and the 6-di
 shows now. It needs an authenticator set up in **Settings → Security & backups → Task approvals** (with a
 passphrase). It works once per request, only in your DM, and never from Telegram.
 
-<!-- 0.99.24 SESSION: confirm at release -->
 ### Is my coding session listening?
-Ask the identity it reports to. It tells you one of three true things: **listening** (the session is waiting for
+Ask the identity it reports to. It tells you one of three things: **listening** (the session is waiting for
 your questions now), **open, not listening** (the terminal is open, but nothing there would read a question), or
 **closed** (nothing was heard from it for more than 30 minutes).
 
-<!-- 0.99.24 SESSION: confirm at release -->
 ### I asked a coding session something while it was not listening. Is my question lost?
-No. A question you ask yourself is kept for it: your identity tells you it is queued, for which session, and the
-exact words that wait. It is delivered when the session next listens. At most three questions wait for one
-session, each for a day; if it never listened in that time, you are told once.
+Not while its terminal is open. A question you ask yourself, from your phone, your Discord DM or the Chat tab, is
+kept for it: your identity tells you it is queued, for which session, and the exact words that wait. It is asked
+when the session next listens. At most three questions wait for one session, each for 24 hours; if it never
+listened in that time, you are told once. A closed session is not asked at all, and a question from Telegram or a
+server channel is not kept.
 
-<!-- 0.99.24 SESSION: confirm at release -->
 ### Do I need a terminal's whole name to pair it?
 No. With one terminal waiting, the start of its name is enough (`pair my-project`). With more than one waiting,
 the identity lists them with their full names, and nothing is started until you say the full name.
@@ -450,15 +450,22 @@ channels and connected apps cannot. Asking at your Hologram Companion by voice i
 
 ### Where does what my cameras detected go?
 To the AI brain of the identity you ask, also when that brain is a cloud one (Claude, ChatGPT). It is text only:
-what, where and when. Names and licence plates that Frigate recognised are left out unless you switch that on.
-Cameras are off until you switch each one on and give it to an identity.
+what, where and when. Names and licence plates that Frigate recognised are left out unless you switch that on
+(one switch for all your cameras). Cameras are off until you switch each one on and give it to an identity.
 
 ### Will it tell me by itself when someone is at the door?
 Not in this release. An identity answers when you ask.
 
 ### Why does something wait for my OK after I asked about the cameras?
-What the cameras said is treated like words from outside. After an identity has read your cameras, things it
-wants to change in that conversation wait for your OK.
+Anything the identity wants to change or send in the same answer that read the cameras waits for your OK. Your
+next message is an ordinary one again, so a reminder or a timer you ask for then is simply set. If you switched on
+**Also tell the names and licence plates Frigate recognised**, an answer can carry Frigate's own words, so that
+conversation is held for 24 hours after the cameras were read: a change, a reminder or a timer there waits for
+your OK (in the app's Chat, as a card to approve on the screen).
+
+### Can I ask about yesterday, or last night?
+Yes. Name a period: today, yesterday, last night, this morning, this afternoon, this evening, or a day of the
+week. The hub looks back two days. Each identity may ask the cameras 20 times an hour and 100 times a day.
 
 ## Money
 
@@ -524,7 +531,9 @@ new zip there, unzip it into a new folder, quit Waifu AI and start it from the n
 where they are. See [Updates and troubleshooting](guides/07-updates-and-troubleshooting.md).
 
 ### I quit while my identity was writing a reply. Is it lost?
-No. A reply that was being written when you quit is sent at the next start, once.
+A message from your phone, Telegram or another identity that was being answered when you quit is answered at the
+next start (within three days), once and never twice. A reply to a Discord message is the exception: it is
+dropped, so ask again on Discord.
 
 ### Does it update itself?
 Not yet. Waifu AI downloads and installs a new version by itself only once releases are signed. Until then it

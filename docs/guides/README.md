@@ -1,6 +1,6 @@
 # Waifu AI Desktop: user guides
 
-<p align="center"><img src="../../assets/screenshots/today.png" alt="The Dashboard in Waifu AI Desktop" width="100%"></p>
+<p align="center"><img src="../../assets/screenshots/dashboard.png" alt="The Dashboard in Waifu AI Desktop" width="100%"></p>
 
 Friendly, step-by-step guides for Waifu AI Desktop. Start with the first one; dip into the rest when you
 need them.

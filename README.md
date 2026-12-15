@@ -157,8 +157,7 @@ What "early" means:
 
 <table>
 <tr>
-<td width="50%"><img src="assets/screenshots/wizard.png" alt="The new-identity wizard"><br><sub><b>A new identity:</b> one window walks you through it.</sub></td>
-<td width="50%"><img src="assets/screenshots/dashboard.png" alt="The Dashboard, with the Start here checklist"><br><sub><b>Dashboard:</b> a Start here checklist, what waits for you, what's coming up.</sub></td>
+<td><img src="assets/screenshots/dashboard.png" alt="The Dashboard, with the Start here checklist"><br><sub><b>Dashboard:</b> a Start here checklist, what waits for you, what's coming up.</sub></td>
 </tr>
 </table>
 

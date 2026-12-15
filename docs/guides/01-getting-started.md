@@ -4,8 +4,6 @@
 
 From download to your first "hello" in about five minutes. ✨
 
-![The new-identity wizard: pick a type, name it, protect its key](../../assets/screenshots/wizard.png)
-
 ## You'll need
 
 - A Windows PC, 64-bit (x64), connected to the internet. Or a Linux desktop (x64): that version is early, see

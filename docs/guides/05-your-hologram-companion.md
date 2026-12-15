@@ -5,8 +5,6 @@
 Give your identity a body. A Hologram Companion speaks its replies out loud, rings its own alarms and can
 change the room's lights. ✨
 
-![The Device card: a practice device, a real one, or one through Waifu AI Bridge](../../assets/screenshots/device.png)
-
 The app labels the Hologram Companion "Codie" on some buttons. It is the same thing.
 
 No device yet? Start with the **practice (mock) device**: everything works the same, and spoken replies show as
